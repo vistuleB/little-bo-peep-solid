@@ -101,12 +101,50 @@
           ></textarea>
           <div class="source-tools">
             <button
+              id="insert-quote-0"
+              data-insert="“"
+              class="mobile-source-tool"
+              aria-label="Insert opening double quote"
+              title="Insert opening double quote"
+            >
+              “
+            </button>
+            <button
+              id="insert-quote-1"
+              data-insert="”"
+              class="mobile-source-tool"
+              aria-label="Insert closing double quote"
+              title="Insert closing double quote"
+            >
+              ”
+            </button>
+            <button
+              id="insert-quote-2"
+              data-insert="‘"
+              class="mobile-source-tool"
+              aria-label="Insert opening single quote"
+              title="Insert opening single quote"
+            >
+              ‘
+            </button>
+            <button
+              id="insert-quote-3"
+              data-insert="’"
+              class="mobile-source-tool"
+              aria-label="Insert closing single quote"
+              title="Insert closing single quote"
+            >
+              ’
+            </button>
+            <button
               id="editor-undo"
               class="mobile-source-tool"
               aria-label="Undo"
               title="Undo"
             >
-              ↶
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" />
+              </svg>
             </button>
             <button
               id="editor-redo"
@@ -114,10 +152,13 @@
               aria-label="Redo"
               title="Redo"
             >
-              ↷
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10a8 8 0 1 0-1 8M20 4v6h-6" />
+              </svg>
             </button>
             <button
               id="insert-dollar"
+              data-insert="$"
               class="mobile-source-tool"
               aria-label="Insert dollar sign"
               title="Insert $"
