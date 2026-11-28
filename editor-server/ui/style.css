@@ -219,7 +219,7 @@ main {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-@media (pointer: coarse), (max-width: 600px) {
+@media (hover: none) and (pointer: coarse) {
   .editor-area #editor {
     padding-bottom: 62px;
   }
