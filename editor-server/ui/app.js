@@ -213,11 +213,9 @@ function update() {
   $("#file-picker").disabled = locked;
   $("#file-picker").textContent = state.file || "Choose a .wly file ▾";
   $("#editor").disabled = !state.file || state.moving;
-  $("#insert-dollar").disabled =
-    $("#toggle-comment").disabled =
-    $("#editor-undo").disabled =
-    $("#editor-redo").disabled =
-      $("#editor").disabled;
+  document.querySelectorAll(".mobile-source-tool").forEach((button) => {
+    button.disabled = $("#editor").disabled;
+  });
   $("#build-settings").hidden = !state.branch;
   const showingBuild = state.buildPanel && state.jobBranch === state.branch;
   $("#build-terminal").hidden = !showingBuild;
@@ -563,13 +561,8 @@ function insertEditorText(text) {
   return document.execCommand("insertText", false, text);
 }
 installLineActions($("#editor"));
-for (const id of [
-  "insert-dollar",
-  "toggle-comment",
-  "editor-undo",
-  "editor-redo",
-]) {
-  const button = $("#" + id);
+for (const button of document.querySelectorAll(".mobile-source-tool")) {
+  const id = button.id;
   // Keep the textarea's selection and software keyboard while tapping a tool.
   button.onpointerdown = (event) => event.preventDefault();
   button.onclick = () => {
@@ -579,7 +572,7 @@ for (const id of [
     if (id === "toggle-comment") toggleEditorComments(editor);
     else if (id === "editor-undo" || id === "editor-redo")
       undoEditor(editor, id === "editor-redo");
-    else insertEditorText("$");
+    else insertEditorText(button.dataset.insert);
     rememberSourcePlace();
   };
 }
