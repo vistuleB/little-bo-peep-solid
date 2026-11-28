@@ -184,8 +184,8 @@ main {
   right: 6px;
   bottom: 6px;
   justify-content: space-between;
-  gap: 3px;
-  padding: 2px;
+  gap: 6px;
+  padding: 0;
   border-radius: 6px;
   background: #fffefbf2;
 }
