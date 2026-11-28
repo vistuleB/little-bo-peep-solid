@@ -88,50 +88,52 @@
         </details>
       </main>
       <main id="source" hidden>
-        <div class="source-tools">
-          <button id="file-picker">Choose a .wly file ▾</button>
-          <button
-            id="editor-undo"
-            class="mobile-source-tool"
-            aria-label="Undo"
-            title="Undo"
-          >
-            ↶
-          </button>
-          <button
-            id="editor-redo"
-            class="mobile-source-tool"
-            aria-label="Redo"
-            title="Redo"
-          >
-            ↷
-          </button>
-          <button
-            id="insert-dollar"
-            class="mobile-source-tool"
-            aria-label="Insert dollar sign"
-            title="Insert $"
-          >
-            $
-          </button>
-          <button
-            id="toggle-comment"
-            class="mobile-source-tool"
-            aria-label="Toggle comments on selected lines"
-            title="Toggle comments"
-          >
-            !!
-          </button>
-        </div>
+        <button id="file-picker">Choose a .wly file ▾</button>
         <div id="source-meta" class="muted"></div>
-        <textarea
-          id="editor"
-          wrap="off"
-          spellcheck="false"
-          autocapitalize="off"
-          autocorrect="off"
-          aria-label="Writerly source"
-        ></textarea>
+        <div class="editor-area">
+          <textarea
+            id="editor"
+            wrap="off"
+            spellcheck="false"
+            autocapitalize="off"
+            autocorrect="off"
+            aria-label="Writerly source"
+          ></textarea>
+          <div class="source-tools">
+            <button
+              id="editor-undo"
+              class="mobile-source-tool"
+              aria-label="Undo"
+              title="Undo"
+            >
+              ↶
+            </button>
+            <button
+              id="editor-redo"
+              class="mobile-source-tool"
+              aria-label="Redo"
+              title="Redo"
+            >
+              ↷
+            </button>
+            <button
+              id="insert-dollar"
+              class="mobile-source-tool"
+              aria-label="Insert dollar sign"
+              title="Insert $"
+            >
+              $
+            </button>
+            <button
+              id="toggle-comment"
+              class="mobile-source-tool"
+              aria-label="Toggle comments on selected lines"
+              title="Toggle comments"
+            >
+              !!
+            </button>
+          </div>
+        </div>
         <div class="actions history-actions">
           <button id="history-back">Discard (0)</button>
           <div class="save-split">

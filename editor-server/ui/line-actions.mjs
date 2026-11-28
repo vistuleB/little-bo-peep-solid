@@ -209,20 +209,48 @@ export function undoEditor(editor, redo = false) {
   editor.setSelectionRange(start, end);
   const { top, height } = lineViewport(editor);
   editor.scrollTop = Math.max(0, top(start) - height * 2);
+  alignEditorHorizontally(editor, start);
+}
+
+export function alignEditorHorizontally(
+  editor,
+  position = editor.selectionDirection === "backward"
+    ? editor.selectionStart
+    : editor.selectionEnd,
+) {
   const style = editor.ownerDocument.defaultView.getComputedStyle(editor);
   const context = editor.ownerDocument.createElement("canvas").getContext("2d");
-  if (context) {
-    context.font = style.font;
-    const prefix = after
-      .slice(lineStart(after, start), start)
-      .replace(/\t/g, "    ");
-    const x = context.measureText(prefix).width;
-    editor.scrollLeft = Math.max(0, x - editor.clientWidth / 3);
-  }
+  if (!context || !editor.clientWidth) return;
+  context.font = style.font;
+  const tab = parseInt(style.tabSize) || 4;
+  let prefix = "";
+  for (const char of editor.value.slice(
+    lineStart(editor.value, position),
+    position,
+  ))
+    prefix += char === "\t" ? " ".repeat(tab - (prefix.length % tab)) : char;
+  const x = context.measureText(prefix).width;
+  const width =
+    editor.clientWidth -
+    (parseFloat(style.paddingLeft) || 0) -
+    (parseFloat(style.paddingRight) || 0) -
+    2;
+  editor.scrollLeft = Math.max(0, x - width);
 }
 
 export function installLineActions(editor) {
   const win = editor.ownerDocument.defaultView;
+  let scrollFrame;
+  const align = () => {
+    win.cancelAnimationFrame(scrollFrame);
+    scrollFrame = win.requestAnimationFrame(() => {
+      if (editor.ownerDocument.activeElement === editor)
+        alignEditorHorizontally(editor);
+    });
+  };
+  editor.ownerDocument.addEventListener("selectionchange", align);
+  editor.addEventListener("input", align);
+  editor.addEventListener("focus", align);
   let leftOption = false;
   win.addEventListener(
     "keydown",
