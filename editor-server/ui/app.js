@@ -759,7 +759,7 @@ function syncChoice(squash = false) {
 }
 async function syncBranch(squash = false) {
   if (state.saving || state.moving || !canSync()) return;
-  if (!(await settle("Commit or discard your edits before syncing."))) return;
+  if (!(await commit())) return;
   state.moving = true;
   update();
   try {
