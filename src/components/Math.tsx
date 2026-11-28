@@ -1,3 +1,4 @@
+import { useConstraintOwner } from "~/store/ConstraintOwner";
 import {
   createEffect,
   Accessor,
@@ -464,19 +465,25 @@ export const MathBlock = (props: MathBlockProps) => {
     Boolean(prerenderedMathJax.entry()),
   );
   const [naturalWidth, setNaturalWidth] = createSignal(0);
-  const constrainedContent = useConstrainedContent({
-    naturalWidth,
-    initiallyConstrained: merged.constrained,
-  });
+  const owner = useConstraintOwner();
+  const constrainedContent = owner
+    ? undefined
+    : useConstrainedContent({
+        naturalWidth,
+        initiallyConstrained: merged.constrained,
+      });
   const solutionMathJax = useSolutionMathJax();
 
-  const targetWidth = () => naturalWidth() * constrainedContent.targetScale();
+  const targetWidth = () =>
+    naturalWidth() * (constrainedContent?.targetScale() ?? 1);
 
-  const scale = createMemo(() => ({
-    scale: constrainedContent.targetScale(),
-    name: merged.id || "MathBlock",
-    after_first_click: constrainedContent.afterFirstClick(),
-  }));
+  const scale =
+    owner?.scale ??
+    createMemo(() => ({
+      scale: constrainedContent?.targetScale() ?? 1,
+      name: merged.id || "MathBlock",
+      after_first_click: constrainedContent?.afterFirstClick() ?? false,
+    }));
 
   const measureNaturalWidth = () => {
     const svg = ref?.querySelector<SVGSVGElement>(".MathJax svg");
@@ -485,7 +492,10 @@ export const MathBlock = (props: MathBlockProps) => {
     // Tagged displays use a percentage-width SVG to place tags at the
     // column edge. Its width is a layout viewport, not an intrinsic size.
     if (svg.getAttribute("width") === "100%") {
-      constrainedContent.notifyHeightChangeAcrossFrames();
+      (
+        owner?.notifySizeChange ||
+        constrainedContent!.notifyHeightChangeAcrossFrames
+      )();
       return true;
     }
 
@@ -495,7 +505,7 @@ export const MathBlock = (props: MathBlockProps) => {
     try {
       ref.style.width = "max-content";
       svg.style.maxWidth = "none";
-      measuredWidth = svg.getBoundingClientRect().width;
+      measuredWidth = parseFloat(getComputedStyle(svg).width);
     } finally {
       ref.style.width = previousRefWidth;
       svg.style.maxWidth = previousSvgMaxWidth;
@@ -503,7 +513,10 @@ export const MathBlock = (props: MathBlockProps) => {
 
     if (measuredWidth > 0) {
       setNaturalWidth(measuredWidth);
-      constrainedContent.notifyHeightChangeAcrossFrames();
+      (
+        owner?.notifySizeChange ||
+        constrainedContent!.notifyHeightChangeAcrossFrames
+      )();
     }
     return measuredWidth > 0;
   };
@@ -523,14 +536,16 @@ export const MathBlock = (props: MathBlockProps) => {
           ? "live"
           : "pending";
 
-  const handleClick = (event: MouseEvent) => {
-    const target = event.target;
-    if (target instanceof Element && target.closest("[data-side-image]")) {
-      event.stopPropagation();
-      return;
-    }
-    constrainedContent.handleClick(event);
-  };
+  const handleClick = constrainedContent
+    ? (event: MouseEvent) => {
+        const target = event.target;
+        if (target instanceof Element && target.closest("[data-side-image]")) {
+          event.stopPropagation();
+          return;
+        }
+        constrainedContent.handleClick(event);
+      }
+    : undefined;
 
   onMount(() => {
     const unsubscribePrerenderedMathJaxCache =
@@ -621,12 +636,14 @@ export const MathBlock = (props: MathBlockProps) => {
           renderedBy,
         )}
         data-horizontal-inspectable={
-          constrainedContent.constrained() ? undefined : "true"
+          constrainedContent && !constrainedContent.constrained()
+            ? "true"
+            : undefined
         }
         class={twJoin(
           "mathblock",
           merged.class,
-          constrainedContent.transitionsEnabled()
+          constrainedContent?.transitionsEnabled()
             ? [
                 "transition-[width]",
                 "duration-500",
@@ -642,7 +659,7 @@ export const MathBlock = (props: MathBlockProps) => {
           boxSizing: "border-box",
         })}
         onClick={handleClick}
-        onTransitionEnd={constrainedContent.handleTransitionEnd}
+        onTransitionEnd={constrainedContent?.handleTransitionEnd}
         ref={ref}
       >
         {activePrerenderedMathJax() ? (

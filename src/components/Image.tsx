@@ -1,3 +1,4 @@
+import { useConstraintOwner } from "~/store/ConstraintOwner";
 import {
   ParentProps,
   createMemo,
@@ -61,11 +62,14 @@ const Image = (props: ImageProps) => {
   };
 
   const displayWidth = () => authorWidth() || naturalImageWidth();
-  const constrainedContent = useConstrainedContent({
-    naturalWidth: displayWidth,
-    initiallyConstrained: merged.constrained,
-    clickDisabled: () => store.margin_mode,
-  });
+  const owner = useConstraintOwner();
+  const constrainedContent = owner
+    ? undefined
+    : useConstrainedContent({
+        naturalWidth: displayWidth,
+        initiallyConstrained: merged.constrained,
+        clickDisabled: () => store.margin_mode,
+      });
 
   const intrinsicAspectRatio = () => {
     if (merged.width && merged.height) return "";
@@ -83,11 +87,13 @@ const Image = (props: ImageProps) => {
     return width ? `${width}px` : "";
   };
 
-  const scale = createMemo(() => ({
-    scale: constrainedContent.targetScale(),
-    name: props.src,
-    after_first_click: constrainedContent.afterFirstClick(),
-  }));
+  const scale =
+    owner?.scale ??
+    createMemo(() => ({
+      scale: constrainedContent?.targetScale() ?? 1,
+      name: props.src,
+      after_first_click: constrainedContent?.afterFirstClick() ?? false,
+    }));
 
   const handleImageLoad = () => {
     const widthWasMissing = !naturalImageWidth();
@@ -97,7 +103,10 @@ const Image = (props: ImageProps) => {
     if (heightWasMissing) setNaturalImageHeight(image_element.naturalHeight);
 
     if (widthWasMissing || heightWasMissing) {
-      constrainedContent.notifyHeightChangeAcrossFrames();
+      (
+        owner?.notifySizeChange ||
+        constrainedContent!.notifyHeightChangeAcrossFrames
+      )();
     }
   };
 
@@ -110,7 +119,7 @@ const Image = (props: ImageProps) => {
       styleWidth && !heightOnly
         ? `min(${availableWidth}, ${styleWidth})`
         : styleWidth;
-    const width = constrainedContent.constrained()
+    const width = constrainedContent?.constrained()
       ? constrainedWidth || "auto"
       : styleWidth || "auto";
 
@@ -122,7 +131,7 @@ const Image = (props: ImageProps) => {
       height,
       aspectRatio: aspectRatio || undefined,
       maxWidth:
-        constrainedContent.constrained() && heightOnly
+        constrainedContent?.constrained() && heightOnly
           ? availableWidth
           : "none",
       boxSizing: "border-box",
@@ -130,6 +139,7 @@ const Image = (props: ImageProps) => {
   };
 
   onMount(() => {
+    if (!constrainedContent) return;
     const constrainFromPanRecenter = () => constrainedContent.constrain();
     imageWrapper.addEventListener(
       PAN_RECENTER_CONSTRAIN_IMAGE_EVENT,
@@ -150,10 +160,14 @@ const Image = (props: ImageProps) => {
           ref={imageWrapper}
           class={twJoin("relative flex items-center justify-center w-fit")}
           data-pan-recenter-constrain-image={
-            constrainedContent.constrained() ? undefined : "true"
+            constrainedContent && !constrainedContent.constrained()
+              ? "true"
+              : undefined
           }
           data-horizontal-inspectable={
-            constrainedContent.constrained() ? undefined : "true"
+            constrainedContent && !constrainedContent.constrained()
+              ? "true"
+              : undefined
           }
         >
           <ImageOrSideImage
@@ -165,17 +179,17 @@ const Image = (props: ImageProps) => {
             side_image={false}
             local_url={merged.local_url}
             onLoad={handleImageLoad}
-            onClick={constrainedContent.handleClick}
-            onTransitionEnd={constrainedContent.handleTransitionEnd}
+            onClick={constrainedContent?.handleClick}
+            onTransitionEnd={constrainedContent?.handleTransitionEnd}
             style={imageStyle()}
             class={twJoin(
               merged.class,
-              constrainedContent.transitionsEnabled() && [
+              constrainedContent?.transitionsEnabled() && [
                 "transition-[width,max-width]",
                 "duration-500",
                 "ease-[cubic-bezier(0.4, 0, 0.2, 1)]",
               ],
-              !constrainedContent.transitionsEnabled() && "transition-none",
+              !constrainedContent?.transitionsEnabled() && "transition-none",
             )}
           />
           {merged.children}

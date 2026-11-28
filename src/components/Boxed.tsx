@@ -1,14 +1,132 @@
-const Boxed = (props: any) => {
-  return (
-    <div class="flex justify-center">
-      <div
-        class="inline-block border border-red px-[1.4em] py-[1.2em] my-[1.5em] mx-4"
-        style={props.style}
-      >
-        {props.children}
+import {
+  createMemo,
+  createSignal,
+  onCleanup,
+  onMount,
+  ParentProps,
+} from "solid-js";
+import useConstrainedContent from "~/hooks/useConstrainedContent";
+import {
+  ConstraintOwnerContext,
+  useConstraintOwner,
+} from "~/store/ConstraintOwner";
+import { ScaleProvider } from "~/store/ScaleProvider";
+import { PAN_RECENTER_CONSTRAIN_IMAGE_EVENT } from "~/constants";
+import styleJoin from "~/utils/styleJoin";
+import SharedProps from "./types/SharedProps";
+
+type BoxedProps = ParentProps<SharedProps & { constrained?: boolean }>;
+const frameClass = "inline-block border border-red px-[1.4em] py-[1.2em]";
+
+const Boxed = (props: BoxedProps) => {
+  // Nested boxes participate in the outer box's single transform as well.
+  if (useConstraintOwner())
+    return (
+      <div class="flex justify-center my-[1.5em]">
+        <div class={frameClass} style={props.style}>
+          {props.children}
+        </div>
       </div>
-    </div>
+    );
+  let content!: HTMLDivElement;
+  let frame!: HTMLDivElement;
+  let measureFrame = 0;
+  const [size, setSize] = createSignal({ width: 0, height: 0 });
+  const constraint = useConstrainedContent({
+    naturalWidth: () => size().width,
+    initiallyConstrained: props.constrained ?? true,
+  });
+  const measure = () => {
+    if (!content) return;
+    // Layout dimensions exclude our transform; never measure the scaled rect.
+    const width = content.offsetWidth,
+      height = content.offsetHeight;
+    if (size().width === width && size().height === height) return;
+    setSize({ width, height });
+    constraint.notifyHeightChangeAcrossFrames();
+  };
+  const scheduleMeasure = () => {
+    cancelAnimationFrame(measureFrame);
+    measureFrame = requestAnimationFrame(measure);
+  };
+  const scale = createMemo(() => ({
+    scale: constraint.targetScale(),
+    name: props.id || "Boxed",
+    after_first_click: constraint.afterFirstClick(),
+  }));
+  onMount(() => {
+    measure();
+    const observer = new ResizeObserver(scheduleMeasure);
+    observer.observe(content);
+    const recenter = () => constraint.constrain();
+    frame.addEventListener(PAN_RECENTER_CONSTRAIN_IMAGE_EVENT, recenter);
+    onCleanup(() => {
+      observer.disconnect();
+      cancelAnimationFrame(measureFrame);
+      frame.removeEventListener(PAN_RECENTER_CONSTRAIN_IMAGE_EVENT, recenter);
+    });
+  });
+  const transition = () =>
+    constraint.transitionsEnabled() ? "500ms cubic-bezier(0.4,0,0.2,1)" : "0s";
+  return (
+    <ConstraintOwnerContext.Provider
+      value={{ scale, notifySizeChange: scheduleMeasure }}
+    >
+      <ScaleProvider scale={scale}>
+        <div class="flex justify-center my-[1.5em]" id={props.id}>
+          <div
+            ref={frame}
+            data-boxed-constrained={constraint.constrained()}
+            data-horizontal-inspectable={
+              constraint.constrained() ? undefined : "true"
+            }
+            data-pan-recenter-constrain-image={
+              constraint.constrained() ? undefined : "true"
+            }
+            style={{
+              position: "relative",
+              "flex-shrink": 0,
+              // CSS transforms retain the unscaled layout overflow. Contain it
+              // while fitted; expanded boxes remain available to page panning.
+              overflow: constraint.constrained() ? "clip" : "visible",
+              width: size().width
+                ? `${size().width * constraint.targetScale()}px`
+                : undefined,
+              height: size().height
+                ? `${size().height * constraint.targetScale()}px`
+                : undefined,
+              transition: `width ${transition()}, height ${transition()}`,
+            }}
+            onTransitionEnd={constraint.handleTransitionEnd}
+            onClick={(event) => {
+              if (
+                event.target instanceof Element &&
+                event.target.closest(
+                  "a, button, input, textarea, select, .t-3003, [contenteditable='true']",
+                )
+              )
+                return;
+              constraint.handleClick(event);
+            }}
+          >
+            <div
+              ref={content}
+              data-boxed-content
+              class={frameClass}
+              style={styleJoin(props.style, {
+                width: "max-content",
+                boxSizing: "border-box",
+                transformOrigin: "top left",
+                transform: `scale(${constraint.targetScale()})`,
+                transition: `transform ${transition()}`,
+              })}
+            >
+              {props.children}
+            </div>
+          </div>
+        </div>
+      </ScaleProvider>
+    </ConstraintOwnerContext.Provider>
   );
 };
-
 export default Boxed;

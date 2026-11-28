@@ -115,6 +115,12 @@ td {
   max-width: 100%;
   margin: auto;
 }
+
+/* MathJax's decorative hover rectangle can disappear on pointer-down. Keep
+   the underlying equation as the stable click target for its owning box. */
+[data-boxed-content] .MathJax [data-sre-highlighter-added] {
+  pointer-events: none;
+}
 .mathblock .MathJax svg {
   display: block;
   margin-inline: auto;
