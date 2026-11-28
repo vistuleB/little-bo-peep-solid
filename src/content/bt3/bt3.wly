@@ -555,14 +555,12 @@
     by the red triangle,
     whose hypotenuse is $c$,
     on the other hand,
-    since $c$ is the hypotenuse of that triangle
-    and $a$ and $b$ are its legs, while the blue
-    triangle gives us
 
     $$
     e^2 = c^2 + d^2
     $$
 
+    by the blue triangle,
     since $e$ is the hypotenuse of that triangle,
     and $c$ and $d$ are its legs.
 
