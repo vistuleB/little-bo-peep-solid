@@ -16,15 +16,34 @@ import styleJoin from "~/utils/styleJoin";
 import SharedProps from "./types/SharedProps";
 
 type BoxedProps = ParentProps<SharedProps & { constrained?: boolean }>;
-const frameClass = "inline-block border border-red px-[1.4em] py-[1.2em]";
+// Retain the original border's layout space; the visible stroke is independent
+// of the content transform and never changes the measured natural dimensions.
+const frameClass =
+  "relative inline-block border border-transparent px-[1.4em] py-[1.2em]";
+const BoxOutline = (props: { scale?: number }) => (
+  <div
+    aria-hidden="true"
+    data-boxed-outline
+    class="border-red"
+    style={{
+      position: "absolute",
+      inset: "0",
+      "border-style": "solid",
+      "border-width": `${1 / (props.scale || 1)}px`,
+      "pointer-events": "none",
+    }}
+  />
+);
 
 const Boxed = (props: BoxedProps) => {
   // Nested boxes participate in the outer box's single transform as well.
-  if (useConstraintOwner())
+  const owner = useConstraintOwner();
+  if (owner)
     return (
       <div class="flex justify-center my-[1.5em]">
         <div class={frameClass} style={props.style}>
           {props.children}
+          <BoxOutline scale={owner.scale().scale} />
         </div>
       </div>
     );
@@ -123,6 +142,7 @@ const Boxed = (props: BoxedProps) => {
             >
               {props.children}
             </div>
+            <BoxOutline />
           </div>
         </div>
       </ScaleProvider>
