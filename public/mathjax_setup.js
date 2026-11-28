@@ -95,6 +95,9 @@ window.MathJax = {
   },
   options: {
     enableMenu: false,
+    // LBP owns equation/box click interactions; do not attach MathJax's
+    // interactive explorer, which also opens its expression-help tooltip.
+    enableExplorer: false,
   },
   startup: {
     ready: () => {
