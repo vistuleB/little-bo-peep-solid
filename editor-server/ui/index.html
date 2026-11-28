@@ -88,7 +88,41 @@
         </details>
       </main>
       <main id="source" hidden>
-        <button id="file-picker">Choose a .wly file ▾</button>
+        <div class="source-tools">
+          <button id="file-picker">Choose a .wly file ▾</button>
+          <button
+            id="editor-undo"
+            class="mobile-source-tool"
+            aria-label="Undo"
+            title="Undo"
+          >
+            ↶
+          </button>
+          <button
+            id="editor-redo"
+            class="mobile-source-tool"
+            aria-label="Redo"
+            title="Redo"
+          >
+            ↷
+          </button>
+          <button
+            id="insert-dollar"
+            class="mobile-source-tool"
+            aria-label="Insert dollar sign"
+            title="Insert $"
+          >
+            $
+          </button>
+          <button
+            id="toggle-comment"
+            class="mobile-source-tool"
+            aria-label="Toggle comments on selected lines"
+            title="Toggle comments"
+          >
+            !!
+          </button>
+        </div>
         <div id="source-meta" class="muted"></div>
         <textarea
           id="editor"

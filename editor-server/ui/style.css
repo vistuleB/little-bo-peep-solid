@@ -173,8 +173,26 @@ main {
   gap: 9px;
 }
 #file-picker {
+  flex: 1;
+  min-width: 0;
   text-align: left;
   overflow-wrap: anywhere;
+}
+.source-tools {
+  display: flex;
+  gap: 6px;
+}
+.mobile-source-tool {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 18px;
+  padding: 8px;
+}
+@media (pointer: coarse), (max-width: 600px) {
+  .mobile-source-tool {
+    display: block;
+  }
 }
 #editor {
   flex: 1;

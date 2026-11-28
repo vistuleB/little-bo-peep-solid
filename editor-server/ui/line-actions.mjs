@@ -168,6 +168,59 @@ function dropSelection(editor) {
   }
 }
 
+export function toggleEditorComments(editor) {
+  if (editor.readOnly || editor.disabled) return;
+  const start = editor.selectionStart,
+    end = editor.selectionEnd;
+  const edit = commentLines(editor.value, start, end);
+  if (!edit) return;
+  const direction = editor.selectionDirection;
+  const top = editor.scrollTop,
+    left = editor.scrollLeft;
+  editor.focus({ preventScroll: true });
+  editor.setSelectionRange(edit.from, edit.to);
+  if (editor.ownerDocument.execCommand("insertText", false, edit.text))
+    editor.setSelectionRange(edit.start, edit.end, direction);
+  else editor.setSelectionRange(start, end, direction);
+  editor.scrollTop = top;
+  editor.scrollLeft = left;
+}
+
+export function undoEditor(editor, redo = false) {
+  if (editor.disabled || editor.readOnly) return;
+  const before = editor.value;
+  editor.focus({ preventScroll: true });
+  if (!editor.ownerDocument.execCommand(redo ? "redo" : "undo")) return;
+  const after = editor.value;
+  if (before === after) return;
+  let start = 0,
+    oldEnd = before.length,
+    end = after.length;
+  while (start < oldEnd && start < end && before[start] === after[start])
+    start++;
+  while (
+    oldEnd > start &&
+    end > start &&
+    before[oldEnd - 1] === after[end - 1]
+  ) {
+    oldEnd--;
+    end--;
+  }
+  editor.setSelectionRange(start, end);
+  const { top, height } = lineViewport(editor);
+  editor.scrollTop = Math.max(0, top(start) - height * 2);
+  const style = editor.ownerDocument.defaultView.getComputedStyle(editor);
+  const context = editor.ownerDocument.createElement("canvas").getContext("2d");
+  if (context) {
+    context.font = style.font;
+    const prefix = after
+      .slice(lineStart(after, start), start)
+      .replace(/\t/g, "    ");
+    const x = context.measureText(prefix).width;
+    editor.scrollLeft = Math.max(0, x - editor.clientWidth / 3);
+  }
+}
+
 export function installLineActions(editor) {
   const win = editor.ownerDocument.defaultView;
   let leftOption = false;
@@ -206,19 +259,7 @@ export function installLineActions(editor) {
       (event.key === "/" || (event.code === "Slash" && !event.shiftKey))
     ) {
       event.preventDefault();
-      const start = editor.selectionStart,
-        end = editor.selectionEnd;
-      const edit = commentLines(editor.value, start, end);
-      if (!edit) return;
-      const direction = editor.selectionDirection;
-      const top = editor.scrollTop,
-        left = editor.scrollLeft;
-      editor.setSelectionRange(edit.from, edit.to);
-      if (editor.ownerDocument.execCommand("insertText", false, edit.text))
-        editor.setSelectionRange(edit.start, edit.end, direction);
-      else editor.setSelectionRange(start, end, direction);
-      editor.scrollTop = top;
-      editor.scrollLeft = left;
+      toggleEditorComments(editor);
       return;
     }
     if (
