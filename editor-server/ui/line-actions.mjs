@@ -186,6 +186,41 @@ export function toggleEditorComments(editor) {
   editor.scrollLeft = left;
 }
 
+export function undoEditor(editor, redo = false) {
+  if (editor.disabled || editor.readOnly) return;
+  const before = editor.value;
+  editor.focus({ preventScroll: true });
+  if (!editor.ownerDocument.execCommand(redo ? "redo" : "undo")) return;
+  const after = editor.value;
+  if (before === after) return;
+  let start = 0,
+    oldEnd = before.length,
+    end = after.length;
+  while (start < oldEnd && start < end && before[start] === after[start])
+    start++;
+  while (
+    oldEnd > start &&
+    end > start &&
+    before[oldEnd - 1] === after[end - 1]
+  ) {
+    oldEnd--;
+    end--;
+  }
+  editor.setSelectionRange(start, end);
+  const { top, height } = lineViewport(editor);
+  editor.scrollTop = Math.max(0, top(start) - height * 2);
+  const style = editor.ownerDocument.defaultView.getComputedStyle(editor);
+  const context = editor.ownerDocument.createElement("canvas").getContext("2d");
+  if (context) {
+    context.font = style.font;
+    const prefix = after
+      .slice(lineStart(after, start), start)
+      .replace(/\t/g, "    ");
+    const x = context.measureText(prefix).width;
+    editor.scrollLeft = Math.max(0, x - editor.clientWidth / 3);
+  }
+}
+
 export function installLineActions(editor) {
   const win = editor.ownerDocument.defaultView;
   let leftOption = false;
