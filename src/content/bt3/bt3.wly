@@ -561,8 +561,9 @@
     $$
 
     by the blue triangle,
-    since $e$ is the hypotenuse of that triangle,
-    and $c$ and $d$ are its legs.
+    whose hypotenuse is $e$.
+    !! since $e$ is the hypotenuse of that triangle,
+    !! and $c$ and $d$ are its legs.
 
     Orrrrrrrr...
 
@@ -572,7 +573,7 @@
         $$
 
     ...by using $c^2 = a^2+b^2$. (Take “$c^2$” in
-    “$e^2 = c^2 + d^2$” and replace by“$a^2 + b^2$.)
+    “$e^2 = c^2 + d^2$” and replace by “$a^2 + b^2$.)
     
     We thus have
     
