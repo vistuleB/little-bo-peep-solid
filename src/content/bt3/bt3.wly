@@ -546,13 +546,15 @@
     \ 
     |> Image
 
-    On the one hand, the red triangle gives
-    us
+    On the one hand,
 
     $$
     c^2 = a^2 + b^2
     $$
 
+    by the red triangle,
+    whose hypotenuse is $c$,
+    on the other hand,
     since $c$ is the hypotenuse of that triangle
     and $a$ and $b$ are its legs, while the blue
     triangle gives us
@@ -577,7 +579,9 @@
     We thus have
     
     |> Boxed
-    
+        $$
+        \overline{PQ} = \sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
+        $$
     
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
@@ -625,6 +629,7 @@
 !!     $a$ and $b$, which gives us a “general formula” for the
 !!     area:
 
+|> Section
     |> CodexSuggestion
 
         *Distance.*
