@@ -173,14 +173,23 @@ main {
   gap: 9px;
 }
 #file-picker {
-  flex: 1;
   min-width: 0;
   text-align: left;
   overflow-wrap: anywhere;
 }
 .source-tools {
-  display: flex;
+  display: none;
+  justify-content: flex-end;
   gap: 6px;
+  padding: 4px;
+}
+.editor-area {
+  flex: 1;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #dce2d8;
+  background: #fffefb;
 }
 .mobile-source-tool {
   display: none;
@@ -190,6 +199,9 @@ main {
   padding: 8px;
 }
 @media (pointer: coarse), (max-width: 600px) {
+  .source-tools {
+    display: flex;
+  }
   .mobile-source-tool {
     display: block;
   }
@@ -198,7 +210,7 @@ main {
   flex: 1;
   min-height: 100px;
   resize: none;
-  border: 1px solid #dce2d8;
+  border: 0;
   background: #fffefb;
   padding: 12px;
   font:
