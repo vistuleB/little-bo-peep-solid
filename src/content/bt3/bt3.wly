@@ -597,7 +597,17 @@
 |> Section
     
     *The distance formula in $n$ dimensions.*
-    Hello.
+    This time let $P$, $Q$ be points 
+    with four coordinates, i.e., points
+    in 4D: put
+    
+    $$
+    \, P = (x_1, x_2, x_3, x_4),
+    $$
+    
+    $$
+    \, Q = (y_1, y_2, y_3, y_4).
+    $$
     
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
