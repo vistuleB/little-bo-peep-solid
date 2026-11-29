@@ -900,3 +900,11 @@ img + .t-3003:hover {
 .mobile-elevator button:active {
   stroke: var(--arrow-pressed);
 }
+
+/* One interpolated number drives the entire box, including nested outlines.
+   The outline is painted without contributing to natural-size measurements. */
+@property --boxed-scale {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 1;
+}
