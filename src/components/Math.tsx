@@ -496,20 +496,9 @@ export const MathBlock = (props: MathBlockProps) => {
       return true;
     }
 
-    const previousRefWidth = ref.style.width;
-    const previousRefMaxWidth = ref.style.maxWidth;
-    const previousSvgMaxWidth = svg.style.maxWidth;
-    let measuredWidth = 0;
-    try {
-      ref.style.width = "max-content";
-      ref.style.maxWidth = "none";
-      svg.style.maxWidth = "none";
-      measuredWidth = parseFloat(getComputedStyle(svg).width);
-    } finally {
-      ref.style.width = previousRefWidth;
-      ref.style.maxWidth = previousRefMaxWidth;
-      svg.style.maxWidth = previousSvgMaxWidth;
-    }
+    // SVGLength resolves MathJax's font-relative width without temporarily
+    // removing constraints. Mutating width here interrupts active transitions.
+    const measuredWidth = svg.width.baseVal.value;
 
     if (measuredWidth > 0 && Math.abs(measuredWidth - naturalWidth()) > 0.1) {
       setNaturalWidth(measuredWidth);
@@ -654,7 +643,7 @@ export const MathBlock = (props: MathBlockProps) => {
           merged.class,
           constrainedContent?.transitionsEnabled()
             ? [
-                "transition-[width]",
+                "transition-[max-width]",
                 "duration-500",
                 "ease-[cubic-bezier(0.4,0,0.2,1)]",
               ]
@@ -666,8 +655,12 @@ export const MathBlock = (props: MathBlockProps) => {
           // Let the browser resolve MathJax's font-relative SVG dimensions.
           // A cached pixel width can shrink even a single glyph after fonts load.
           width: "max-content",
-          maxWidth: constrainedContent?.constrained()
-            ? "calc(100vw - 2 * var(--mobile-text-column-side-inset))"
+          maxWidth: constrainedContent
+            ? `${
+                constrainedContent.constrained()
+                  ? constrainedContent.availableWidth()
+                  : naturalWidth() || constrainedContent.availableWidth()
+              }px`
             : "none",
           boxSizing: "border-box",
         })}
