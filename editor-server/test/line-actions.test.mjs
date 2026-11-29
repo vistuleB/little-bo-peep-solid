@@ -110,3 +110,21 @@ test("delete removes touched lines including their separator at EOF", async () =
     assert.equal(edit.start, edit.end);
   }
 });
+
+test("Return carries indentation and consumes following horizontal whitespace", async () => {
+  const { newlineEdit } = await import("../ui/line-actions.mjs");
+  for (const [value, start, end, expected] of [
+    ["    hello   world", 9, 9, "    hello\n    world"],
+    ["hello \t world", 5, 5, "hello\nworld"],
+    ["    hello", 2, 2, "  \n  hello"],
+    ["  one old   two", 5, 9, "  one\n  two"],
+    ["  one  \n  two", 5, 5, "  one\n  \n  two"],
+    ["  one", 5, 5, "  one\n  "],
+  ]) {
+    const edit = newlineEdit(value, start, end);
+    assert.equal(
+      value.slice(0, edit.from) + edit.text + value.slice(edit.to),
+      expected,
+    );
+  }
+});

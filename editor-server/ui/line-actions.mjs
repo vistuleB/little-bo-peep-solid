@@ -342,10 +342,25 @@ export function moveEditorLines(editor, up = false) {
   } else editor.setSelectionRange(start, end, direction);
 }
 
-export function editorReturnText(editor) {
-  const preceding = editor.value.slice(0, editor.selectionStart);
+export function newlineEdit(value, start, end) {
+  const preceding = value.slice(0, start);
   const line = preceding.slice(preceding.lastIndexOf("\n") + 1);
-  return "\n" + line.match(/^[ \t]*/)[0];
+  const indent = line.match(/^[ \t]*/)[0];
+  const followingSpace = value.slice(end).match(/^[ \t]*/)[0].length;
+  return { from: start, to: end + followingSpace, text: "\n" + indent };
+}
+
+export function insertEditorReturn(editor) {
+  if (editor.readOnly || editor.disabled) return false;
+  const start = editor.selectionStart,
+    end = editor.selectionEnd;
+  const direction = editor.selectionDirection;
+  const edit = newlineEdit(editor.value, start, end);
+  editor.setSelectionRange(edit.from, edit.to);
+  if (editor.ownerDocument.execCommand("insertText", false, edit.text))
+    return true;
+  editor.setSelectionRange(start, end, direction);
+  return false;
 }
 
 function touchedLines(text, start, end) {
