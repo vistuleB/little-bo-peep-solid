@@ -609,13 +609,60 @@
     $x_4 \in \rr$, and
     
     $$
-    \, Q = (X_1,\, X_2,\, X_3,\, X_4)\,
+    \, Q = (y_1,\,\rt{0.1} y_2,\,\rt{0.1} y_3,\,\rt{0.1} y_4)\,
     $$
     
-    for some values $X_1$, $X_2$, $X_3$,
-    $X_4 \in \rr$.
+    for some other values $y_1$, $y_2$, $y_3$,
+    $y_4 \in \rr$. (Well, “other” or not: maybe $x_1 = y_1$
+    or not, maybe $x_2 = y_2$ or not, etc.) (Why did
+    we even start talking about this “other” thing?)
     
-    Then, extrapolating  
+    Then, extrapolating from our lower-dimensional
+    formulas, 
+    !! and without further self-doubt,
+    !! appeal to “geometry”,
+    we _define_
+
+    |> Boxed
+        $$
+        \sqrt{(x_1-y_1)^2 + (x_2-y_2)^2 + (x_3-y_3)^2 + (x_4-y_4)^2}
+        $$
+
+    as the distance from $P$ to $Q$, without further
+    self-doubt or appeal to “geometry”, in
+    this case.
+
+    !! (What are drawings in 4D anyway?)
+
+    For the $n$-dimensional case, we have
+
+    $$
+    P = (x_1, \ldots, x_n)
+    $$
+
+    for some values $x_1$, ..., $x_n \in \rr$,
+    and
+
+    $$
+    Q = (y_1, \ldots, y_n)
+    $$
+
+    for some other (“other”) values $y_1$, ...,
+    $y_n \in \rr$, and we define
+
+    |> Boxed
+        $$
+        \ov{PQ} = \sqrt{(x_1 - y_1)^2 + ... + (x_n - y_n)^2}
+        $$
+
+    as a generalization of the above distance
+    formulas.
+
+    !! (The truth is that our proofs for 2D and 3D—the
+    !! Pythagorean Theorem itself—were on shaky grounds,
+    !! by relying )
+
+
     
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
