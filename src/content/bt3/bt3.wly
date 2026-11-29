@@ -577,6 +577,12 @@
     
     We thus have
     
+    $$
+    \overline{PQ}^2 = (x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2
+    $$
+    
+    or
+    
     |> Boxed
         $$
         \overline{PQ} = \sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
