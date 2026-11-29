@@ -26,7 +26,7 @@ function editIndentation(value, start, end, outdent, wholeLines) {
   const edits = lines.map((line) => {
     let removed = outdent ? line.match(/^(?:\t| {1,4})/)?.[0].length || 0 : 0;
     let added = outdent ? 0 : 4;
-    if (wholeLines) {
+    if (wholeLines || outdent) {
       const prefix = line.match(/^[ \t]*/)[0];
       let columns = 0;
       for (const char of prefix)
@@ -35,7 +35,6 @@ function editIndentation(value, start, end, outdent, wholeLines) {
       added = outdent
         ? Math.max(0, Math.floor((columns - 1) / 4) * 4)
         : (Math.floor(columns / 4) + 1) * 4;
-      if (!line.trim()) removed = added = 0;
     }
     const edit = { offset, removed, added };
     offset += line.length + 1;
