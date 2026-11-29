@@ -1,3 +1,4 @@
+import { installBuildLogFollow } from "./build-log-follow.mjs";
 import { installMathTools } from "./math-tools.mjs";
 import { followVisualViewport } from "./visual-viewport.mjs";
 import { indentationEdit, lineIndentationEdit } from "./indentation.mjs";
@@ -60,6 +61,7 @@ const state = {
   buildStarting: false,
   buildPanel: false,
 };
+const buildLog = installBuildLogFollow($("#preview-log"));
 const placesKey = "editor-branch-places-v1";
 let places = {};
 try {
@@ -1080,7 +1082,7 @@ async function build(production = false, scratch = false, background = false) {
   state.jobBranch = state.branch;
   state.jobStatus = "queued";
   state.buildPanel = !background;
-  $("#preview-log").textContent = "Preparing current editor contents…";
+  buildLog.reset("Preparing current editor contents…");
   if (!background) mode("preview");
   update();
   try {
@@ -1098,7 +1100,7 @@ async function build(production = false, scratch = false, background = false) {
     poll(job.id);
   } catch (error) {
     state.jobStatus = "failed";
-    $("#preview-log").textContent = error.message;
+    buildLog.setText(error.message);
     $("#log").textContent = error.message;
     $("#build-log").open = true;
   } finally {
@@ -1113,12 +1115,8 @@ async function poll(id) {
     if (id !== state.job) return;
     state.jobStatus = job.status;
     $("#log").textContent = job.log || job.status;
-    const terminal = $("#preview-log");
-    const atBottom =
-      terminal.scrollHeight - terminal.scrollTop - terminal.clientHeight < 32;
-    terminal.textContent = job.log || job.status;
+    buildLog.setText(job.log || job.status);
     update();
-    if (atBottom) terminal.scrollTop = terminal.scrollHeight;
     if (running(job.status)) {
       setTimeout(() => poll(id), 1000);
       return;

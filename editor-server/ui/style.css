@@ -514,6 +514,7 @@ nav button span {
   padding: 7px 10px;
 }
 #preview-log {
+  overflow-anchor: none;
   flex: 1;
   min-height: 0;
   max-height: none;
@@ -530,11 +531,6 @@ nav button span {
   display: flex;
   gap: 8px;
   padding: 10px 12px;
-}
-/* Keep the live output above a proportional empty area, not a fixed pixel cap. */
-#build-terminal.is-running::after {
-  content: "";
-  flex: 0 0 30%;
 }
 #build-terminal.is-running #build-status::before {
   content: "";
