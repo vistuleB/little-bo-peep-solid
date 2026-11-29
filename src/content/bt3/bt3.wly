@@ -602,21 +602,20 @@
     in 4D: put
     
     $$
-    \, P = (x_1,x_2, x_3, x_4),
+    \, P = (x_1,\, x_2,\, x_3,\, x_4),
     $$
     
     for some values $x_1$, $x_2$, $x_3$,
-    $x_4$, and
+    $x_4 \in \rr$, and
     
     $$
-    \, Q = (X_1, X_2, X_3, X_4)\,
+    \, Q = (X_1,\, X_2,\, X_3,\, X_4)\,
     $$
     
     for some values $X_1$, $X_2$, $X_3$,
-    $X_4$.
-    !! $$
-    !! \, Q = (y_1, y_2, y_3, y_4).
-    !! $$
+    $X_4 \in \rr$.
+    
+    Then, extrapolating  
     
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
