@@ -102,6 +102,19 @@ window.MathJax = {
   startup: {
     ready: () => {
       MathJax.startup.defaultReady();
+      // MathJax 4's menu constructor derives enableExplorer from its saved
+      // enrichment settings, overriding the option above even with no menu.
+      // Apply our interaction policy to the constructed document before the
+      // startup promise begins typesetting (also works with MathJax 3).
+      const document = MathJax.startup.document;
+      const options = document.options;
+      // MathJax 3 checks the saved explorer preference again on each typeset.
+      if (document.menu?.settings) {
+        document.menu.settings.explorer = false;
+        document.menu.settings.help = false;
+      }
+      options.enableExplorer = false;
+      if ("enableExplorerHelp" in options) options.enableExplorerHelp = false;
       MathJax.startup.promise.then(() => {
         window.__LBP_MATHJAX_READY__ = true;
         // document.querySelectorAll(".hidden-on-startup").forEach((elem) => {
