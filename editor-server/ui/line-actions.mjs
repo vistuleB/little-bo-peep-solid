@@ -346,6 +346,16 @@ export function newlineEdit(value, start, end) {
   const preceding = value.slice(0, start);
   const line = preceding.slice(preceding.lastIndexOf("\n") + 1);
   const indent = line.match(/^[ \t]*/)[0];
+  if (start === end && indent.length === line.length) {
+    // Move the original line intact. Only the blank line left above is rounded.
+    let columns = 0;
+    for (const char of indent) columns += char === "\t" ? 4 - (columns % 4) : 1;
+    return {
+      from: start - indent.length,
+      to: start,
+      text: " ".repeat(Math.floor(columns / 4) * 4) + "\n" + indent,
+    };
+  }
   const followingSpace = value.slice(end).match(/^[ \t]*/)[0].length;
   return { from: start, to: end + followingSpace, text: "\n" + indent };
 }

@@ -116,7 +116,7 @@ test("Return carries indentation and consumes following horizontal whitespace", 
   for (const [value, start, end, expected] of [
     ["    hello   world", 9, 9, "    hello\n    world"],
     ["hello \t world", 5, 5, "hello\nworld"],
-    ["    hello", 2, 2, "  \n  hello"],
+    ["    hello", 2, 2, "\n    hello"],
     ["  one old   two", 5, 9, "  one\n  two"],
     ["  one  \n  two", 5, 5, "  one\n  \n  two"],
     ["  one", 5, 5, "  one\n  "],
@@ -143,6 +143,25 @@ test("Writerly marker uses caret, column zero, or rounded leading indentation", 
     ["", 0, 0, "|> "],
   ]) {
     const edit = writerlyMarkerEdit(value, start, end);
+    assert.equal(
+      value.slice(0, edit.from) + edit.text + value.slice(edit.to),
+      expected,
+    );
+  }
+});
+
+test("Return inside indentation moves the original line intact and rounds the blank line down", async () => {
+  const { newlineEdit } = await import("../ui/line-actions.mjs");
+  for (const [value, caret, expected] of [
+    ["      text", 5, "    \n      text"],
+    ["      text", 6, "    \n      text"],
+    ["      text", 0, "\n      text"],
+    ["        text", 4, "    \n        text"],
+    ["first\n      text", 9, "first\n\n      text"],
+    ["\t  text", 2, "    \n\t  text"],
+    ["      ", 5, "    \n      "],
+  ]) {
+    const edit = newlineEdit(value, caret, caret);
     assert.equal(
       value.slice(0, edit.from) + edit.text + value.slice(edit.to),
       expected,
