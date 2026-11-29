@@ -130,9 +130,12 @@ function revealSelectionEnd(editor, up) {
     ? Math.max(0, row(editor.selectionStart) - 1)
     : Math.min(lastRow, row(selectedEnd) + 1);
   const top = padding + target * height;
+  const tools = editor.parentElement.querySelector(".source-tools");
+  const visibleHeight =
+    editor.clientHeight - (tools?.getBoundingClientRect().height || 0) - 12;
   if (top < editor.scrollTop) editor.scrollTop = top;
-  else if (top + height > editor.scrollTop + editor.clientHeight)
-    editor.scrollTop = top + height - editor.clientHeight;
+  else if (top + height > editor.scrollTop + visibleHeight)
+    editor.scrollTop = top + height - visibleHeight;
 }
 
 function dropSelection(editor) {
@@ -321,13 +324,26 @@ export function installLineActions(editor) {
       revealSelectionEnd(editor, event.code === "KeyJ");
       return;
     }
-    const edit = moveLines(editor.value, start, end, event.code === "ArrowUp");
-    if (!edit) return;
-    const direction = editor.selectionDirection;
-    editor.setSelectionRange(edit.from, edit.to);
-    // Keep the native undo transaction used by Tab and Return.
-    if (editor.ownerDocument.execCommand("insertText", false, edit.text))
-      editor.setSelectionRange(edit.start, edit.end, direction);
-    else editor.setSelectionRange(start, end, direction);
+    moveEditorLines(editor, event.code === "ArrowUp");
   });
+}
+
+export function moveEditorLines(editor, up = false) {
+  if (editor.readOnly || editor.disabled) return;
+  const start = editor.selectionStart,
+    end = editor.selectionEnd;
+  const edit = moveLines(editor.value, start, end, up);
+  if (!edit) return;
+  const direction = editor.selectionDirection;
+  editor.setSelectionRange(edit.from, edit.to);
+  if (editor.ownerDocument.execCommand("insertText", false, edit.text)) {
+    editor.setSelectionRange(edit.start, edit.end, direction);
+    revealSelectionEnd(editor, up);
+  } else editor.setSelectionRange(start, end, direction);
+}
+
+export function editorReturnText(editor) {
+  const preceding = editor.value.slice(0, editor.selectionStart);
+  const line = preceding.slice(preceding.lastIndexOf("\n") + 1);
+  return "\n" + line.match(/^[ \t]*/)[0];
 }

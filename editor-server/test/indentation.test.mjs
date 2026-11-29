@@ -30,3 +30,18 @@ test("empty first line can be indented and normal Tab inserts at caret", () => {
     end: 6,
   });
 });
+
+test("mobile indentation advances nonblank lines to four-column stops", async () => {
+  const { lineIndentationEdit } = await import("../ui/indentation.mjs");
+  const text = " a\n      b\n    c\n   \n\td\nlast";
+  const end = text.indexOf("last");
+  const edit = lineIndentationEdit(text, 0, end);
+  assert.equal(edit.text, "    a\n        b\n        c\n   \n        d");
+  assert.equal(edit.end, end + 16);
+  assert.equal(
+    lineIndentationEdit(text, 0, end, true).text,
+    "a\n    b\nc\n   \nd",
+  );
+  assert.equal(lineIndentationEdit("  hello", 5, 5).text, "    hello");
+  assert.equal(lineIndentationEdit("  hello", 5, 5, true).text, "hello");
+});
