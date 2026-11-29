@@ -582,6 +582,7 @@
         \overline{PQ}^2 = (x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2
         $$
     
+    because $a^2 = (x_2 - x_1)^2$, $\ov{PQ} = e$, etc,
     or
     
     |> Boxed
