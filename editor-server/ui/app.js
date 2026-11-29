@@ -1,3 +1,4 @@
+import { followVisualViewport } from "./visual-viewport.mjs";
 import { indentationEdit } from "./indentation.mjs";
 import {
   installLineActions,
@@ -8,6 +9,7 @@ import { sourceCaret } from "./source-caret.mjs";
 import { rememberPosition, restorePosition } from "./editor-position.mjs";
 import { needsBuild, running } from "./preview-state.mjs";
 const $ = (selector) => document.querySelector(selector);
+followVisualViewport($("#app"));
 const EDITOR_RELEASE = $('meta[name="editor-release"]').content;
 const EDITOR_VERSION = $('meta[name="editor-version"]').content;
 const releaseInfo = await fetch("/api/version", { cache: "no-store" }).then(
