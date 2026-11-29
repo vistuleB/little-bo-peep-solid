@@ -575,11 +575,12 @@
     ...by using $c^2 = a^2+b^2$. (Take “$c^2$” in
     “$e^2 = c^2 + d^2$” and replace by “$a^2 + b^2$”.)
   
-    Renaming the various squares  
+    Renaming symbols,
     
-    $$
-    \overline{PQ}^2 = (x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2
-    $$
+    |> Boxed
+        $$
+        \overline{PQ}^2 = (x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2
+        $$
     
     or
     
