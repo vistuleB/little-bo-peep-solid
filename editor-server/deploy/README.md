@@ -93,7 +93,7 @@ validation for a wildcard preview certificate. The editor port is bound only to
 loopback; Caddy exposes ports 80 and 443. The editor has a 3 GiB memory limit to
 leave room for the host and proxy on a 4 GiB machine.
 
-The deployment checkout lives at `/opt/tsc-editor/app`. Prepare root-readable
+The deployment checkout lives at `/opt/tsc-editor/app` and tracks `origin/codex/editor` (not a content branch). Update it with `git pull --ff-only origin codex/editor` before rebuilding the editor service. Prepare root-readable
 secrets under `/opt/tsc-editor/secrets` (directory mode 700, files mode 600):
 
 - `editor-token`: randomly generated sign-in token.

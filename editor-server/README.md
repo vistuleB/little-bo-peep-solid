@@ -1,6 +1,6 @@
 # Editing server V1
 
-This service owns a full clone and independent draft worktrees. It does not use or modify the checkout from which it is launched. `develop` and `codex-suggestions` need the editor infrastructure merged before their previews can be built.
+This service owns a full clone and independent draft worktrees. It does not use or modify the checkout from which it is launched. The service is developed and deployed from `codex/editor`, independently of the content branch being edited. Content branches need compatible renderer/preview integration, but do not need editor-server-only updates.
 
 ## Google sign-in
 
@@ -96,3 +96,9 @@ incoming changes before reading it; Preview then builds if necessary. The editor
 release plus the displayed book commit and build fingerprint identify the running
 logic. Deliberately navigating book history remains supported. Current served code
 has priority over keeping an old preview or browser session alive.
+
+## Independent editor development
+
+Use the `codex/editor` branch in the sibling `little-bo-peep-editor` worktree for editor-server changes. Deploy `/opt/tsc-editor/app` from `origin/codex/editor`. Do not routinely cherry-pick editor-only changes into `develop` or `codex-suggestions`.
+
+The service's `/data` repository and branch worktrees remain independent of its deployment checkout. Test editor changes against current content by selecting that content branch in the editor; do not merge content into the editor branch just for testing. Renderer and shared app changes still require deliberate integration into the relevant content branches.

@@ -370,3 +370,7 @@ for the full `dl.*` API.
 
 ## Working branch
 `develop` branch act as a main branch.
+
+## Editor deployment branch
+
+Editor-server work belongs on `codex/editor`, in the sibling `little-bo-peep-editor` worktree. The production editor checkout `/opt/tsc-editor/app` tracks `origin/codex/editor`. Do not cherry-pick editor-only changes into content branches. Content editing/preview uses its independently selected branch. Integrate renderer/app changes separately when needed. Increment `editor-server/VERSION` and report it on every deployment.
