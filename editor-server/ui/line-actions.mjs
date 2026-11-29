@@ -363,8 +363,8 @@ export function duplicateLines(text, start, end) {
     from: to,
     to,
     text: copy,
-    start: to + separator.length,
-    end: to + copy.length,
+    start: to + separator.length + (start - from),
+    end: to + separator.length + (end - from),
   };
 }
 
@@ -385,12 +385,33 @@ export function duplicateOrDeleteEditorLines(editor, duplicate = true) {
     start,
     end,
   );
+  const direction = editor.selectionDirection;
+  const scrollTop = editor.scrollTop,
+    scrollLeft = editor.scrollLeft;
   editor.setSelectionRange(edit.from, edit.to);
   const changed = duplicate
     ? editor.ownerDocument.execCommand("insertText", false, edit.text)
     : editor.ownerDocument.execCommand("delete");
   if (changed) {
-    editor.setSelectionRange(edit.start, edit.end, "forward");
-    revealSelectionEnd(editor, false);
-  } else editor.setSelectionRange(start, end);
+    editor.setSelectionRange(edit.start, edit.end, direction);
+    if (duplicate) {
+      // Native insertion may reveal the block's end. Restore the original
+      // viewport, then reveal only the first selected line in the lower copy.
+      const { top, height } = lineViewport(editor);
+      const tools = editor.parentElement.querySelector(".source-tools");
+      const visibleHeight = Math.max(
+        height,
+        editor.clientHeight - (tools?.getBoundingClientRect().height || 0) - 12,
+      );
+      editor.scrollTop = Math.max(
+        scrollTop,
+        top(edit.start) + height - visibleHeight,
+      );
+      editor.scrollLeft = scrollLeft;
+    } else revealSelectionEnd(editor, false);
+  } else {
+    editor.setSelectionRange(start, end, direction);
+    editor.scrollTop = scrollTop;
+    editor.scrollLeft = scrollLeft;
+  }
 }

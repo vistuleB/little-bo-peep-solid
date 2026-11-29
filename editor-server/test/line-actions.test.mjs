@@ -74,11 +74,11 @@ test("retraction fixes the opposite edge and collapses at that edge", async () =
   assert.deepEqual(retractLines("\n\nx", 0, 2, true), { start: 1, end: 2 });
 });
 
-test("duplicate selects the lower whole-line copy, including EOF and blank lines", async () => {
+test("duplicate preserves the selection shape in the lower copy, including EOF and blank lines", async () => {
   const { duplicateLines } = await import("../ui/line-actions.mjs");
   for (const [text, start, end, expected, selected] of [
-    ["one\ntwo\nthree", 5, 6, "one\ntwo\ntwo\nthree", "two\n"],
-    ["one\ntwo", 1, 5, "one\ntwo\none\ntwo", "one\ntwo"],
+    ["one\ntwo\nthree", 5, 6, "one\ntwo\ntwo\nthree", "w"],
+    ["one\ntwo", 1, 5, "one\ntwo\none\ntwo", "ne\nt"],
     ["one\ntwo", 0, 4, "one\none\ntwo", "one\n"],
     ["one\n", 4, 4, "one\n\n", ""],
     ["", 0, 0, "\n", ""],
@@ -88,6 +88,7 @@ test("duplicate selects the lower whole-line copy, including EOF and blank lines
     assert.equal(result, expected);
     assert.equal(result.slice(edit.start, edit.end), selected);
     assert.ok(edit.start > start);
+    assert.equal(edit.end - edit.start, end - start);
   }
 });
 
