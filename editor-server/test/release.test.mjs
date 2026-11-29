@@ -8,6 +8,7 @@ test("release fingerprints all logic and keeps a frozen asset snapshot", async (
   const root = await fs.mkdtemp(path.join(os.tmpdir(), "editor-release-"));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   await fs.mkdir(path.join(root, "ui"));
+  await fs.writeFile(path.join(root, "VERSION"), "4.1.0\n");
   for (const name of [
     "server.mjs",
     "builds.mjs",
@@ -18,6 +19,7 @@ test("release fingerprints all logic and keeps a frozen asset snapshot", async (
   ])
     await fs.writeFile(path.join(root, name), "original");
   let release = await captureRelease(root);
+  assert.equal(release.version, "v4.1.0");
   assert.equal((await captureRelease(root)).id, release.id);
   for (const name of [
     "server.mjs",
@@ -30,6 +32,7 @@ test("release fingerprints all logic and keeps a frozen asset snapshot", async (
     await fs.writeFile(path.join(root, name), "changed");
     const next = await captureRelease(root);
     assert.notEqual(next.id, release.id, name);
+    assert.equal(next.version, "v4.1.0");
     assert.equal(release.files.get(name).toString(), "original");
     release = next;
   }
