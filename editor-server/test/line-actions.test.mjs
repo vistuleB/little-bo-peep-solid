@@ -168,3 +168,18 @@ test("Return inside indentation moves the original line intact and rounds the bl
     );
   }
 });
+
+test("Return after a Writerly marker at a four-column boundary indents its child", async () => {
+  const { newlineEdit } = await import("../ui/line-actions.mjs");
+  for (const [value, expected] of [
+    ["|> Boxed", "\n    "],
+    ["    |> Note", "\n        "],
+    ["        |> Example", "\n            "],
+    ["\t|> Note", "\n\t    "],
+    ["  |> Note", "\n  "],
+    ["    text |> Note", "\n    "],
+    ["    !! |> Note", "\n    "],
+  ])
+    assert.equal(newlineEdit(value, value.length, value.length).text, expected);
+  assert.equal(newlineEdit("    |> Note   text", 11, 11).text, "\n        ");
+});

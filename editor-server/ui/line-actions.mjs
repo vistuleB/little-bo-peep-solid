@@ -357,7 +357,15 @@ export function newlineEdit(value, start, end) {
     };
   }
   const followingSpace = value.slice(end).match(/^[ \t]*/)[0].length;
-  return { from: start, to: end + followingSpace, text: "\n" + indent };
+  let columns = 0;
+  for (const char of indent) columns += char === "\t" ? 4 - (columns % 4) : 1;
+  const childIndent =
+    line.slice(indent.length).startsWith("|>") && columns % 4 === 0;
+  return {
+    from: start,
+    to: end + followingSpace,
+    text: "\n" + indent + (childIndent ? "    " : ""),
+  };
 }
 
 export function insertEditorReturn(editor) {
