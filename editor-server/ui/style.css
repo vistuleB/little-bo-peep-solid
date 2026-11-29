@@ -714,3 +714,20 @@ nav {
   padding: 12px 18px;
   background: #fff0c8;
 }
+
+/* Keep the mobile source controls in the area above the software keyboard. */
+@media (hover: none) and (pointer: coarse) {
+  #app[data-mode="source"] {
+    position: fixed;
+    top: var(--visible-top, 0px);
+    left: 0;
+    right: 0;
+    height: var(--visible-height, 100dvh);
+  }
+  #app[data-mode="source"] .editor-area {
+    min-height: 0;
+  }
+  #app[data-mode="source"] #editor {
+    min-height: 44px;
+  }
+}
