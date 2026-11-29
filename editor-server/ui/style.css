@@ -717,10 +717,13 @@ nav {
 }
 .preview-actions {
   flex: none;
-  display: grid;
+  display: none;
   grid-template-columns: repeat(3, minmax(max-content, 1fr));
   gap: 8px;
   padding: 8px 12px 12px;
+}
+#app[data-mode="preview"] > .preview-actions {
+  display: grid;
 }
 #preview-sync {
   grid-column: 3;
