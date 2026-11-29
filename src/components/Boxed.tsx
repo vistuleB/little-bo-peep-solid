@@ -59,7 +59,7 @@ const Boxed = (props: BoxedProps) => {
   });
   const measure = () => {
     if (!content) return;
-    // Computed layout dimensions exclude the SVG transform and retain fractions;
+    // Computed layout dimensions exclude the transform and retain fractions;
     // offsetWidth/Height round them, making the outline drift by part of a pixel.
     const layout = getComputedStyle(content);
     const width = parseFloat(layout.width),
@@ -139,8 +139,8 @@ const Boxed = (props: BoxedProps) => {
               position: "relative",
               "--boxed-scale": constraint.targetScale(),
               "flex-shrink": 0,
-              // SVG bounds follow the transformed group; preserve its 1px stroke
-              // at the edges and allow expanded content to participate in panning.
+              // HTML and SVG share the same animated number. Keep HTML out of
+              // foreignObject: WebKit can paint composited MathJax unscaled there.
               overflow: "visible",
               width: size().width
                 ? `calc(${size().width}px * var(--boxed-scale))`
@@ -168,11 +168,35 @@ const Boxed = (props: BoxedProps) => {
               constraint.handleClick(event);
             }}
           >
+            <div
+              data-boxed-content-clip
+              style={{ position: "absolute", inset: "0", overflow: "clip" }}
+            >
+              <div
+                ref={content}
+                data-boxed-content
+                class={frameClass}
+                style={styleJoin(props.style, {
+                  width: "max-content",
+                  boxSizing: "border-box",
+                  transform: "scale(var(--boxed-scale))",
+                  transformOrigin: "0 0",
+                })}
+              >
+                {props.children}
+              </div>
+            </div>
             <svg
               data-boxed-surface
+              aria-hidden="true"
               width="100%"
               height="100%"
-              style={{ position: "absolute", inset: "0", overflow: "visible" }}
+              style={{
+                position: "absolute",
+                inset: "0",
+                overflow: "visible",
+                "pointer-events": "none",
+              }}
             >
               <g
                 style={{
@@ -180,23 +204,6 @@ const Boxed = (props: BoxedProps) => {
                   transformOrigin: "0 0",
                 }}
               >
-                <foreignObject
-                  width={size().width || 1}
-                  height={size().height || 1}
-                  style={{ overflow: "visible" }}
-                >
-                  <div
-                    ref={content}
-                    data-boxed-content
-                    class={frameClass}
-                    style={styleJoin(props.style, {
-                      width: "max-content",
-                      boxSizing: "border-box",
-                    })}
-                  >
-                    {props.children}
-                  </div>
-                </foreignObject>
                 <rect
                   data-boxed-outline
                   x="0"
