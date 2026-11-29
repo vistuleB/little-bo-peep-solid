@@ -474,9 +474,6 @@ export const MathBlock = (props: MathBlockProps) => {
       });
   const solutionMathJax = useSolutionMathJax();
 
-  const targetWidth = () =>
-    naturalWidth() * (constrainedContent?.targetScale() ?? 1);
-
   const scale =
     owner?.scale ??
     createMemo(() => ({
@@ -499,19 +496,11 @@ export const MathBlock = (props: MathBlockProps) => {
       return true;
     }
 
-    const previousRefWidth = ref.style.width;
-    const previousSvgMaxWidth = svg.style.maxWidth;
-    let measuredWidth = 0;
-    try {
-      ref.style.width = "max-content";
-      svg.style.maxWidth = "none";
-      measuredWidth = parseFloat(getComputedStyle(svg).width);
-    } finally {
-      ref.style.width = previousRefWidth;
-      svg.style.maxWidth = previousSvgMaxWidth;
-    }
+    // SVGLength resolves MathJax's font-relative width without temporarily
+    // removing constraints. Mutating width here interrupts active transitions.
+    const measuredWidth = svg.width.baseVal.value;
 
-    if (measuredWidth > 0) {
+    if (measuredWidth > 0 && Math.abs(measuredWidth - naturalWidth()) > 0.1) {
       setNaturalWidth(measuredWidth);
       (
         owner?.notifySizeChange ||
@@ -543,9 +532,18 @@ export const MathBlock = (props: MathBlockProps) => {
           event.stopPropagation();
           return;
         }
+        measureNaturalWidth();
         constrainedContent.handleClick(event);
       }
     : undefined;
+
+  onMount(() => {
+    // Font loading and responsive layout can change the intrinsic SVG size.
+    // Measurements inform click expansion and side images, not the CSS width.
+    const observer = new ResizeObserver(() => measureNaturalWidth());
+    if (ref) observer.observe(ref);
+    onCleanup(() => observer.disconnect());
+  });
 
   onMount(() => {
     const unsubscribePrerenderedMathJaxCache =
@@ -645,7 +643,7 @@ export const MathBlock = (props: MathBlockProps) => {
           merged.class,
           constrainedContent?.transitionsEnabled()
             ? [
-                "transition-[width]",
+                "transition-[max-width]",
                 "duration-500",
                 "ease-[cubic-bezier(0.4,0,0.2,1)]",
               ]
@@ -654,8 +652,16 @@ export const MathBlock = (props: MathBlockProps) => {
         )}
         style={styleJoin(merged.style, {
           opacity: visible() ? "1" : "0",
-          width: targetWidth() ? `${targetWidth()}px` : "fit-content",
-          maxWidth: "none",
+          // Let the browser resolve MathJax's font-relative SVG dimensions.
+          // A cached pixel width can shrink even a single glyph after fonts load.
+          width: "max-content",
+          maxWidth: constrainedContent
+            ? `${
+                constrainedContent.constrained()
+                  ? constrainedContent.availableWidth()
+                  : naturalWidth() || constrainedContent.availableWidth()
+              }px`
+            : "none",
           boxSizing: "border-box",
         })}
         onClick={handleClick}
