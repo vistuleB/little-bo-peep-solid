@@ -237,9 +237,6 @@ main {
   grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 6px;
 }
-.source-line-tools > :first-child {
-  grid-column: 2;
-}
 .editor-area {
   position: relative;
   flex: 1;
@@ -762,4 +759,17 @@ nav {
 }
 .mobile-source-tool .line-copy-icon {
   stroke-width: 1.4;
+}
+
+#editor-math-mode[aria-pressed="true"] {
+  background: #365d47;
+  color: white;
+  border-color: #365d47;
+}
+.mobile-source-tool.math-symbol {
+  font-family: ui-monospace, monospace;
+}
+#editor-indent.math-symbol {
+  font-size: 10px;
+  padding-inline: 1px;
 }

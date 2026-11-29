@@ -1,3 +1,4 @@
+import { installMathTools } from "./math-tools.mjs";
 import { followVisualViewport } from "./visual-viewport.mjs";
 import { indentationEdit, lineIndentationEdit } from "./indentation.mjs";
 import {
@@ -620,6 +621,7 @@ function insertEditorText(text) {
   return document.execCommand("insertText", false, text);
 }
 installLineActions($("#editor"));
+const handleMathTool = installMathTools($(".source-tools"));
 for (const button of document.querySelectorAll(".mobile-source-tool")) {
   const id = button.id;
   // Keep the textarea's selection and software keyboard while tapping a tool.
@@ -628,6 +630,10 @@ for (const button of document.querySelectorAll(".mobile-source-tool")) {
     const editor = $("#editor");
     if (!state.file || editor.disabled || editor.readOnly) return;
     editor.focus({ preventScroll: true });
+    if (handleMathTool(button, editor)) {
+      rememberSourcePlace();
+      return;
+    }
     if (id === "toggle-comment") toggleEditorComments(editor);
     else if (id === "editor-undo" || id === "editor-redo")
       undoEditor(editor, id === "editor-redo");
