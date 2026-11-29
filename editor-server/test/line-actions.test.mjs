@@ -73,3 +73,39 @@ test("retraction fixes the opposite edge and collapses at that edge", async () =
   assert.deepEqual(retractLines(text, 5, 5, true), { start: 5, end: 5 });
   assert.deepEqual(retractLines("\n\nx", 0, 2, true), { start: 1, end: 2 });
 });
+
+test("duplicate selects the lower whole-line copy, including EOF and blank lines", async () => {
+  const { duplicateLines } = await import("../ui/line-actions.mjs");
+  for (const [text, start, end, expected, selected] of [
+    ["one\ntwo\nthree", 5, 6, "one\ntwo\ntwo\nthree", "two\n"],
+    ["one\ntwo", 1, 5, "one\ntwo\none\ntwo", "one\ntwo"],
+    ["one\ntwo", 0, 4, "one\none\ntwo", "one\n"],
+    ["one\n", 4, 4, "one\n\n", ""],
+    ["", 0, 0, "\n", ""],
+  ]) {
+    const edit = duplicateLines(text, start, end);
+    const result = text.slice(0, edit.from) + edit.text + text.slice(edit.to);
+    assert.equal(result, expected);
+    assert.equal(result.slice(edit.start, edit.end), selected);
+    assert.ok(edit.start > start);
+  }
+});
+
+test("delete removes touched lines including their separator at EOF", async () => {
+  const { deleteLines } = await import("../ui/line-actions.mjs");
+  for (const [text, start, end, expected] of [
+    ["one\ntwo\nthree", 5, 6, "one\nthree"],
+    ["one\ntwo", 5, 6, "one"],
+    ["one\ntwo", 0, 4, "two"],
+    ["one\ntwo", 0, 7, ""],
+    ["one\n", 4, 4, "one"],
+    ["", 0, 0, ""],
+  ]) {
+    const edit = deleteLines(text, start, end);
+    assert.equal(
+      text.slice(0, edit.from) + edit.text + text.slice(edit.to),
+      expected,
+    );
+    assert.equal(edit.start, edit.end);
+  }
+});

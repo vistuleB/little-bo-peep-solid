@@ -238,7 +238,7 @@ main {
   gap: 6px;
 }
 .source-line-tools > :first-child {
-  grid-column: 4;
+  grid-column: 2;
 }
 .editor-area {
   position: relative;
@@ -751,4 +751,15 @@ nav {
   #app[data-mode="source"] #editor {
     min-height: 44px;
   }
+}
+
+.mobile-source-tool .hand-outline {
+  stroke-width: 1.15;
+}
+.mobile-source-tool .arrow-clearance {
+  stroke: #fff;
+  stroke-width: 5;
+}
+.mobile-source-tool .line-copy-icon {
+  stroke-width: 1.4;
 }

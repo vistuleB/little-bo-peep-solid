@@ -3,6 +3,7 @@ import { indentationEdit, lineIndentationEdit } from "./indentation.mjs";
 import {
   installLineActions,
   moveEditorLines,
+  duplicateOrDeleteEditorLines,
   editorReturnText,
   toggleEditorComments,
   undoEditor,
@@ -630,6 +631,8 @@ for (const button of document.querySelectorAll(".mobile-source-tool")) {
     if (id === "toggle-comment") toggleEditorComments(editor);
     else if (id === "editor-undo" || id === "editor-redo")
       undoEditor(editor, id === "editor-redo");
+    else if (id === "editor-duplicate" || id === "editor-delete-lines")
+      duplicateOrDeleteEditorLines(editor, id === "editor-duplicate");
     else if (id === "editor-return") insertEditorText(editorReturnText(editor));
     else if (id === "editor-indent" || id === "editor-outdent")
       applyIndentation(editor, id === "editor-outdent", true);

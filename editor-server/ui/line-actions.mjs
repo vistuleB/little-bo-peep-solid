@@ -347,3 +347,50 @@ export function editorReturnText(editor) {
   const line = preceding.slice(preceding.lastIndexOf("\n") + 1);
   return "\n" + line.match(/^[ \t]*/)[0];
 }
+
+function touchedLines(text, start, end) {
+  const from = lineStart(text, start);
+  const last = end > start && text[end - 1] === "\n" ? end - 1 : end;
+  return { from, to: lineEnd(text, last) };
+}
+
+export function duplicateLines(text, start, end) {
+  const { from, to } = touchedLines(text, start, end);
+  const block = text.slice(from, to);
+  const separator = block.endsWith("\n") ? "" : "\n";
+  const copy = separator + block;
+  return {
+    from: to,
+    to,
+    text: copy,
+    start: to + separator.length,
+    end: to + copy.length,
+  };
+}
+
+export function deleteLines(text, start, end) {
+  let { from, to } = touchedLines(text, start, end);
+  // Deleting the final line also removes its preceding separator.
+  if (to === text.length && !text.slice(from, to).endsWith("\n") && from > 0)
+    from--;
+  return { from, to, text: "", start: from, end: from };
+}
+
+export function duplicateOrDeleteEditorLines(editor, duplicate = true) {
+  if (editor.readOnly || editor.disabled) return;
+  const start = editor.selectionStart,
+    end = editor.selectionEnd;
+  const edit = (duplicate ? duplicateLines : deleteLines)(
+    editor.value,
+    start,
+    end,
+  );
+  editor.setSelectionRange(edit.from, edit.to);
+  const changed = duplicate
+    ? editor.ownerDocument.execCommand("insertText", false, edit.text)
+    : editor.ownerDocument.execCommand("delete");
+  if (changed) {
+    editor.setSelectionRange(edit.start, edit.end, "forward");
+    revealSelectionEnd(editor, false);
+  } else editor.setSelectionRange(start, end);
+}
