@@ -221,6 +221,7 @@ main {
   flex-shrink: 0;
 }
 .source-tools {
+  touch-action: manipulation;
   display: none;
   position: absolute;
   left: 6px;
@@ -800,4 +801,9 @@ nav {
   .keyboard-waterline:not([hidden]) {
     display: block;
   }
+}
+
+/* Repeated symbol taps are edits, not double-tap zoom gestures. */
+.mobile-source-tool {
+  touch-action: manipulation;
 }
