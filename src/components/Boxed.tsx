@@ -1,6 +1,7 @@
 import {
   createMemo,
   createSignal,
+  For,
   onCleanup,
   onMount,
   ParentProps,
@@ -16,38 +17,41 @@ import styleJoin from "~/utils/styleJoin";
 import SharedProps from "./types/SharedProps";
 
 type BoxedProps = ParentProps<SharedProps & { constrained?: boolean }>;
-// Retain border layout space. The visible outline shares the content transform;
-// its paint thickness compensates for the inherited, currently animated scale.
+// Reserve the original border space; SVG paints the visible 1px outline without
+// affecting layout or requiring animated stroke-width compensation.
 const frameClass =
   "relative inline-block border border-transparent px-[1.4em] py-[1.2em]";
-const BoxOutline = () => (
-  <div
-    aria-hidden="true"
-    data-boxed-outline
-    style={{
-      position: "absolute",
-      inset: "-1px",
-      "box-shadow": "inset 0 0 0 calc(1px / var(--boxed-scale)) red",
-      "pointer-events": "none",
-    }}
-  />
-);
 
 const Boxed = (props: BoxedProps) => {
   // Nested boxes participate in the outer box's single transform as well.
   const owner = useConstraintOwner();
-  if (owner)
+  if (owner) {
+    let nested!: HTMLDivElement;
+    onMount(() => {
+      const unregister = owner.registerOutline(nested);
+      onCleanup(unregister);
+    });
     return (
       <div class="flex justify-center my-[1.5em]">
-        <div class={frameClass} style={props.style}>
+        <div
+          ref={nested}
+          data-boxed-nested-content
+          class={frameClass}
+          style={props.style}
+        >
           {props.children}
-          <BoxOutline />
         </div>
       </div>
     );
+  }
   let content!: HTMLDivElement;
   let frame!: HTMLDivElement;
   let measureFrame = 0;
+  let observer: ResizeObserver | undefined;
+  const nestedBoxes = new Set<HTMLDivElement>();
+  const [outlines, setOutlines] = createSignal<
+    { x: number; y: number; width: number; height: number }[]
+  >([]);
   const [size, setSize] = createSignal({ width: 0, height: 0 });
   const constraint = useConstrainedContent({
     naturalWidth: () => size().width,
@@ -55,9 +59,26 @@ const Boxed = (props: BoxedProps) => {
   });
   const measure = () => {
     if (!content) return;
-    // Layout dimensions exclude our transform; never measure the scaled rect.
-    const width = content.offsetWidth,
-      height = content.offsetHeight;
+    // Computed layout dimensions exclude the SVG transform and retain fractions;
+    // offsetWidth/Height round them, making the outline drift by part of a pixel.
+    const layout = getComputedStyle(content);
+    const width = parseFloat(layout.width),
+      height = parseFloat(layout.height);
+    const origin = content.getBoundingClientRect();
+    const actualScale =
+      parseFloat(getComputedStyle(frame).getPropertyValue("--boxed-scale")) ||
+      1;
+    setOutlines(
+      [...nestedBoxes].map((element) => {
+        const rect = element.getBoundingClientRect();
+        return {
+          x: (rect.x - origin.x) / actualScale,
+          y: (rect.y - origin.y) / actualScale,
+          width: rect.width / actualScale,
+          height: rect.height / actualScale,
+        };
+      }),
+    );
     if (size().width === width && size().height === height) return;
     setSize({ width, height });
     constraint.notifyHeightChangeAcrossFrames();
@@ -73,12 +94,13 @@ const Boxed = (props: BoxedProps) => {
   }));
   onMount(() => {
     measure();
-    const observer = new ResizeObserver(scheduleMeasure);
+    observer = new ResizeObserver(scheduleMeasure);
     observer.observe(content);
+    for (const element of nestedBoxes) observer.observe(element);
     const recenter = () => constraint.constrain();
     frame.addEventListener(PAN_RECENTER_CONSTRAIN_IMAGE_EVENT, recenter);
     onCleanup(() => {
-      observer.disconnect();
+      observer?.disconnect();
       cancelAnimationFrame(measureFrame);
       frame.removeEventListener(PAN_RECENTER_CONSTRAIN_IMAGE_EVENT, recenter);
     });
@@ -87,7 +109,20 @@ const Boxed = (props: BoxedProps) => {
     constraint.transitionsEnabled() ? "500ms cubic-bezier(0.4,0,0.2,1)" : "0s";
   return (
     <ConstraintOwnerContext.Provider
-      value={{ scale, notifySizeChange: scheduleMeasure }}
+      value={{
+        scale,
+        notifySizeChange: scheduleMeasure,
+        registerOutline: (element) => {
+          nestedBoxes.add(element);
+          observer?.observe(element);
+          scheduleMeasure();
+          return () => {
+            nestedBoxes.delete(element);
+            observer?.unobserve(element);
+            scheduleMeasure();
+          };
+        },
+      }}
     >
       <ScaleProvider scale={scale}>
         <div class="flex justify-center my-[1.5em]" id={props.id}>
@@ -104,9 +139,9 @@ const Boxed = (props: BoxedProps) => {
               position: "relative",
               "--boxed-scale": constraint.targetScale(),
               "flex-shrink": 0,
-              // CSS transforms retain the unscaled layout overflow. Contain it
-              // while fitted; expanded boxes remain available to page panning.
-              overflow: constraint.constrained() ? "clip" : "visible",
+              // SVG bounds follow the transformed group; preserve its 1px stroke
+              // at the edges and allow expanded content to participate in panning.
+              overflow: "visible",
               width: size().width
                 ? `calc(${size().width}px * var(--boxed-scale))`
                 : undefined,
@@ -133,20 +168,65 @@ const Boxed = (props: BoxedProps) => {
               constraint.handleClick(event);
             }}
           >
-            <div
-              ref={content}
-              data-boxed-content
-              class={frameClass}
-              style={styleJoin(props.style, {
-                width: "max-content",
-                boxSizing: "border-box",
-                transformOrigin: "top left",
-                transform: "scale(var(--boxed-scale))",
-              })}
+            <svg
+              data-boxed-surface
+              width="100%"
+              height="100%"
+              style={{ position: "absolute", inset: "0", overflow: "visible" }}
             >
-              {props.children}
-              <BoxOutline />
-            </div>
+              <g
+                style={{
+                  transform: "scale(var(--boxed-scale))",
+                  transformOrigin: "0 0",
+                }}
+              >
+                <foreignObject
+                  width={size().width || 1}
+                  height={size().height || 1}
+                  style={{ overflow: "visible" }}
+                >
+                  <div
+                    ref={content}
+                    data-boxed-content
+                    class={frameClass}
+                    style={styleJoin(props.style, {
+                      width: "max-content",
+                      boxSizing: "border-box",
+                    })}
+                  >
+                    {props.children}
+                  </div>
+                </foreignObject>
+                <rect
+                  data-boxed-outline
+                  x="0"
+                  y="0"
+                  width={size().width}
+                  height={size().height}
+                  fill="none"
+                  stroke="red"
+                  stroke-width="1"
+                  vector-effect="non-scaling-stroke"
+                  pointer-events="none"
+                />
+                <For each={outlines()}>
+                  {(outline) => (
+                    <rect
+                      data-boxed-nested-outline
+                      x={outline.x}
+                      y={outline.y}
+                      width={outline.width}
+                      height={outline.height}
+                      fill="none"
+                      stroke="red"
+                      stroke-width="1"
+                      vector-effect="non-scaling-stroke"
+                      pointer-events="none"
+                    />
+                  )}
+                </For>
+              </g>
+            </svg>
           </div>
         </div>
       </ScaleProvider>
