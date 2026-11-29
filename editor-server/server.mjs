@@ -8,8 +8,10 @@ import { GoogleLogin } from "./google-auth.mjs";
 import { LivePreviews } from "./live-preview.mjs";
 import { Builds } from "./builds.mjs";
 import { Sessions } from "./sessions.mjs";
+import { captureRelease } from "./release.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
+const release = await captureRelease(here);
 const port = Number(process.env.EDITOR_PORT || 3019);
 const origin = process.env.EDITOR_ORIGIN || `http://localhost:${port}`;
 const previewDomain = process.env.EDITOR_PREVIEW_DOMAIN || "localhost";
@@ -25,6 +27,7 @@ const ws = new Workspace(
 await ws.init();
 const live = new LivePreviews(ws, origin, previewURL);
 const builds = new Builds(ws, run, live);
+builds.releaseId = release.id;
 const googleLogin = new GoogleLogin({
   clientId: process.env.EDITOR_GOOGLE_CLIENT_ID,
   email: process.env.EDITOR_GOOGLE_EMAIL,
@@ -120,11 +123,21 @@ const server = http.createServer(async (req, res) => {
     if (previewMatch && host === new URL(previewURL(previewMatch[1])).host) {
       if (req.method !== "GET")
         return json(res, 405, { error: "Preview is read-only" });
-      if (url.pathname === "/_editor/goggles.js")
-        return serve(res, here, "/goggles.js");
+      if (url.pathname === "/_editor/goggles.js") {
+        res.writeHead(200, {
+          "content-type": "text/javascript",
+          "cache-control": "no-store",
+        });
+        return res.end(release.files.get("goggles.js"));
+      }
       const current = Object.values(ws.state.branches).find(
         (b) => b.preview?.id === previewMatch[1],
       )?.preview;
+      if (!current || current.editorRelease !== release.id)
+        return json(res, 409, {
+          error: "Preview belongs to an older editor release. Rebuild it.",
+          code: "STALE_PREVIEW",
+        });
       if (current?.live) return await live.proxy(req, res, current);
       const previewRoot = path.join(ws.root, "previews", previewMatch[1]);
       let fallback = false;
@@ -153,7 +166,14 @@ const server = http.createServer(async (req, res) => {
         `${previewProtocol}//*.${previewDomain}${previewPort ? ":" + previewPort : ""}; object-src 'none'; base-uri 'none'; frame-ancestors 'none'`,
     );
     res.setHeader("Cross-Origin-Opener-Policy", "same-origin-allow-popups");
+    if (url.pathname === "/api/version")
+      return json(res, 200, { id: release.id, version: release.version });
     if (url.pathname.startsWith("/api/")) {
+      if (req.headers["x-editor-release"] !== release.id)
+        return json(res, 409, {
+          code: "RELEASE_CHANGED",
+          error: "Editor updated. Reload to use the current release.",
+        });
       if (url.pathname === "/api/auth-config" && req.method === "GET") {
         if (!googleLogin.enabled)
           return json(res, 200, { googleClientId: null });
@@ -255,7 +275,13 @@ const server = http.createServer(async (req, res) => {
           );
         if (url.pathname === "/api/preview") {
           const p = ws.state.branches[url.searchParams.get("branch")]?.preview;
-          return json(res, 200, p ? { ...p, url: previewURL(p.id) } : null);
+          return json(
+            res,
+            200,
+            p?.editorRelease === release.id
+              ? { ...p, url: previewURL(p.id) }
+              : null,
+          );
         }
       }
       if (req.method === "POST") {
@@ -281,7 +307,13 @@ const server = http.createServer(async (req, res) => {
               await ws.fetch();
               return { branches: await ws.branches() };
             case "/api/open":
+              await ws.fetch();
               await ws.select(data.branch);
+              const selected = (await ws.branches()).find(
+                (b) => b.name === data.branch,
+              );
+              if (selected?.behind > 0)
+                await ws.sync(data.branch, { revision: selected.revision });
               return { branches: await ws.branches() };
             case "/api/commit":
               return ws.commit(
@@ -313,7 +345,38 @@ const server = http.createServer(async (req, res) => {
     }
     if (req.method !== "GET")
       return json(res, 405, { error: "Method not allowed" });
-    return serve(res, path.join(here, "ui"), url.pathname);
+    const prefix = `/release/${release.id}/`;
+    if (
+      url.pathname.startsWith("/release/") &&
+      !url.pathname.startsWith(prefix)
+    )
+      return json(res, 409, {
+        code: "RELEASE_CHANGED",
+        error: "Reload the editor.",
+      });
+    let name = url.pathname.startsWith(prefix)
+      ? url.pathname.slice(prefix.length)
+      : url.pathname.slice(1);
+    if (!name || name === "index.html") name = "index.html";
+    let bytes = release.files.get(`ui/${name}`);
+    if (!bytes) return json(res, 404, { error: "Not found" });
+    if (name === "index.html")
+      bytes = Buffer.from(
+        bytes
+          .toString()
+          .replace(
+            "<head>",
+            `<head><meta name="editor-release" content="${release.id}"><meta name="editor-version" content="${release.version}">`,
+          )
+          .replace('href="/style.css"', `href="${prefix}style.css"`)
+          .replace('src="/app.js"', `src="${prefix}app.js"`),
+      );
+    res.writeHead(200, {
+      "content-type": mime[path.extname(name)] || "application/octet-stream",
+      "cache-control": "no-store",
+      "x-editor-release": release.id,
+    });
+    return res.end(bytes);
   } catch (error) {
     json(res, 400, { error: error.message });
   }
@@ -327,7 +390,11 @@ server.on("upgrade", (req, socket, head) => {
     Object.values(ws.state.branches).find(
       (b) => b.preview?.live && b.preview.id === match[1],
     )?.preview;
-  if (!current || req.headers.origin !== previewURL(current.id)) {
+  if (
+    !current ||
+    current.editorRelease !== release.id ||
+    req.headers.origin !== previewURL(current.id)
+  ) {
     socket.destroy();
     return;
   }

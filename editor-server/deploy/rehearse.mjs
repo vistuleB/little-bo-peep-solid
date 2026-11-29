@@ -1,3 +1,4 @@
+let releaseId = "";
 // Run from the repository root. Uses only an isolated local Git remote.
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
@@ -76,9 +77,15 @@ async function login() {
   const deadline = Date.now() + 180_000;
   while (Date.now() < deadline) {
     try {
+      releaseId = (await fetch(origin + "/api/version").then((r) => r.json()))
+        .id;
       const res = await fetch(origin + "/api/login", {
         method: "POST",
-        headers: { origin, "content-type": "application/json" },
+        headers: {
+          origin,
+          "content-type": "application/json",
+          "x-editor-release": releaseId,
+        },
         body: JSON.stringify({ token }),
         signal: AbortSignal.timeout(4000),
       });
@@ -94,7 +101,12 @@ async function login() {
 async function api(route, data) {
   const res = await fetch(origin + "/api/" + route, {
     method: data ? "POST" : "GET",
-    headers: { cookie, origin, "content-type": "application/json" },
+    headers: {
+      cookie,
+      origin,
+      "content-type": "application/json",
+      "x-editor-release": releaseId,
+    },
     body: data ? JSON.stringify(data) : undefined,
   });
   const value = await res.json();

@@ -709,3 +709,8 @@ nav {
 .sync-options {
   align-items: center;
 }
+
+#release-update {
+  padding: 12px 18px;
+  background: #fff0c8;
+}

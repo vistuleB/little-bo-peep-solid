@@ -73,3 +73,21 @@ Preview focuses the iframe on entry. Keyboard events received by the shell are f
 Source/Preview navigation always tracks the visible source location in both directions. Tracking scans visible, distinct source locations below the fixed header, uses the first filename to collect three, and chooses their lowest line number. With fewer locations it uses the strongest available match. Editor-to-preview seeks the closest rendered line. The goggles protocol remains available internally, but its UI control is hidden.
 
 Entering Preview builds automatically when the selected command, revision, or browser edits differ from the last successful build. Uncommitted edits are committed first. Typing during the save request remains a separate unsaved change. Local saves do not freeze the interface or wait for a full branch refresh; returned branch counts are applied immediately, and visiting Branches refreshes counts without fetching GitHub. An inset terminal shows progress and offers Cancel. Cancellation stops the build process group and retains the previous successful preview. Failed/cancelled builds offer retry or the previous preview.
+
+## Authoritative releases and reloads
+
+Deploy the complete editor container, never hot-copy UI files into a running
+older backend. Report the version returned by `/api/version` for every deployment
+and verify the served app, not merely the Git push. The content fingerprint covers
+UI, backend, build/preview integration, deployment files and the dependency lock.
+Assets are frozen at startup and loaded through a release-specific URL namespace.
+Older clients cannot call the current API. Clean clients reload when a new release
+is detected; dirty clients show an update notice and the browser warns before
+reload discards edits. No unsaved source text is restored after reload.
+
+A preview must have been built with the running editor release. Old manifests are
+not served or offered as current previews. Opening a branch fetches and syncs
+incoming changes before reading it; Preview then builds if necessary. The editor
+release plus the displayed book commit and build fingerprint identify the running
+logic. Deliberately navigating book history remains supported. Current served code
+has priority over keeping an old preview or browser session alive.
