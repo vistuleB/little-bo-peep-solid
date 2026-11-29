@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { indentationEdit } from "../ui/indentation.mjs";
+import { indentationEdit, lineIndentationEdit } from "../ui/indentation.mjs";
 test("selected lines exclude a following line at the selection boundary", () => {
   assert.deepEqual(indentationEdit("one\ntwo\nthree", 0, 8), {
     from: 0,
@@ -31,17 +31,46 @@ test("empty first line can be indented and normal Tab inserts at caret", () => {
   });
 });
 
-test("mobile indentation advances nonblank lines to four-column stops", async () => {
+test("mobile indentation advances all lines to four-column stops", async () => {
   const { lineIndentationEdit } = await import("../ui/indentation.mjs");
   const text = " a\n      b\n    c\n   \n\td\nlast";
   const end = text.indexOf("last");
   const edit = lineIndentationEdit(text, 0, end);
-  assert.equal(edit.text, "    a\n        b\n        c\n   \n        d");
-  assert.equal(edit.end, end + 16);
+  assert.equal(edit.text, "    a\n        b\n        c\n    \n        d");
+  assert.equal(edit.end, end + 17);
   assert.equal(
     lineIndentationEdit(text, 0, end, true).text,
-    "a\n    b\nc\n   \nd",
+    "a\n    b\nc\n\nd",
   );
   assert.equal(lineIndentationEdit("  hello", 5, 5).text, "    hello");
   assert.equal(lineIndentationEdit("  hello", 5, 5, true).text, "hello");
+});
+
+test("anti-tab reaches the previous four-space stop, including blank lines", () => {
+  for (const edit of [indentationEdit, lineIndentationEdit]) {
+    for (let spaces = 0; spaces <= 16; spaces++) {
+      const target = Math.max(0, Math.floor((spaces - 1) / 4) * 4);
+      for (const suffix of ["", "word"]) {
+        const result = edit(" ".repeat(spaces) + suffix, spaces, spaces, true);
+        assert.equal(result.text, " ".repeat(target) + suffix);
+        assert.equal(result.start, target);
+        assert.equal(result.end, target);
+      }
+    }
+  }
+});
+
+test("right-tab advances blank and text lines to the next four-space stop", () => {
+  for (let spaces = 0; spaces <= 16; spaces++) {
+    const target = (Math.floor(spaces / 4) + 1) * 4;
+    for (const suffix of ["", "word"]) {
+      const result = lineIndentationEdit(
+        " ".repeat(spaces) + suffix,
+        spaces,
+        spaces,
+      );
+      assert.equal(result.text, " ".repeat(target) + suffix);
+      assert.equal(result.start, target);
+    }
+  }
 });
