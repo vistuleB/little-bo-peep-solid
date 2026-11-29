@@ -1,3 +1,4 @@
+import { buildLog } from "./build-log.mjs";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { createHash, randomBytes } from "node:crypto";
@@ -126,8 +127,9 @@ export class Builds {
   async perform(job, changes = []) {
     const ws = this.workspace,
       dir = path.join(ws.root, "build-workspaces", idFor(job.branch));
+    const compactLog = buildLog();
     const log = (text) => {
-      job.log = (job.log + text).slice(-100_000);
+      job.log = compactLog(text);
     };
     const signal = this.controllers.get(job.id).signal;
     const check = () => {
@@ -352,6 +354,7 @@ export class Builds {
         .catch(() => {});
       job.status = status;
     } finally {
+      job.log = compactLog("", true);
       this.controllers.delete(job.id);
     }
   }
