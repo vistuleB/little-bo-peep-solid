@@ -590,6 +590,10 @@
         \overline{PQ} = \sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
         $$
     
+    which is distance formula for 3 dimensions,
+    a straight analogue of the 2-dimensional
+    formula.
+    
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
 !!     area of a certain square:
