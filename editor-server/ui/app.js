@@ -228,9 +228,6 @@ function update() {
   $("#header-counts").title = "Outgoing / incoming commits";
   for (const label of document.querySelectorAll(".editor-version"))
     label.title = `Editor release ${EDITOR_RELEASE}${revision ? "\nBook commit " + revision : ""}${state.mode === "preview" && state.preview ? "\nBuild " + state.preview.sourceKey + "\n" + state.preview.command : ""}`;
-  $("#source-meta").textContent = state.file
-    ? `${dirty().length ? dirty().length + " edited file(s)" : "Committed"} · ${state.revision?.slice(0, 8) || ""}`
-    : "Choose an existing .wly file.";
   const editing = dirty().length > 0;
   const locked = state.saving || state.moving;
   $("#discard").disabled = locked || !editing;
@@ -270,7 +267,7 @@ function update() {
     $("#build").disabled =
       !!state.job || state.buildStarting || !state.branch || locked;
   $("#file-picker").disabled = locked;
-  $("#file-picker").textContent = state.file || "Choose a .wly file ▾";
+  $("#file-picker").textContent = state.file || "Choose a .wly file";
   $("#editor").disabled = !state.file || state.moving;
   document.querySelectorAll(".mobile-source-tool").forEach((button) => {
     button.disabled = $("#editor").disabled;

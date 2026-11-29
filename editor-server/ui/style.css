@@ -206,6 +206,19 @@ main {
   min-width: 0;
   text-align: left;
   overflow-wrap: anywhere;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 2px 0;
+}
+#file-picker::before {
+  content: "›";
+  font-size: 20px;
+  line-height: 1;
+  flex-shrink: 0;
 }
 .source-tools {
   display: none;
@@ -722,7 +735,7 @@ nav {
     top: var(--visible-top, 0px);
     left: 0;
     right: 0;
-    height: var(--visible-height, 100dvh);
+    height: calc(var(--visible-height, 100dvh) + var(--editor-tail, 0px));
   }
   #app[data-mode="source"] .editor-area {
     min-height: 0;
