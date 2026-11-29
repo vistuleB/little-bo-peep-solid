@@ -128,3 +128,24 @@ test("Return carries indentation and consumes following horizontal whitespace", 
     );
   }
 });
+
+test("Writerly marker uses caret, column zero, or rounded leading indentation", async () => {
+  const { writerlyMarkerEdit } = await import("../ui/line-actions.mjs");
+  for (const [value, start, end, expected] of [
+    ["hello", 2, 2, "he|> llo"],
+    ["  hello", 0, 0, "|>   hello"],
+    ["  hello", 2, 2, "    |> hello"],
+    ["    hello", 7, 7, "    |> hello"],
+    ["      hello", 3, 3, "        |> hello"],
+    ["one\n  two", 6, 6, "one\n    |> two"],
+    ["one\n  two", 4, 4, "one\n|>   two"],
+    ["\t hello", 4, 4, "\t    |> hello"],
+    ["", 0, 0, "|> "],
+  ]) {
+    const edit = writerlyMarkerEdit(value, start, end);
+    assert.equal(
+      value.slice(0, edit.from) + edit.text + value.slice(edit.to),
+      expected,
+    );
+  }
+});

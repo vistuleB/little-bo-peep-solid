@@ -430,3 +430,25 @@ export function duplicateOrDeleteEditorLines(editor, duplicate = true) {
     editor.scrollLeft = scrollLeft;
   }
 }
+
+export function writerlyMarkerEdit(value, start, end) {
+  const bol = lineStart(value, start);
+  const prefix = value.slice(bol).match(/^[ \t]*/)[0];
+  if (start === bol || !prefix) return { from: start, to: end, text: "|> " };
+  let columns = 0;
+  for (const char of prefix) columns += char === "\t" ? 4 - (columns % 4) : 1;
+  const padding = (4 - (columns % 4)) % 4;
+  const at = bol + prefix.length;
+  return { from: at, to: at, text: " ".repeat(padding) + "|> " };
+}
+
+export function insertWriterlyMarker(editor) {
+  if (editor.readOnly || editor.disabled) return;
+  const start = editor.selectionStart,
+    end = editor.selectionEnd;
+  const direction = editor.selectionDirection;
+  const edit = writerlyMarkerEdit(editor.value, start, end);
+  editor.setSelectionRange(edit.from, edit.to);
+  if (!editor.ownerDocument.execCommand("insertText", false, edit.text))
+    editor.setSelectionRange(start, end, direction);
+}
