@@ -286,7 +286,10 @@ export class Builds {
       }
       if (this.live && !job.production) {
         check();
-        const manifest = await sourceManifest(dir, job);
+        const manifest = {
+          ...(await sourceManifest(dir, job)),
+          editorRelease: this.releaseId,
+        };
         // Publication is short and non-cancellable; rendering above remains cancellable.
         job.status = "publishing";
         job.manifest = await this.live.publish(
@@ -305,7 +308,10 @@ export class Builds {
       }
       await this.execute("npm", ["run", "build"], dir, options);
       check();
-      const manifest = await sourceManifest(dir, job);
+      const manifest = {
+        ...(await sourceManifest(dir, job)),
+        editorRelease: this.releaseId,
+      };
       const publicDir = path.join(ws.root, "previews", job.id);
       await fs.mkdir(path.dirname(publicDir), { recursive: true });
       await fs.cp(path.join(dir, ".output", "public"), publicDir, {

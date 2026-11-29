@@ -8,9 +8,17 @@ import { sourceCaret } from "./source-caret.mjs";
 import { rememberPosition, restorePosition } from "./editor-position.mjs";
 import { needsBuild, running } from "./preview-state.mjs";
 const $ = (selector) => document.querySelector(selector);
-const EDITOR_VERSION = "2026.11.29.3";
+const EDITOR_RELEASE = $('meta[name="editor-release"]').content;
+const EDITOR_VERSION = $('meta[name="editor-version"]').content;
+const releaseInfo = await fetch("/api/version", { cache: "no-store" }).then(
+  (r) => r.json(),
+);
+if (releaseInfo.id !== EDITOR_RELEASE) {
+  location.reload();
+  throw new Error("Editor release changed during loading. Reloading.");
+}
 for (const label of document.querySelectorAll(".editor-version"))
-  label.textContent = `v${EDITOR_VERSION}`;
+  label.textContent = EDITOR_VERSION;
 // iPadOS can identify as desktop macOS. Limit focus zoom only on iOS;
 // leave other browsers' pinch-zoom limits unchanged.
 const isIOS =
@@ -76,6 +84,33 @@ addEventListener("pagehide", rememberSourcePlace);
 
 const dirty = () =>
   [...state.documents].filter(([, doc]) => doc.content !== doc.original);
+addEventListener("beforeunload", (event) => {
+  if (!dirty().length) return;
+  event.preventDefault();
+  event.returnValue = "";
+});
+function showReleaseChange() {
+  $("#release-update").hidden = false;
+  $("#frame").removeAttribute("src");
+  $("#frame").hidden = true;
+}
+$("#reload-release").onclick = () => location.reload();
+async function checkRelease() {
+  try {
+    const current = await fetch("/api/version", { cache: "no-store" }).then(
+      (r) => r.json(),
+    );
+    if (current.id !== EDITOR_RELEASE) {
+      showReleaseChange();
+      if (!dirty().length && !state.saving && !state.moving) location.reload();
+    }
+  } catch {}
+}
+setInterval(checkRelease, 30000);
+addEventListener("pageshow", (event) => {
+  if (event.persisted) location.reload();
+});
+addEventListener("focus", checkRelease);
 const notice = (text) => {
   $("#notice-text").textContent = text || "";
   $("#notice").hidden = !text;
@@ -84,14 +119,18 @@ async function api(route, data) {
   const response = await fetch(
     "/api/" + route,
     data === undefined
-      ? {}
+      ? { headers: { "X-Editor-Release": EDITOR_RELEASE } }
       : {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: {
+            "Content-Type": "application/json",
+            "X-Editor-Release": EDITOR_RELEASE,
+          },
           body: JSON.stringify(data),
         },
   );
   const result = await response.json();
+  if (result.code === "RELEASE_CHANGED") showReleaseChange();
   if (!response.ok) {
     if (response.status === 401) $("#login").hidden = false;
     throw new Error(result.error || "Request failed");
@@ -185,6 +224,8 @@ function update() {
     ? `· ↑${info?.ahead ?? "?"} ↓${info?.behind ?? "?"}`
     : "";
   $("#header-counts").title = "Outgoing / incoming commits";
+  for (const label of document.querySelectorAll(".editor-version"))
+    label.title = `Editor release ${EDITOR_RELEASE}${revision ? "\nBook commit " + revision : ""}${state.mode === "preview" && state.preview ? "\nBuild " + state.preview.sourceKey + "\n" + state.preview.command : ""}`;
   $("#source-meta").textContent = state.file
     ? `${dirty().length ? dirty().length + " edited file(s)" : "Committed"} · ${state.revision?.slice(0, 8) || ""}`
     : "Choose an existing .wly file.";
@@ -860,9 +901,17 @@ function positionPreview() {
       );
   const target = page ||
     state.preview.pages.find((p) => p.sources.length) || { path: "/" };
-  const key = state.preview.id + target.path;
+  const key =
+    state.preview.id +
+    state.preview.revision +
+    state.preview.editorRelease +
+    target.path;
   if (frame.dataset.build !== key) {
-    frame.src = state.preview.url + target.path;
+    frame.src =
+      state.preview.url +
+      target.path +
+      "?editorRelease=" +
+      encodeURIComponent(EDITOR_RELEASE);
     frame.dataset.build = key;
   } else if (wanted) sendPreviewTarget();
   if (wanted && !page) {

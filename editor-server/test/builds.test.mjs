@@ -105,6 +105,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     return job;
   };
   let builder = new Builds(ws, execute);
+  builder.releaseId = "test-release";
   const first = await build(builder);
   assert.equal(first.status, "ready", first.log);
   const source = await ws.source("develop", "src/content/ch1.wly");
@@ -112,6 +113,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     { file: "src/content/ch1.wly", content: "second" },
   ]);
   // A service restart also reuses the on-disk cache.
+  assert.equal(first.manifest.editorRelease, "test-release");
   builder = new Builds(ws, execute);
   const second = await build(builder);
   assert.equal(second.status, "ready", second.log);

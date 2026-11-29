@@ -59,6 +59,7 @@ for (const googleEnabled of [false, true])
         reject(new Error("Server exited: " + code));
       });
     });
+    const release = await fetch(origin + "/api/version").then((r) => r.json());
     const request = (
       route,
       { data, cookie, host, requestOrigin = origin } = {},
@@ -66,6 +67,7 @@ for (const googleEnabled of [false, true])
       fetch(origin + route, {
         method: data === undefined ? "GET" : "POST",
         headers: {
+          "x-editor-release": release.id,
           ...(cookie ? { cookie } : {}),
           ...(host ? { host } : {}),
           ...(data === undefined
@@ -74,6 +76,22 @@ for (const googleEnabled of [false, true])
         },
         body: data === undefined ? undefined : JSON.stringify(data),
       });
+    const html = await request("/").then((r) => r.text());
+    assert.ok(html.includes(`/release/${release.id}/app.js`));
+    assert.ok(html.includes(`name="editor-release" content="${release.id}"`));
+    assert.equal((await request(`/release/${release.id}/app.js`)).status, 200);
+    assert.equal((await request("/release/old/app.js")).status, 409);
+    const stale = await fetch(origin + "/api/commit", {
+      method: "POST",
+      headers: {
+        origin,
+        "x-editor-release": "old",
+        "content-type": "application/json",
+      },
+      body: "{}",
+    });
+    assert.equal(stale.status, 409);
+    assert.equal((await stale.json()).code, "RELEASE_CHANGED");
     const configResponse = await request("/api/auth-config");
     const config = await configResponse.json();
     assert.equal(

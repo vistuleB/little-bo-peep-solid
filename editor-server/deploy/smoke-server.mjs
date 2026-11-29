@@ -7,7 +7,8 @@ import assert from "node:assert/strict";
 const origin = process.env.EDITOR_ORIGIN;
 const host = new URL(origin).host;
 const branch = process.argv[2] || "develop";
-let cookie = "";
+let cookie = "",
+  releaseId = "";
 function call(path, data, requestHost = host, authenticated = true) {
   return new Promise((resolve, reject) => {
     const req = request(
@@ -18,6 +19,7 @@ function call(path, data, requestHost = host, authenticated = true) {
         method: data ? "POST" : "GET",
         headers: {
           host: requestHost,
+          "x-editor-release": releaseId,
           origin,
           "content-type": "application/json",
           ...(authenticated && cookie ? { cookie } : {}),
@@ -44,6 +46,7 @@ async function api(path, data) {
   assert.ok(response.status >= 200 && response.status < 300, response.body);
   return JSON.parse(response.body);
 }
+releaseId = (await api("version")).id;
 assert.equal((await call("/api/branches", null, host, false)).status, 401);
 const token = (await readFile(process.env.EDITOR_TOKEN_FILE, "utf8")).trim();
 const login = await call("/api/login", { token });
