@@ -7,7 +7,8 @@ export function installBuildLogFollow(terminal) {
     timer,
     held = false,
     pausedUntil = 0,
-    expectedScroll = null;
+    expectedScroll = null,
+    followBatch = false;
   const schedule = () => {
     if (!frame) frame = requestAnimationFrame(follow);
   };
@@ -19,13 +20,16 @@ export function installBuildLogFollow(terminal) {
       output.getBoundingClientRect().bottom -
       terminal.getBoundingClientRect().top -
       terminal.clientTop;
-    // Do not catch up to output that has passed below the visible window.
-    if (bottom > height || bottom <= height * 0.7) return;
+    // A batch may move a previously visible tail beyond the viewport.
+    const catchBatch = followBatch;
+    followBatch = false;
+    if ((!catchBatch && bottom > height) || bottom <= height * 0.7) return;
     const before = terminal.scrollTop;
     terminal.scrollTop += bottom - height * 0.7;
     if (terminal.scrollTop !== before) expectedScroll = terminal.scrollTop;
   };
   const pause = () => {
+    followBatch = false;
     pausedUntil = performance.now() + 180;
     clearTimeout(timer);
     timer = setTimeout(schedule, 190);
@@ -80,11 +84,24 @@ export function installBuildLogFollow(terminal) {
   }).observe(terminal);
   return {
     setText(text) {
+      const bottom =
+        output.getBoundingClientRect().bottom -
+        terminal.getBoundingClientRect().top -
+        terminal.clientTop;
+      if (
+        !held &&
+        performance.now() >= pausedUntil &&
+        terminal.clientHeight > 0 &&
+        bottom > 0 &&
+        bottom <= terminal.clientHeight
+      )
+        followBatch = true;
       output.textContent = text;
       schedule();
     },
     reset(text) {
       clearTimeout(timer);
+      followBatch = false;
       held = false;
       pausedUntil = 0;
       expectedScroll = null;
