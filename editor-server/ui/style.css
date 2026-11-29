@@ -773,3 +773,16 @@ nav {
   font-size: 10px;
   padding-inline: 1px;
 }
+
+.keyboard-waterline {
+  display: none;
+  position: fixed;
+  pointer-events: none;
+  background: rgb(255 254 251 / 55%);
+  border-top: 1px solid rgb(120 130 121 / 25%);
+}
+@media (hover: none) and (pointer: coarse) {
+  .keyboard-waterline:not([hidden]) {
+    display: block;
+  }
+}
