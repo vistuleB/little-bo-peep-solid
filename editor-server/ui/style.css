@@ -63,6 +63,10 @@ header {
   align-self: center;
   color: #788279;
 }
+.brand .editor-version {
+  margin-left: 6px;
+  letter-spacing: 0;
+}
 #branch-pill {
   width: 100%;
   text-align: left;

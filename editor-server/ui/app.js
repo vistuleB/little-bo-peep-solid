@@ -8,6 +8,9 @@ import { sourceCaret } from "./source-caret.mjs";
 import { rememberPosition, restorePosition } from "./editor-position.mjs";
 import { needsBuild, running } from "./preview-state.mjs";
 const $ = (selector) => document.querySelector(selector);
+const EDITOR_VERSION = "2026.11.29.2";
+for (const label of document.querySelectorAll(".editor-version"))
+  label.textContent = `v${EDITOR_VERSION}`;
 // iPadOS can identify as desktop macOS. Limit focus zoom only on iOS;
 // leave other browsers' pinch-zoom limits unchanged.
 const isIOS =
