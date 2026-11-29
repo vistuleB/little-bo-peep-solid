@@ -69,7 +69,27 @@ header {
   background: #edf3eb;
   border-color: #bed0bf;
   font-weight: 600;
-  overflow-wrap: anywhere;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  min-width: 0;
+}
+#header-branch {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#header-revision,
+#header-counts,
+#header-version {
+  flex-shrink: 0;
+}
+#header-version {
+  margin-left: auto;
+  color: #657268;
+  font-size: 10px;
+  font-weight: 400;
 }
 .heading {
   display: flex;
@@ -411,14 +431,14 @@ body.busy {
 }
 
 /* Compact reading chrome; tracking remains on without a separate toolbar. */
-#app[data-mode="preview"] header {
+#app:is([data-mode="preview"], [data-mode="source"]) header {
   padding: 6px 10px;
 }
-#app[data-mode="preview"] .brand {
+#app:is([data-mode="preview"], [data-mode="source"]) .brand {
   display: none;
 }
-#app[data-mode="preview"] #branch-pill {
-  padding: 7px 10px;
+#app:is([data-mode="preview"], [data-mode="source"]) #branch-pill {
+  padding: 5px 8px;
   font-size: 12px;
 }
 nav button {

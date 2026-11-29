@@ -164,11 +164,21 @@ function update() {
   previewButton.title = "Preview current edits (build if needed)";
   $("#app").dataset.mode = state.mode;
   const info = branchInfo();
-  $("#branch-pill").textContent = state.branch
-    ? state.mode === "preview"
-      ? `${state.branch}${state.preview ? " · " + state.preview.revision.slice(0, 8) + (state.preview.draft ? " · draft" : "") : ""}`
-      : `${state.branch} · ${info?.ahead ?? "?"} ↑ / ${info?.behind ?? "?"} ↓${dirty().length ? " · edited" : ""}`
-    : "Choose a branch";
+  const revision =
+    state.mode === "preview" && canPreview()
+      ? state.preview.revision
+      : state.revision;
+  $("#header-branch").textContent = state.branch || "Choose a branch";
+  $("#header-branch").title = state.branch || "Choose a branch";
+  $("#header-revision").textContent =
+    state.branch && revision
+      ? `· ${revision.slice(0, 8)}${state.mode === "preview" && state.preview?.draft ? "*" : ""}`
+      : "";
+  $("#header-revision").title = revision || "";
+  $("#header-counts").textContent = state.branch
+    ? `· ↑${info?.ahead ?? "?"} ↓${info?.behind ?? "?"}`
+    : "";
+  $("#header-counts").title = "Outgoing / incoming commits";
   $("#source-meta").textContent = state.file
     ? `${dirty().length ? dirty().length + " edited file(s)" : "Committed"} · ${state.revision?.slice(0, 8) || ""}`
     : "Choose an existing .wly file.";
