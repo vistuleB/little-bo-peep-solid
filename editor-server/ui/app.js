@@ -1,3 +1,4 @@
+import { installToolTap } from "./tool-taps.mjs";
 import { installBuildLogFollow } from "./build-log-follow.mjs";
 import { installMathTools } from "./math-tools.mjs";
 import { followVisualViewport } from "./visual-viewport.mjs";
@@ -628,7 +629,7 @@ const handleMathTool = installMathTools($(".source-tools"));
 for (const button of document.querySelectorAll(".mobile-source-tool")) {
   const id = button.id;
   // Keep the textarea's selection and software keyboard while tapping a tool.
-  button.onpointerdown = (event) => event.preventDefault();
+  installToolTap(button);
   button.onclick = () => {
     const editor = $("#editor");
     if (!state.file || editor.disabled || editor.readOnly) return;
