@@ -76,6 +76,11 @@ Entering Preview builds automatically when the selected command, revision, or br
 
 ## Authoritative releases and reloads
 
+The visible version comes from `VERSION` (for example, `4.1.0` displays as
+`v4.1.0`). Increment it for each editor deployment: patch for fixes, minor for
+features, major for incompatible changes. The full content fingerprint remains
+the authoritative internal release ID for assets, API requests and previews.
+
 Deploy the complete editor container, never hot-copy UI files into a running
 older backend. Report the version returned by `/api/version` for every deployment
 and verify the served app, not merely the Git push. The content fingerprint covers

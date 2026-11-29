@@ -32,5 +32,8 @@ export async function captureRelease(root) {
   for (const [name, bytes] of files)
     hash.update(name + "\0" + bytes.length + "\0").update(bytes);
   const id = hash.digest("hex");
-  return { id, version: `v4-${id.slice(0, 8)}`, files };
+  const number = files.get("VERSION")?.toString().trim();
+  if (!/^\d+\.\d+\.\d+$/.test(number || ""))
+    throw new Error("editor-server/VERSION must contain a major.minor.patch version");
+  return { id, version: `v${number}`, files };
 }
