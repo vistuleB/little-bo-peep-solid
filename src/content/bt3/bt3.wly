@@ -583,16 +583,16 @@
         $$
     
     because $a^2 = (x_2 - x_1)^2$, $\ov{PQ} = e$, etc,
-    or
+    or...
     
     |> Boxed
         $$
         \overline{PQ} = \sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
         $$
     
-    which is distance formula for 3 dimensions,
+    ...which is a distance formula for 3 dimensions,
     a straight analogue of the 2-dimensional
-    formula.
+    formula!
     
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
