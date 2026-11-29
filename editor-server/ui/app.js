@@ -5,7 +5,7 @@ import {
   installLineActions,
   moveEditorLines,
   duplicateOrDeleteEditorLines,
-  editorReturnText,
+  insertEditorReturn,
   toggleEditorComments,
   undoEditor,
 } from "./line-actions.mjs";
@@ -639,7 +639,7 @@ for (const button of document.querySelectorAll(".mobile-source-tool")) {
       undoEditor(editor, id === "editor-redo");
     else if (id === "editor-duplicate" || id === "editor-delete-lines")
       duplicateOrDeleteEditorLines(editor, id === "editor-duplicate");
-    else if (id === "editor-return") insertEditorText(editorReturnText(editor));
+    else if (id === "editor-return") insertEditorReturn(editor);
     else if (id === "editor-indent" || id === "editor-outdent")
       applyIndentation(editor, id === "editor-outdent", true);
     else if (id === "editor-move-up" || id === "editor-move-down")
@@ -686,9 +686,7 @@ $("#editor").addEventListener("beforeinput", (event) => {
     !event.cancelable
   )
     return;
-  const el = event.target;
-  const text = editorReturnText(el);
-  if (text.length > 1 && insertEditorText(text)) event.preventDefault();
+  if (insertEditorReturn(event.target)) event.preventDefault();
 });
 function discard() {
   for (const doc of state.documents.values()) doc.content = doc.original;
