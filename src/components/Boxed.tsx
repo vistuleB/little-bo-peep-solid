@@ -16,20 +16,18 @@ import styleJoin from "~/utils/styleJoin";
 import SharedProps from "./types/SharedProps";
 
 type BoxedProps = ParentProps<SharedProps & { constrained?: boolean }>;
-// Retain the original border's layout space; the visible stroke is independent
-// of the content transform and never changes the measured natural dimensions.
+// Retain border layout space. The visible outline shares the content transform;
+// its paint thickness compensates for the inherited, currently animated scale.
 const frameClass =
   "relative inline-block border border-transparent px-[1.4em] py-[1.2em]";
-const BoxOutline = (props: { scale?: number }) => (
+const BoxOutline = () => (
   <div
     aria-hidden="true"
     data-boxed-outline
-    class="border-red"
     style={{
       position: "absolute",
-      inset: "0",
-      "border-style": "solid",
-      "border-width": `${1 / (props.scale || 1)}px`,
+      inset: "-1px",
+      "box-shadow": "inset 0 0 0 calc(1px / var(--boxed-scale)) red",
       "pointer-events": "none",
     }}
   />
@@ -43,7 +41,7 @@ const Boxed = (props: BoxedProps) => {
       <div class="flex justify-center my-[1.5em]">
         <div class={frameClass} style={props.style}>
           {props.children}
-          <BoxOutline scale={owner.scale().scale} />
+          <BoxOutline />
         </div>
       </div>
     );
@@ -104,19 +102,26 @@ const Boxed = (props: BoxedProps) => {
             }
             style={{
               position: "relative",
+              "--boxed-scale": constraint.targetScale(),
               "flex-shrink": 0,
               // CSS transforms retain the unscaled layout overflow. Contain it
               // while fitted; expanded boxes remain available to page panning.
               overflow: constraint.constrained() ? "clip" : "visible",
               width: size().width
-                ? `${size().width * constraint.targetScale()}px`
+                ? `calc(${size().width}px * var(--boxed-scale))`
                 : undefined,
               height: size().height
-                ? `${size().height * constraint.targetScale()}px`
+                ? `calc(${size().height}px * var(--boxed-scale))`
                 : undefined,
-              transition: `width ${transition()}, height ${transition()}`,
+              transition: `--boxed-scale ${transition()}`,
             }}
-            onTransitionEnd={constraint.handleTransitionEnd}
+            onTransitionEnd={(event) => {
+              if (
+                event.target === event.currentTarget &&
+                event.propertyName === "--boxed-scale"
+              )
+                constraint.handleTransitionEnd();
+            }}
             onClick={(event) => {
               if (
                 event.target instanceof Element &&
@@ -136,13 +141,12 @@ const Boxed = (props: BoxedProps) => {
                 width: "max-content",
                 boxSizing: "border-box",
                 transformOrigin: "top left",
-                transform: `scale(${constraint.targetScale()})`,
-                transition: `transform ${transition()}`,
+                transform: "scale(var(--boxed-scale))",
               })}
             >
               {props.children}
+              <BoxOutline />
             </div>
-            <BoxOutline />
           </div>
         </div>
       </ScaleProvider>
