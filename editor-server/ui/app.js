@@ -1,7 +1,9 @@
 import { followVisualViewport } from "./visual-viewport.mjs";
-import { indentationEdit } from "./indentation.mjs";
+import { indentationEdit, lineIndentationEdit } from "./indentation.mjs";
 import {
   installLineActions,
+  moveEditorLines,
+  editorReturnText,
   toggleEditorComments,
   undoEditor,
 } from "./line-actions.mjs";
@@ -628,6 +630,11 @@ for (const button of document.querySelectorAll(".mobile-source-tool")) {
     if (id === "toggle-comment") toggleEditorComments(editor);
     else if (id === "editor-undo" || id === "editor-redo")
       undoEditor(editor, id === "editor-redo");
+    else if (id === "editor-return") insertEditorText(editorReturnText(editor));
+    else if (id === "editor-indent" || id === "editor-outdent")
+      applyIndentation(editor, id === "editor-outdent", true);
+    else if (id === "editor-move-up" || id === "editor-move-down")
+      moveEditorLines(editor, id === "editor-move-up");
     else insertEditorText(button.dataset.insert);
     rememberSourcePlace();
   };
@@ -640,22 +647,29 @@ $("#editor").onkeydown = (event) => {
     !event.altKey
   ) {
     event.preventDefault();
-    const el = event.target;
-    const start = el.selectionStart,
-      end = el.selectionEnd;
-    const direction = el.selectionDirection;
-    const edit = indentationEdit(el.value, start, end, event.shiftKey);
-    if (el.value.slice(edit.from, edit.to) === edit.text) return;
-    const scrollTop = el.scrollTop,
-      scrollLeft = el.scrollLeft;
-    el.setSelectionRange(edit.from, edit.to);
-    if (insertEditorText(edit.text))
-      el.setSelectionRange(edit.start, edit.end, direction);
-    else el.setSelectionRange(start, end, direction);
-    el.scrollTop = scrollTop;
-    el.scrollLeft = scrollLeft;
+    applyIndentation(event.target, event.shiftKey);
   }
 };
+function applyIndentation(el, outdent, wholeLines = false) {
+  const start = el.selectionStart,
+    end = el.selectionEnd;
+  const direction = el.selectionDirection;
+  const edit = (wholeLines ? lineIndentationEdit : indentationEdit)(
+    el.value,
+    start,
+    end,
+    outdent,
+  );
+  if (el.value.slice(edit.from, edit.to) === edit.text) return;
+  const scrollTop = el.scrollTop,
+    scrollLeft = el.scrollLeft;
+  el.setSelectionRange(edit.from, edit.to);
+  if (insertEditorText(edit.text))
+    el.setSelectionRange(edit.start, edit.end, direction);
+  else el.setSelectionRange(start, end, direction);
+  el.scrollTop = scrollTop;
+  el.scrollLeft = scrollLeft;
+}
 $("#editor").addEventListener("beforeinput", (event) => {
   if (
     event.inputType !== "insertLineBreak" ||
@@ -664,10 +678,8 @@ $("#editor").addEventListener("beforeinput", (event) => {
   )
     return;
   const el = event.target;
-  const preceding = el.value.slice(0, el.selectionStart);
-  const line = preceding.slice(preceding.lastIndexOf("\n") + 1);
-  const indent = line.match(/^[ \t]*/)[0];
-  if (indent && insertEditorText("\n" + indent)) event.preventDefault();
+  const text = editorReturnText(el);
+  if (text.length > 1 && insertEditorText(text)) event.preventDefault();
 });
 function discard() {
   for (const doc of state.documents.values()) doc.content = doc.original;
