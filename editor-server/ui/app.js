@@ -164,6 +164,9 @@ function update() {
   previewButton.title = "Preview current edits (build if needed)";
   $("#app").dataset.mode = state.mode;
   const info = branchInfo();
+  $("#header-legacy").textContent = state.branch
+    ? `${state.branch} · ${info?.ahead ?? "?"} ↑ / ${info?.behind ?? "?"} ↓${dirty().length ? " · edited" : ""}`
+    : "Choose a branch";
   const revision =
     state.mode === "preview" && canPreview()
       ? state.preview.revision

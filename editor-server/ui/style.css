@@ -69,11 +69,18 @@ header {
   background: #edf3eb;
   border-color: #bed0bf;
   font-weight: 600;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  white-space: nowrap;
-  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#branch-pill > :not(#header-legacy) {
+  display: none;
+}
+#app:is([data-mode="preview"], [data-mode="source"]) #header-legacy {
+  display: none;
+}
+#app:is([data-mode="preview"], [data-mode="source"])
+  #branch-pill
+  > :not(#header-legacy) {
+  display: block;
 }
 #header-branch {
   min-width: 0;
@@ -432,13 +439,18 @@ body.busy {
 
 /* Compact reading chrome; tracking remains on without a separate toolbar. */
 #app:is([data-mode="preview"], [data-mode="source"]) header {
-  padding: 6px 10px;
+  padding: 10px 10px 12px;
 }
 #app:is([data-mode="preview"], [data-mode="source"]) .brand {
   display: none;
 }
 #app:is([data-mode="preview"], [data-mode="source"]) #branch-pill {
-  padding: 5px 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  min-width: 0;
+  padding: 7px 8px;
   font-size: 12px;
 }
 nav button {
