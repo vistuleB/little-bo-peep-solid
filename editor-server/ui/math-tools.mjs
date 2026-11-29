@@ -12,6 +12,7 @@ export function installMathTools(root) {
     ["editor-move-up", "-"],
     ["editor-outdent", "+"],
     ["editor-indent", "\\over"],
+    ["editor-writerly-marker", "="],
   ]);
   const originals = new Map(
     [...symbols.keys()].map((id) => {
