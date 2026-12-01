@@ -18,7 +18,7 @@ import useOnMobile from "~/hooks/useOnMobile";
 import { useGlobalContext } from "~/store/StoreProvider";
 import { minimapGeometry, pageYFromMinimapY } from "~/utils/minimapGeometry";
 
-type Kind = "text" | "title" | "math" | "image" | "exercises" | "section";
+type Kind = "text" | "title" | "math" | "image" | "section";
 type Rect = {
   kind: Kind;
   x: number;
@@ -34,7 +34,6 @@ const KIND_FILL: Record<Kind, string> = {
   title: "rgba(0,0,0,0.7)",
   math: "rgba(147,51,234,0.5)", // --arrow-pressed
   image: "rgba(0,0,0,0.15)",
-  exercises: "rgba(0,0,0,0.06)",
   section: "rgba(0,0,0,0.6)",
 };
 
@@ -126,7 +125,6 @@ const measure = (
         if (tag === "SECTION") {
           const r = el.getBoundingClientRect();
           if (el.hasAttribute("data-exercise-group-id")) {
-            push("exercises", r);
             sections.push({
               y: r.top + scrollY,
               label: labels["exercises"] ?? "exercises",
@@ -218,6 +216,7 @@ const MinimapBody = (props: {
   let root!: HTMLDivElement;
   let canvas!: HTMLCanvasElement;
   let slider!: HTMLDivElement;
+  let anchor!: HTMLDivElement;
 
   const offscreen = document.createElement("canvas");
   const dpr = window.devicePixelRatio || 1;
@@ -235,7 +234,7 @@ const MinimapBody = (props: {
     scrub
       ? {
           offset: scrub.offset,
-          sliderTop: scrub.anchorY * sy - scrub.offset,
+          sliderTop: window.scrollY * sy - scrub.offset,
           sliderHeight: store.innerHeight * sy,
         }
       : minimapGeometry(
@@ -272,6 +271,11 @@ const MinimapBody = (props: {
     }
     slider.style.transform = `translateY(${g.sliderTop}px)`;
     slider.style.height = `${g.sliderHeight}px`;
+    anchor.style.display = scrub ? "block" : "none";
+    if (scrub) {
+      anchor.style.transform = `translateY(${scrub.anchorY * sy - scrub.offset}px)`;
+      anchor.style.height = `${g.sliderHeight}px`;
+    }
   };
 
   const scheduleFrame = () => {
@@ -382,13 +386,34 @@ const MinimapBody = (props: {
     scheduleFrame();
   };
 
+  let lastY = 0;
+  const followCursor = () => {
+    const pageY = pageYFromMinimapY(lastY, scrub!.offset, sy);
+    const section = sections.findLast((s) => s.y <= pageY);
+    setTip(section ? { y: lastY, label: section.label } : null);
+    window.scrollTo(window.scrollX, clampScroll(pageY - store.innerHeight / 2));
+  };
+
   const onPointerMove = (e: PointerEvent) => {
     startScrub();
-    const y = localY(e);
-    const pageY = pageYFromMinimapY(y, scrub!.offset, sy);
-    const section = sections.findLast((s) => s.y <= pageY);
-    setTip(section ? { y, label: section.label } : null);
-    window.scrollTo(window.scrollX, clampScroll(pageY - store.innerHeight / 2));
+    lastY = localY(e);
+    followCursor();
+  };
+
+  // Wheel scrolls the minimap itself (bounded); whatever the minimap can't
+  // absorb moves the cursor's spot along it instead, so the page can reach
+  // the heading and the last exercise. 1 wheel px = 1 minimap px. The spot
+  // snaps back under the physical cursor on the next mouse move.
+  const onWheel = (e: WheelEvent) => {
+    e.preventDefault();
+    startScrub();
+    const maxOffset = Math.max(0, pageHeight * sy - minimapHeight());
+    const wanted = scrub!.offset + e.deltaY;
+    scrub!.offset = Math.min(maxOffset, Math.max(0, wanted));
+    const leftover = wanted - scrub!.offset;
+    lastY = Math.min(minimapHeight(), Math.max(0, lastY + leftover));
+    followCursor();
+    scheduleFrame();
   };
 
   const onPointerLeave = () => {
@@ -411,12 +436,12 @@ const MinimapBody = (props: {
         height: `${minimapHeight()}px`,
         "z-index": 71, // above HeaderControlSurface (70) so its 10rem strip sits beneath
         "touch-action": "none",
-        "border-left": "1px solid rgba(0,0,0,0.08)",
       }}
       onPointerEnter={startScrub}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
-      onPointerLeave={onPointerLeave}>
+      onPointerLeave={onPointerLeave}
+      on:wheel={onWheel}>
       <canvas
         ref={canvas}
         class="block pointer-events-none"
@@ -425,6 +450,10 @@ const MinimapBody = (props: {
       <div
         ref={slider}
         class="absolute left-0 right-0 top-0 pointer-events-none bg-black/[.08]"
+      />
+      <div
+        ref={anchor}
+        class="absolute left-0 right-0 top-0 pointer-events-none hidden bg-red-500/[.12]"
       />
       <Show when={tip()}>
         {(t) => (
