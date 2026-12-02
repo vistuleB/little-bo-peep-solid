@@ -91,6 +91,8 @@ window.MathJax = {
       uC: ["[\\text{C}]"],
       uD: ["[\\text{D}]"],
       pounds: ["\\rt{0.1}\\text{£}\\rt{0.1}"],
+      Px: ["{x}"],
+      Qx: ["{y}"],
     }, // end Macros
   },
   options: {

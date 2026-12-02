@@ -463,7 +463,7 @@
     of an axis-aligned 
     |> del
         right
-    orthogonal
+    \ orthogonal
     triangle:
 
     |> Pause
@@ -528,7 +528,7 @@
 
     __Euclidean distance__
 
-    depending on the speaker and place.
+    dependingly.
         
 |> Section
 
@@ -596,44 +596,144 @@
     
 |> Section
     
-    *The distance formula in $n$ dimensions.*
-    This time let $P$, $Q$ be points 
-    with four coordinates, i.e., points
-    in 4D: put
-    
-    $$
-    \, P = (x_1,\, x_2,\, x_3,\, x_4),
-    $$
-    
-    for some values $x_1$, $x_2$, $x_3$,
-    $x_4 \in \rr$, and
-    
-    $$
-    \, Q = (y_1,\,\rt{0.1} y_2,\,\rt{0.1} y_3,\,\rt{0.1} y_4)\,
-    $$
-    
-    for some other values $y_1$, $y_2$, $y_3$,
-    $y_4 \in \rr$. (Well, “other” or not: maybe $x_1 = y_1$
-    or not, maybe $x_2 = y_2$ or not, etc.) (Why did
-    we even start talking about this “other” thing?)
-    
-    Then, extrapolating from our lower-dimensional
-    formulas, 
-    !! and without further self-doubt,
-    !! appeal to “geometry”,
-    we _define_
+    !! *The distance formula in $n$ dimensions.*
+    !! *Higher dimensions.*
 
-    |> Boxed
-        $$
-        \sqrt{(x_1-y_1)^2 + (x_2-y_2)^2 + (x_3-y_3)^2 + (x_4-y_4)^2}
-        $$
+    !! This time let $P$, $Q$ be points 
+    !! with four coordinates, i.e., points
+    !! in 4D: put
+    
+    !! $$
+    !! \, P = (\Px_1,\, \Px_2,\, \Px_3,\, \Px_4),
+    !! $$
+    
+    !! for some values $\Px_1$, $\Px_2$, $\Px_3$,
+    !! $\Px_4 \in \rr$, and
+    
+    !! $$
+    !! \, Q = (\Qx_1,\,\rt{0.1} \Qx_2,\,\rt{0.1} \Qx_3,\,\rt{0.1} \Qx_4)\,
+    !! $$
+    
+    !! for some other values $\Qx_1$, $\Qx_2$, $\Qx_3$,
+    !! $\Qx_4 \in \rr$. (Well, “other” or not: maybe $\Px_1 = \Qx_1$
+    !! or not, maybe $\Px_2 = \Qx_2$ or not, etc.) (Why did
+    !! we even start talking about this “other” thing?)
+    
+    !! Then, extrapolating from our lower-dimensional
+    !! formulas, 
+    !! !! and without further self-doubt,
+    !! !! appeal to “geometry”,
+    !! we _define_
 
-    as the distance from $P$ to $Q$, without further
-    self-doubt or appeal to “geometry”, in
-    this case.
+    !! |> Boxed
+    !!     $$
+    !!     \sqrt{(\Px_1 - \Qx_1)^2 + (\Px_2 - \Qx_2)^2 + (\Px_3 - \Qx_3)^2 + (\Px_4 - \Qx_4)^2}
+    !!     $$
 
-    !! (What are drawings in 4D anyway?)
+    !! as the distance from $P$ to $Q$, 
+    !! !! in four dimensions,
+    !! without further
+    !! self-doubt or appeal to “geometry”, in
+    !! this case.
 
+    !! !! Well, 
+    !! !! for _some_ appeal to geometry,
+    !! !! take a burgeoning spiral of three right
+    !! !! triangles in the plane, whose outside
+    !! !! legs are $\sqrt{(\Px_1-\Qx_1)^2}$ (also known
+    !! !! as the absolute value of $\Px_1 - \Qx_1$),
+    !! !! $\sqrt{(\Px_2-\Qx_2)^2}$, $\sqrt{(\Px_3-\Qx_3)^2}$, and $\sqrt{(\Px_4-\Qx_4)^2}$:
+    !! !! !! remember that 
+    !! !! !! drawing with the red and
+    !! !! !! blue triangles?
+    !! !! !! Relabel the coordinates as 
+    !! !! !! “$\Qx_1$, $\Qx_2$, $\Qx_3$”, “$\Px_1$, $\Px_2$, $\Px_3$”,
+    !! !! !! and flatten it out so that the
+    !! !! !! two triangles sit in the plane:
+
+    !! !! |> Image
+
+    !! !! !! Relabel the coordinates as
+    !! !! !! “$\Qx_1$, $\Qx_2$, $\Qx_3$”, “$\Px_1$, $\Px_2$, $\Px_3$”,
+    !! !! !! and extend the 
+    !! !! !! stack with a green triangle:
+    !! !! !! (as when computing $\sqrt{a^2+b^2}$)
+    !! !! !! Then, by squaring-and-square-rooting-again,
+    !! !! !! the Pythagorean theorem gives us these sidelengths:
+    !! !! Then, if you square-and-square-root-again,
+    !! !! the Pythagorean theorem gives
+    !! !! $\sqrt{(\Px_1-\Qx_1)^2 + (\Px_2-\Qx_2)^2}$,
+    !! !! $\sqrt{(\Px_1-\Qx_1)^2 + (\Px_2-\Qx_2)^2 + (\Px_3-\Qx_3)^2}$,
+    !! !! and finally
+    !! !! $\sqrt{(\Px_1-\Qx_1)^2 + (\Px_2-\Qx_2)^2 + (\Px_3-\Qx_3)^2 + (\Px_4-\Qx_4)^2}$
+    !! !! for the hypotenuses:
+
+    !! !! |> Image
+
+    !! !! Fold the blue triangle back up into
+    !! !! 3D, the green triangle can stay with it for now:
+    !! !! !! and forget about the green triangle for
+    !! !! !! a second:
+
+    !! !! |> Image
+
+    !! !! Now imagine that just as every
+    !! !! line going parallel to the 3rd axis of 3D is
+    !! !! perpendicular to every line inside the 2D plane,
+    !! !! a phenomenon pictured here...
+
+    !! !! |> Image
+
+    !! !! ...so is a line parallel to the 4th axis of 4D
+    !! !! perpendicular to _any_ direction of 3D—in
+    !! !! particular, if we take the leg of length
+
+    !! !! $$
+    !! !! \sqrt{(\Qx_4-\Px_4)^2}
+    !! !! $$
+
+    !! !! of the green triangle and twist if vertically
+    !! !! straight up into 4D, parallel to the 4th
+    !! !! axis of 4D, that direction is actually
+
+    !! !! __perpendicular__
+
+    !! !! to the hypotenuse of the blue triangle (whether 
+    !! !! your brain likes it or not), 
+    !! !! !! as requisite for
+    !! !! !! for the green triangle to have a right angle 
+    !! !! and keeps the green triangle a right triangle
+    !! !! (again, whether your brain likes it or not), as
+    !! !! required for the lengths of its hypotenuse to be
+    !! !! correctly given by the Pythagorean theorem.
+
+    !! !! !! Imagine that the blue triangle is folded
+    !! !! !! back up into 3D, and that the green
+    !! !! !! triangle is folded into 4D (we cannot see
+    !! !! !! it anymore, except for its left-behind base):
+
+    !! !! !! |> Image
+
+    !! !! !! One has to understand that just as every
+    !! !! !! line going parallel to the 3rd axis of 3D is
+    !! !! !! perpendicular to every line inside the 2D plane,
+    !! !! !! a phenomenon pictured here...
+    !! !! !! !! vertical line ($z$-axis) of 3D is perpendicular
+    !! !! !! !! to every 
+
+    !! !! !! |> Image
+
+    !! !! !! ...so is a line parallel to the 4th axis of 4D
+    !! !! !! perpendicular to _any_ direction of 3D,
+    !! !! !! including, in our case, the hypotenuse of the
+    !! !! !! blue triangle.
+
+    !! !! !! (The point is: if you travel “straight up into
+    !! !! !! 4D” from the tip of the blue triangle, that “straight up” 
+    !! !! !! direction is perpendicular to everything we see
+    !! !! !! in 3D, including that blue hypotenuse.)
+
+    *The distance formula in higher dimensions.*
     For the $n$-dimensional case, we have
 
     $$
@@ -652,17 +752,130 @@
 
     |> Boxed
         $$
-        \ov{PQ} = \sqrt{(x_1 - y_1)^2 + ... + (x_n - y_n)^2}
+        \ov{PQ} = \sqrt{(x_1 - y_1)^2 + \ldots + (x_n - y_n)^2}
         $$
 
     as a generalization of the above distance
-    formulas.
-
+    formulas. 
+    !! |> Section
+    !!     *$\Sigma$-notation.*
+    Notation-wise, the last formula is equivalent to
     !! (The truth is that our proofs for 2D and 3D—the
     !! Pythagorean Theorem itself—were on shaky grounds,
     !! by relying )
+    !! We can also write
+
+    !! $$
+    !! \ov{PQ}^2 = \sum_{i=1}^n (x_i - y_i)^2
+    !! $$
+
+    !! and
+
+    $$
+    \te{“}\,\,\ov{PQ} = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}\,\,\,\te{”}
+    $$
+
+    where 
+    
+    $$
+    \te{“}\,\,\sum_{i=1}^n \,\,\,\ldots\,\,\te{”}
+    $$
+    
+    means “the sum from $i = 1$ up to $n$ of ...”.
+
+    |> Pause
+    !! _Vocabulary #4._ 
+    _Terminology._
+    The Greek letter
+
+    $$
+    \Huge \Sigma
+    $$
+
+    and the Greek letter
+
+    $$
+    \Huge \sigma
+    $$
+
+    are both _sigma_, but one is uppercase and the other
+    is lowercase. 
+    !! (You could say that one is _Sigma_ and the other is
+    !! _sigma_, haha.)
+
+    The afore-mentioned notation is known as
+    _sigma-notation_.
+    
+    |> Example 
+
+        The 
+        !! $6$-dimensional
+        distance between
+
+        $$
+        P = (0, 1, 0, 1, 1, 0)
+        $$
+
+        and
+
+        $$
+        Q = (0, 0, 1, 1, 1, 1)
+        $$
+
+        in $\rr^6$ is $\sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}$,
+        because three coordinates differ by $\pm 1$ (and $(\pm 1)^2 = 1$),
+        while the remaining three coincide. In full detail:
+
+        $$
+        \ov{PQ} = \sqrt{(0-0)^2 + (1-0)^2 + (0-1)^2 + (1 - 1)^2 + (1 - 1)^2 + (0 - 1)^2} = \sqrt{0^2 + 1^2 + (-1)^2 + 0^2 + 0^2 + (-1)^2} = \sqrt{3}.
+        $$
+
+        (This is a _six-dimensional_ distance.)
+
+|> Section
+    *The distance formula in 1 dimension.*
+    The case $n = 1$ of the $n$-dimensional distance
+    formula deserves mention. In this case we are measuring the distance
+    between two points on a line—to keep the same notation
+    as above, let $P = x_1$, $Q = y_1$:
+
+    |> Image
+
+    By the formula, the distance between the
+    two is
+
+    $$
+    \ov{PQ} = \sqrt{(x_1 - y_1)^2}
+    $$
+
+    !! which is actually a complicated way of writing
+    but note that
+
+    $$
+    \sqrt{(x_1 - y_1)^2} = |x_1 - y_1|
+    !! \ov{PQ} = |x_1 - y_1|
+    $$
+
+    because when you square something and take the
+    square root of that, what comes out is the
+    absolute value of that number, so this is actually
+    saying that
+
+    $$
+    \ov{PQ} = |x_1 - y_1|
+    $$
+
+    i.e., that the distance between two points on a
+    line is the absolute value of their difference,
+    regardless of their order. (This matches our existing
+    notion of “distance” on the real line from before 
+    Pythagoras, and we can therefore declare that the
+    $n$-dimensional distance formula “didn't screw up”,
+    even for $n = 1$.)
 
 
+    !! for $x_1, y_1 \in \rr$; or, since the subscripts “1”
+    !! serve no 
     
 !! |> Section
 !!     *The squares.* Observe this computation ofthe
@@ -839,7 +1052,8 @@
         \|u\|=\sqrt{u_1^2+u_2^2+\cdots+u_n^2}.
         $$
 
-        Keep the coordinate expansion visible. Do not jump here to identities involving $\|u-v\|$ or assume fluency with vector algebra.
+        Keep the coordinate expansion visible.
+        Do not jump here to identities involving $\|u-v\|$ or assume fluency with vector algebra.
 
     |> CodexSuggestion
 

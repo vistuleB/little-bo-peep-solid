@@ -2,7 +2,7 @@ import { createMiddleware } from "@solidjs/start/middleware";
 import { spawn } from "child_process";
 import { mkdir, writeFile } from "fs/promises";
 import { dirname, resolve, sep } from "path";
-import { pathToFileURL } from "url";
+import { homedir } from "os";
 
 const projectRoot = resolve(process.cwd());
 const contentRoot = resolve(projectRoot, "src/content");
@@ -103,11 +103,15 @@ export default createMiddleware({
           return json({ error: "Command not allowed" }, 403);
         }
         const [, filePath, line, col] = loc;
-        const useVsCodeUrl = process.platform === "darwin";
-        const executable = useVsCodeUrl ? "open" : "code";
-        const args = useVsCodeUrl
-          ? [`vscode://file${pathToFileURL(resolve(filePath)).pathname}:${line}:${col}`]
-          : ["--goto", `${filePath}:${line}:${col}`];
+        // Invoke the pinned app directly; vscode:// may select a newer installation.
+        const executable =
+          process.platform === "darwin"
+            ? resolve(
+                homedir(),
+                "Applications/VS Code 1.144.1/Visual Studio Code.app/Contents/Resources/app/bin/code",
+              )
+            : "code";
+        const args = ["--goto", `${resolve(filePath)}:${line}:${col}`];
         spawn(executable, args, { detached: true, stdio: "ignore" }).once(
           "error",
           () => {},
@@ -115,7 +119,10 @@ export default createMiddleware({
       } else if (cmd.startsWith("open ")) {
         const filePath = cmd.slice("open ".length).trim();
         // open only images, only inside the project.
-        if (!isInside(projectRoot, filePath) || !/\.(png|jpe?g|svg)$/i.test(filePath)) {
+        if (
+          !isInside(projectRoot, filePath) ||
+          !/\.(png|jpe?g|svg)$/i.test(filePath)
+        ) {
           return json({ error: "Command not allowed" }, 403);
         }
         const openCmd =
