@@ -799,7 +799,8 @@
     $$
 
     are both _sigma_, but one is uppercase and the other
-    is lowercase. 
+    is lowercase.
+
     !! (You could say that one is _Sigma_ and the other is
     !! _sigma_, haha.)
 
@@ -834,26 +835,47 @@
 
 |> Section
     *The distance formula in 1 dimension.*
-    The case $n = 1$ of the $n$-dimensional distance
-    formula deserves mention. In this case we are measuring the distance
-    between two points on a line—to keep the same notation
-    as above, let $P = x_1$, $Q = y_1$:
+    !! The case $n = 1$ of the $n$-dimensional distance
+    !! formula corresponds to measuring distance on a
+    !! line. To keep the same notation
+    !! as in the general case let $P = x_1$, $Q = y_1$:
+    The case $n = 1$ of the $n$-dimensional
+    distance formula can be double-checked. 
+    In this
+    case, $P = x_1$, $Q = y_1$ are just two points on the real line:
+
+    !! The case $n = 1$ of the $n$-dimensional distance
+    !! formula deserves mention. In this case we are 
+    !! corresponds to
+    !! measuring the distance
+    !! between two points on a line—to keep the same notation
+    !! as above, let $P = x_1$, $Q = y_1$:
 
     |> Image
 
-    By the formula, the distance between the
-    two is
+    The formula for the distance between the
+    two single-coordinate points is
 
     $$
     \ov{PQ} = \sqrt{(x_1 - y_1)^2}
     $$
 
+
     !! which is actually a complicated way of writing
     but note that
+    !! (or, more generally
+    
+    !! |> Boxed
+    !!     $$
+    !!     \sqrt{a^2} = |a|
+    !!     $$
+
+    !! for any $a \in \rr$),
 
     $$
     \sqrt{(x_1 - y_1)^2} = |x_1 - y_1|
     !! \ov{PQ} = |x_1 - y_1|
+    !! \sqrt{z^2} = |z|
     $$
 
     because when you square something and take the
@@ -870,8 +892,8 @@
     regardless of their order. (This matches our existing
     notion of “distance” on the real line from before 
     Pythagoras, and we can therefore declare that the
-    $n$-dimensional distance formula “didn't screw up”,
-    even for $n = 1$.)
+    $n$-dimensional distance formula “didn't screw up”
+    for $n = 1$.)
 
 
     !! for $x_1, y_1 \in \rr$; or, since the subscripts “1”
