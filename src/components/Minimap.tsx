@@ -211,6 +211,8 @@ const MinimapBody = (props: {
   // frozen at `offset`, the page follows the cursor, and the slider keeps
   // showing the anchor viewport. Leaving scrolls back to the anchor.
   let scrub: { anchorY: number; offset: number } | null = null;
+  let cursorY = 0; // physical cursor y inside the minimap
+  let lastY = 0; // grey box centre; equals cursorY unless the wheel moved it
   let sections: SectionMark[] = [];
   const watchedImages = new WeakSet<HTMLImageElement>();
   let root!: HTMLDivElement;
@@ -234,7 +236,7 @@ const MinimapBody = (props: {
     scrub
       ? {
           offset: scrub.offset,
-          sliderTop: window.scrollY * sy - scrub.offset,
+          sliderTop: lastY - (store.innerHeight * sy) / 2,
           sliderHeight: store.innerHeight * sy,
         }
       : minimapGeometry(
@@ -257,17 +259,7 @@ const MinimapBody = (props: {
     const ctx = canvas.getContext("2d")!;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     if (offscreen.height > 0) {
-      ctx.drawImage(
-        offscreen,
-        0,
-        g.offset * dpr,
-        W * dpr,
-        H * dpr,
-        0,
-        0,
-        W * dpr,
-        H * dpr,
-      );
+      ctx.drawImage(offscreen, 0, -g.offset * dpr);
     }
     slider.style.transform = `translateY(${g.sliderTop}px)`;
     slider.style.height = `${g.sliderHeight}px`;
@@ -386,34 +378,44 @@ const MinimapBody = (props: {
     scheduleFrame();
   };
 
-  let lastY = 0;
   const followCursor = () => {
     const pageY = pageYFromMinimapY(lastY, scrub!.offset, sy);
     const section = sections.findLast((s) => s.y <= pageY);
     setTip(section ? { y: lastY, label: section.label } : null);
     window.scrollTo(window.scrollX, clampScroll(pageY - store.innerHeight / 2));
+    scheduleFrame(); // the box must follow even when the page scroll is clamped
   };
 
   const onPointerMove = (e: PointerEvent) => {
     startScrub();
-    lastY = localY(e);
+    cursorY = lastY = localY(e);
     followCursor();
   };
 
-  // Wheel scrolls the minimap itself (bounded); whatever the minimap can't
-  // absorb moves the cursor's spot along it instead, so the page can reach
-  // the heading and the last exercise. 1 wheel px = 1 minimap px. The spot
-  // snaps back under the physical cursor on the next mouse move.
+  // Wheel, in order: (1) a grey box that drifted away from the cursor walks
+  // back to it; (2) the minimap slides, bounded to its own overflow; (3) the
+  // leftover moves the box away until its edge meets the minimap's edge
+  // (= page top / bottom). The page's scrollY is recomputed from where the
+  // box lies. 1 wheel px = 1 minimap px.
   const onWheel = (e: WheelEvent) => {
     e.preventDefault();
     startScrub();
+    let d = e.deltaY;
+    const drift = lastY - cursorY;
+    if (drift * d < 0) {
+      const back = Math.sign(d) * Math.min(Math.abs(d), Math.abs(drift));
+      lastY += back;
+      d -= back;
+    }
     const maxOffset = Math.max(0, pageHeight * sy - minimapHeight());
-    const wanted = scrub!.offset + e.deltaY;
+    const wanted = scrub!.offset + d;
     scrub!.offset = Math.min(maxOffset, Math.max(0, wanted));
-    const leftover = wanted - scrub!.offset;
-    lastY = Math.min(minimapHeight(), Math.max(0, lastY + leftover));
+    d = wanted - scrub!.offset;
+    if (d) {
+      const half = (store.innerHeight * sy) / 2;
+      lastY = Math.min(minimapHeight() - half, Math.max(half, lastY + d));
+    }
     followCursor();
-    scheduleFrame();
   };
 
   const onPointerLeave = () => {
