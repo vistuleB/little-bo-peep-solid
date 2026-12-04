@@ -880,7 +880,8 @@
 
     because when you square something and take the
     square root of that, what comes out is the
-    absolute value of that number, so this is actually
+    absolute value of that something, 
+    so the distance formula is actually
     saying that
 
     $$
@@ -888,13 +889,12 @@
     $$
 
     i.e., that the distance between two points on a
-    line is the absolute value of their difference,
-    regardless of their order. (This matches our existing
+    line is the absolute value of their difference.
+    (This matches our existing
     notion of “distance” on the real line from before 
     Pythagoras, and we can therefore declare that the
     $n$-dimensional distance formula “didn't screw up”
     for $n = 1$.)
-
 
     !! for $x_1, y_1 \in \rr$; or, since the subscripts “1”
     !! serve no 
@@ -944,6 +944,18 @@
 !!     Or keeping the triangle legs as arbitrary variables
 !!     $a$ and $b$, which gives us a “general formula” for the
 !!     area:
+
+|> Section
+    !! *The equation of a circle.*
+    *Circle equations.*
+    In human terms,
+    
+    $$
+    \sqrt{(x-16)^2 + (y-4)^2} = 11
+    $$
+    
+    back into human terms,
+    this is 
 
 |> Section
     |> CodexSuggestion
