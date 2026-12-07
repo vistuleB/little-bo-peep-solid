@@ -287,7 +287,9 @@
   },
   "c6_differentiation_operator_intro_v2.svg": {
     "build-version": "svgo-svg/Pl1U.svg",
-    "build-version-created-on": 1783800721,
+    "build-version-created-on": 1796672894,
+    "cache-key": "iusKMigYKv3yIRCnJDbQl7umizOT-lyNwaI3MCCIKaM",
+    "output-digest": "g-BYzIVBaMLVGqht0PeyKcSrzx07FsTBdNbkhVt4qFU",
     "build-method": "svgo",
     "build-version-size": 10389,
     "original-size": 45944,
@@ -296,7 +298,9 @@
     "intrinsic-width": "520",
     "intrinsic-height": "220",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_horizontal_projection_sphere_orange_1.svg": {
     "build-version": "svgo-svg/pG5W.svg",
@@ -664,7 +668,9 @@
   },
   "e6_v_over_c_cancellation_cloud.svg": {
     "build-version": "svgo-svg/Z9Xf.svg",
-    "build-version-created-on": 1784009117,
+    "build-version-created-on": 1796672898,
+    "cache-key": "JF0KrqmY0zNeKbH5-JrR3ZZ2VKFb0rd8KWMIz-i5po8",
+    "output-digest": "bsBdJ7yaF5l2cCzq6KwGs4pbNTFIhtCjfwoDa8GsI3w",
     "build-method": "svgo",
     "build-version-size": 9376,
     "original-size": 16574,
@@ -673,7 +679,9 @@
     "intrinsic-width": "200",
     "intrinsic-height": "100",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch4_cosine_for_eta_11_noticed.svg": {
     "build-version": "svgo-svg/htXO.svg",
@@ -703,7 +711,9 @@
   },
   "c6_chain_rule_units_cloud.svg": {
     "build-version": "svgo-svg/zysM.svg",
-    "build-version-created-on": 1783746549,
+    "build-version-created-on": 1796672896,
+    "cache-key": "AbCbLrhGlTEOQGf0XgtwKMLrFSLw2OMx5kiC4DyQ2dE",
+    "output-digest": "1G7KqRSCEi0jaEqlfX6wbxYS-ch1Z7pBXQty2UAp8Xc",
     "build-method": "svgo",
     "build-version-size": 3390,
     "original-size": 8073,
@@ -712,7 +722,9 @@
     "intrinsic-width": "500",
     "intrinsic-height": "300",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_vector_sum_u_concat_v.svg": {
     "build-version": "svgo-svg/Qnaf.svg",
@@ -1340,7 +1352,9 @@
   },
   "c6_sin_of_sin_graph.svg": {
     "build-version": "svgo-svg/0dwB.svg",
-    "build-version-created-on": 1783905013,
+    "build-version-created-on": 1796672897,
+    "cache-key": "9Faz4ytTazI63Hq-qOHd2kgOh1zgOLhQpBCn8ygOgok",
+    "output-digest": "aihKvMpHuu59rSGWn46ymCLsb22d5va0Pbih4ZAez1U",
     "build-method": "svgo",
     "build-version-size": 25937,
     "original-size": 78115,
@@ -1349,7 +1363,9 @@
     "intrinsic-width": "892.21315",
     "intrinsic-height": "163.02727",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "e5_cosine_rule_statement.svg": {
     "build-version": "svgo-svg/1jJD.svg",
@@ -1587,7 +1603,9 @@
   },
   "c6_true_counterclockwiseness_1.svg": {
     "build-version": "svgo-svg/edTN.svg",
-    "build-version-created-on": 1783857438,
+    "build-version-created-on": 1796672894,
+    "cache-key": "nto36pAQ24mGU-JoDcYP6ApAr90bPT5kmU860EOjrjs",
+    "output-digest": "vLl2IE0X44KYlZaGDls24IpQXRQOo8VNOAdTUKojKek",
     "build-method": "svgo",
     "build-version-size": 73693,
     "original-size": 123949,
@@ -1596,7 +1614,9 @@
     "intrinsic-width": "400",
     "intrinsic-height": "275",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_x_plus_y_option1.svg": {
     "build-version": "svgo-svg/C0lu.svg",
@@ -1834,16 +1854,20 @@
   },
   "e6_f_inverse_g_f_composition.svg": {
     "build-version": "svgo-svg/y-Ij.svg",
-    "build-version-created-on": 1784004822,
+    "build-version-created-on": 1796672899,
+    "cache-key": "PK4JM2KsdK__He2zdy5YtW3JTUR_xZrjWizeKQVlPiI",
+    "output-digest": "Z9B8nqGG20jLma_UKWNRMTHAIyx_Q99qUmahls5XIp8",
     "build-method": "svgo",
-    "build-version-size": 30732,
-    "original-size": 90798,
-    "compressed-size": 30732,
-    "compression": "66.15%",
+    "build-version-size": 24237,
+    "original-size": 80385,
+    "compressed-size": 24237,
+    "compression": "69.85%",
     "intrinsic-width": "600",
     "intrinsic-height": "145",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_cos_and_cos2_comparison_transformations_1.svg": {
     "build-version": "svgo-svg/atoq.svg",
@@ -2146,16 +2170,20 @@
   },
   "c6_explained_rat_equation.svg": {
     "build-version": "svgo-svg/un6E.svg",
-    "build-version-created-on": 1782945388,
+    "build-version-created-on": 1796672897,
+    "cache-key": "kEiCcAazulu1oK5sutqKBOgHXWIf80T8HG9awZ9SAMk",
+    "output-digest": "Hh14fr_uOxlmuUdY5x32rHcGmLYp_ZUY-rD_UFs1wkA",
     "build-method": "svgo",
-    "build-version-size": 127332,
+    "build-version-size": 119286,
     "original-size": 185086,
-    "compressed-size": 127332,
-    "compression": "31.2%",
+    "compressed-size": 119286,
+    "compression": "35.55%",
     "intrinsic-width": "680",
     "intrinsic-height": "145",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "e5_sqrt_AB_construction_7.svg": {
     "build-version": "svgo-svg/S9xt.svg",
@@ -2277,6 +2305,8 @@
   "e6_some_quotient.svg": {
     "build-version": "svgo-svg/Udaw.svg",
     "build-version-created-on": 1783746550,
+    "cache-key": "",
+    "output-digest": "",
     "build-method": "svgo",
     "build-version-size": 29581,
     "original-size": 73987,
@@ -2284,8 +2314,8 @@
     "compression": "60.02%",
     "intrinsic-width": "500",
     "intrinsic-height": "120",
-    "used-last-build": true,
-    "3chars": ["ch6"]
+    "used-last-build": false,
+    "3chars": []
   },
   "svg_ch5_ex_cos_and_cos2_comparison_step1_cloud.svg": {
     "build-version": "svgo-svg/45U7.svg",
@@ -2510,7 +2540,9 @@
   },
   "c6_operators_acting_on_signatures_v2.svg": {
     "build-version": "svgo-svg/VuM1.svg",
-    "build-version-created-on": 1783746548,
+    "build-version-created-on": 1796672895,
+    "cache-key": "G8pkrbuwsU0Z7s9PYEBYGZxHVI0VlXK_9QhoC6q-W3k",
+    "output-digest": "g42w-ucJTI2WvOv0OPI2_A2Y-fnKvRf3NrCCiQLdOJ4",
     "build-method": "svgo",
     "build-version-size": 69567,
     "original-size": 332624,
@@ -2519,7 +2551,9 @@
     "intrinsic-width": "810",
     "intrinsic-height": "580",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ch_abercrombie_s1s2p1p2.svg": {
     "build-version": "svgo-svg/onjp.svg",
@@ -3446,7 +3480,9 @@
   },
   "c6_f_prime_g_prime_signature_cloud_v2.svg": {
     "build-version": "svgo-svg/qX4a.svg",
-    "build-version-created-on": 1783746548,
+    "build-version-created-on": 1796672896,
+    "cache-key": "Uxcj5DjLQRKDLcMEV4quKk3mGMEzTDh0AcEDSXXYt1o",
+    "output-digest": "GidsCPS9aZN5ar5h_Aiy0rfRWY1Yh8-lXfIzjwjzHPw",
     "build-method": "svgo",
     "build-version-size": 17644,
     "original-size": 80540,
@@ -3455,7 +3491,9 @@
     "intrinsic-width": "450",
     "intrinsic-height": "300",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "c2_slope_two_and_minus_one_half_cloud_right.svg": {
     "build-version": "svgo-svg/Y5Cw.svg",
@@ -3771,16 +3809,20 @@
   },
   "c6_addition_operator_standalone_v2.svg": {
     "build-version": "svgo-svg/A7d4.svg",
-    "build-version-created-on": 1783252915,
+    "build-version-created-on": 1796672895,
+    "cache-key": "8xo2FuK1IycbKJZI7VZr5QiRBwwZMjEGW6tGCeMTQFs",
+    "output-digest": "4nCjoc_p8csLWk2QaEDqFSXGYHx38FQ8sqoyQPbsbH0",
     "build-method": "svgo",
-    "build-version-size": 36157,
+    "build-version-size": 34515,
     "original-size": 52506,
-    "compressed-size": 36157,
-    "compression": "31.14%",
+    "compressed-size": 34515,
+    "compression": "34.26%",
     "intrinsic-width": "600",
     "intrinsic-height": "235",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_x_plus_y_eta_over_2.svg": {
     "build-version": "svgo-svg/-wma.svg",
@@ -4486,7 +4528,9 @@
   },
   "c6_equal_inputs_v2.svg": {
     "build-version": "svgo-svg/trfz.svg",
-    "build-version-created-on": 1783948809,
+    "build-version-created-on": 1796672894,
+    "cache-key": "pGniSDsvcYISR80wiwYHCgqcywRkZkcUyvpKF_n-hxM",
+    "output-digest": "FUxduf5TwxXj8ITcNNbfs5gz1BlFqUFS6v9_53ETa4g",
     "build-method": "svgo",
     "build-version-size": 7339,
     "original-size": 55572,
@@ -4495,7 +4539,9 @@
     "intrinsic-width": "300",
     "intrinsic-height": "50",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "e5_unit_dot_product_sol3_v2.svg": {
     "build-version": "svgo-svg/rAlI.svg",
@@ -4941,16 +4987,20 @@
   },
   "c6_all_those_x1x2_graphs.svg": {
     "build-version": "svgo-svg/aASR.svg",
-    "build-version-created-on": 1783800721,
+    "build-version-created-on": 1796672895,
+    "cache-key": "_BLQuI3H_Fna1JPK9XqxwQoC0XOwUnGQ_fLpTvOc5wI",
+    "output-digest": "aw1_eC_aqVCwt41GBUDogC08W5zkIYPkM0bhGKtVAZU",
     "build-method": "svgo",
-    "build-version-size": 41945,
-    "original-size": 394314,
-    "compressed-size": 41945,
-    "compression": "89.36%",
+    "build-version-size": 48361,
+    "original-size": 394438,
+    "compressed-size": 48361,
+    "compression": "87.74%",
     "intrinsic-width": "442",
     "intrinsic-height": "945",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "e5_sqrt_AB_solution2_4.svg": {
     "build-version": "svgo-svg/KocC.svg",
@@ -5396,7 +5446,9 @@
   },
   "e6_f_inverse_distinct.svg": {
     "build-version": "svgo-svg/bzLT.svg",
-    "build-version-created-on": 1784016947,
+    "build-version-created-on": 1796672898,
+    "cache-key": "P9Mn5fIEDgm-DQB-HEktC5ZC1W2lRNDv9uNYbtYFQBU",
+    "output-digest": "vr4nWwWh1isCbea8y6RA8JcwujmmCXOgOMSKO1qzpj4",
     "build-method": "svgo",
     "build-version-size": 23356,
     "original-size": 101583,
@@ -5405,7 +5457,9 @@
     "intrinsic-width": "450",
     "intrinsic-height": "295",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch4_scaled_cosine_curves.svg": {
     "build-version": "svgo-svg/B7D4.svg",
@@ -6046,7 +6100,9 @@
   },
   "c6_fg_prime_signature_cloud_v2.svg": {
     "build-version": "svgo-svg/jPk2.svg",
-    "build-version-created-on": 1783746548,
+    "build-version-created-on": 1796672895,
+    "cache-key": "NQHmtQNpK-8Cajc5c9AsIPp5QyubMBxls0585MOCibE",
+    "output-digest": "SXo1AV9563ycf8SHxt5LQL0grVPk5BngM33Kh3OFT1w",
     "build-method": "svgo",
     "build-version-size": 49071,
     "original-size": 80519,
@@ -6055,7 +6111,9 @@
     "intrinsic-width": "400",
     "intrinsic-height": "300",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch4_pacman1_disp_4_cloud.svg": {
     "build-version": "svgo-svg/dcmY.svg",
@@ -6254,7 +6312,9 @@
   },
   "e6_f_inverse_reversed.svg": {
     "build-version": "svgo-svg/4pb6.svg",
-    "build-version-created-on": 1784017090,
+    "build-version-created-on": 1796672898,
+    "cache-key": "UbJWbh0m69MtyToi5mOpNK9I9Tob9jvo1pe2fr9Q67Y",
+    "output-digest": "p5oCgia6TblTBBr84MsDFYJrwE4vMXMydiB_vPrEq2s",
     "build-method": "svgo",
     "build-version-size": 24375,
     "original-size": 96641,
@@ -6263,7 +6323,9 @@
     "intrinsic-width": "640",
     "intrinsic-height": "290",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "c2_slope_p_minus_one_over_p.svg": {
     "build-version": "svgo-svg/_wle.svg",
@@ -6410,7 +6472,9 @@
   },
   "c6_solo_RAT.svg": {
     "build-version": "svgo-svg/kL1E.svg",
-    "build-version-created-on": 1783746549,
+    "build-version-created-on": 1796672896,
+    "cache-key": "TRiwoXe0Ds_mviP1agBH1M7gw-2QYXUvOYoGXy71Kq4",
+    "output-digest": "DsVjJzZZxHys-Fer7NS8_YuOQw-CQWY0S5iz_dIZCBA",
     "build-method": "svgo",
     "build-version-size": 312825,
     "original-size": 454037,
@@ -6419,7 +6483,9 @@
     "intrinsic-width": "180",
     "intrinsic-height": "164.25",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_P_in_terms_of_ADEphi_DeltaY_v2_cloud.svg": {
     "build-version": "svgo-svg/_riK.svg",
@@ -6787,7 +6853,9 @@
   },
   "c6_x1x2_3600_cloud.svg": {
     "build-version": "svgo-svg/U86u.svg",
-    "build-version-created-on": 1783746549,
+    "build-version-created-on": 1796672896,
+    "cache-key": "s7nF20mfwqwAd4kGaYst3fcmthDUK14eMQnKOzEx6K8",
+    "output-digest": "iilDr0SrZKxMWTOkeY1Ev1hDWnArrG-p9QjtTJAF-PA",
     "build-method": "svgo",
     "build-version-size": 73472,
     "original-size": 223332,
@@ -6796,7 +6864,9 @@
     "intrinsic-width": "800",
     "intrinsic-height": "550",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch4_one_long_line_solution_sketch_3.svg": {
     "build-version": "svgo-svg/jkLB.svg",
@@ -7879,7 +7949,9 @@
   },
   "c6_chain_rule_reminder_cloud.svg": {
     "build-version": "svgo-svg/_iNd.svg",
-    "build-version-created-on": 1783746549,
+    "build-version-created-on": 1796672897,
+    "cache-key": "9oKTXi8-3qk45ydAvr9Q0_Ce7X8o6y4p_Vfta2BKpGs",
+    "output-digest": "1re_4gt1QUU3Dc53jrPmG6HCHlUjpmwiBl6opcOS_H8",
     "build-method": "svgo",
     "build-version-size": 10958,
     "original-size": 16068,
@@ -7888,7 +7960,9 @@
     "intrinsic-width": "400",
     "intrinsic-height": "300",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_big_wave_minus_sin_x.svg": {
     "build-version": "svgo-svg/eM2n.svg",
@@ -7905,7 +7979,9 @@
   },
   "c6_radian_dimensionless_ratio_cloud_v2.svg": {
     "build-version": "svgo-svg/aIgf.svg",
-    "build-version-created-on": 1784003699,
+    "build-version-created-on": 1796672893,
+    "cache-key": "dbDMU7ePPfSrg3XlI6pdelF2o14qBQOu5wgNSWIyXYw",
+    "output-digest": "-OMm-kqB7Va7sfmQo1t60UICikR0XAOzmkv3Xd2RYiM",
     "build-method": "svgo",
     "build-version-size": 39141,
     "original-size": 149171,
@@ -7914,7 +7990,9 @@
     "intrinsic-width": "600",
     "intrinsic-height": "500",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "e5_x_square_x_cube_construction_4.svg": {
     "build-version": "svgo-svg/K2J8.svg",
@@ -8659,7 +8737,9 @@
   },
   "e6_bottom_radian_cloud.svg": {
     "build-version": "svgo-svg/5qHf.svg",
-    "build-version-created-on": 1783746550,
+    "build-version-created-on": 1796672898,
+    "cache-key": "7QCxrEDlGOjNd0dYkHu_5arsXIXYv7EHPN1Awaz2-Ao",
+    "output-digest": "wtptyL3qfTsP3LyYiz1OJg4o-sPz6hfupPQzkj-MNjU",
     "build-method": "svgo",
     "build-version-size": 16698,
     "original-size": 51527,
@@ -8668,7 +8748,9 @@
     "intrinsic-width": "400",
     "intrinsic-height": "150",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_11_over_7_longhand_eloise_start_2a.svg": {
     "build-version": "svgo-svg/60IQ.svg",
@@ -9010,7 +9092,9 @@
   },
   "c6_windshield_wiper.svg": {
     "build-version": "svgo-svg/khDb.svg",
-    "build-version-created-on": 1783746549,
+    "build-version-created-on": 1796672897,
+    "cache-key": "Pl6ILxVGGZSiH64Nqmts9MX1LsIkXgvNaEWLDqFQQRI",
+    "output-digest": "YqP22Q-1spwnr3bWq6nQm6vzKjofOSQHr0FZVvvrKLw",
     "build-method": "svgo",
     "build-version-size": 63840,
     "original-size": 86327,
@@ -9019,7 +9103,9 @@
     "intrinsic-width": "400",
     "intrinsic-height": "300",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch4_pacman2_frankenstein_at_31.svg": {
     "build-version": "svgo-svg/QXY0.svg",
@@ -9517,7 +9603,9 @@
   },
   "c6_true_counterclockwiseness_2.svg": {
     "build-version": "svgo-svg/0QSx.svg",
-    "build-version-created-on": 1783857407,
+    "build-version-created-on": 1796672894,
+    "cache-key": "Rnxo3J9Ej5X63snTlaGAdZCYTysUCM2jI1VUP_1rwqw",
+    "output-digest": "RPnkLqkorXFg4lds6pyDXRlU-gGdum7rPRlSkOvJDNQ",
     "build-method": "svgo",
     "build-version-size": 85925,
     "original-size": 144550,
@@ -9526,7 +9614,9 @@
     "intrinsic-width": "400",
     "intrinsic-height": "275",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_bt2_bt_ten_to_the_minus_5_cloud.svg": {
     "build-version": "svgo-svg/nMNN.svg",
@@ -9803,16 +9893,20 @@
   },
   "c6_SVG_cloud.svg": {
     "build-version": "svgo-svg/BYVX.svg",
-    "build-version-created-on": 1782945381,
+    "build-version-created-on": 1796672894,
+    "cache-key": "Hry4_AjZrvALZUGIZWNu0VKxqRPdQSFq1q3n7dOYeoA",
+    "output-digest": "RITgOPWMqsO_SoCz58tXTdyDsolevZ7lKcXaOrljkDE",
     "build-method": "svgo",
-    "build-version-size": 5532,
+    "build-version-size": 5555,
     "original-size": 8544,
-    "compressed-size": 5532,
-    "compression": "35.25%",
+    "compressed-size": 5555,
+    "compression": "34.98%",
     "intrinsic-width": "1500",
     "intrinsic-height": "500",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch5_ex_big_division_remainder_equation.svg": {
     "build-version": "svgo-svg/E79T.svg",
@@ -10609,7 +10703,9 @@
   },
   "c6_dimensionless_plane_1_v1.svg": {
     "build-version": "svgo-svg/oqAL.svg",
-    "build-version-created-on": 1783848848,
+    "build-version-created-on": 1796672898,
+    "cache-key": "rBqHER1_ni3CHiAIBRitp3gJL3uXggwBAPO0CfMhhxM",
+    "output-digest": "ma8Uc3WfTbbdpiLJdd7Pz_Z0udgeCrPltiJfjxBCzd8",
     "build-method": "svgo",
     "build-version-size": 30082,
     "original-size": 178423,
@@ -10618,7 +10714,9 @@
     "intrinsic-width": "600",
     "intrinsic-height": "465",
     "used-last-build": true,
-    "3chars": ["ch6"]
+    "3chars": [
+      "ch6"
+    ]
   },
   "svg_ch3_ch_crossing_circle_cloud.svg": {
     "build-version": "svgo-svg/1ANB.svg",
@@ -10736,5 +10834,22 @@
     "intrinsic-height": "180",
     "used-last-build": true,
     "3chars": ["ch4"]
+  },
+  "e6_f_g_f_composition.svg": {
+    "build-version": "svgo-svg/KJbs.svg",
+    "build-version-created-on": 1796672899,
+    "cache-key": "90jTuoomq9vAPUorrt_LxF2iWsiB1Q79XziH6N2Vfwc",
+    "output-digest": "OWpknq3CeuPnJqXpXBKBUcCkB-xQzHkMNlK6eRtzsiQ",
+    "build-method": "svgo",
+    "build-version-size": 7639,
+    "original-size": 52657,
+    "compressed-size": 7639,
+    "compression": "85.49%",
+    "intrinsic-width": "600",
+    "intrinsic-height": "145",
+    "used-last-build": true,
+    "3chars": [
+      "ch6"
+    ]
   }
 }

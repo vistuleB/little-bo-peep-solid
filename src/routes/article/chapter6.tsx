@@ -22,7 +22,7 @@ export default function __Chapter6__() {
       nextPage=""
       pageNecessaryMargin={1500}
       maxElementWidth={1000}
-      id="_175_h.a.i_"
+      id="_179_h.a.i_"
       path="/article/chapter6"
     >
       <SectionsBreadcrumbs>
@@ -137,7 +137,8 @@ export default function __Chapter6__() {
             Notation: function signatures.
           </b>
           {" "}
-          If {" "}
+          We associate units not only with numbers, but also with functions:
+          if {" "}
           <Math>
             $f$
           </Math>
@@ -146,9 +147,12 @@ export default function __Chapter6__() {
             $\rr$
           </Math>
           {" "} to {" "}
-          <Math>
-            $\rr$
-          </Math>
+          <NoBreak>
+            <Math>
+              $\rr$
+            </Math>
+            ,
+          </NoBreak>
           {" "}
           we write
         </OuterP>
@@ -164,8 +168,19 @@ export default function __Chapter6__() {
           <Math>
             $f$
           </Math>
-          {" "} takes inputs in units A and returns
-          outputs in units B. The ordered pair {" "}
+          {" "} takes inputs in units {" "}
+          <Math>
+            $\A$
+          </Math>
+          {" "} and returns
+          outputs in units {" "}
+          <NoBreak>
+            <Math>
+              $\B$
+            </Math>
+            .
+          </NoBreak>
+          {" "} The ordered pair {" "}
           <NoBreak>
             <Math>
               $(\A, \B)$
@@ -438,7 +453,106 @@ const Rest = () => {
           intrinsicHeight={883}
         />
         <Pause />
-        <StarDivider style="margin-top:-0.3em" />
+        <Example id="_153_h.a.i_">
+          <OuterP>
+            <b>
+              Example 2.
+            </b>
+            {" "}
+            If
+          </OuterP>
+          <Pause />
+          <MathBlock style="margin-bottom:-0.8em;margin-top:-0.2em">
+            $$
+            \,p : [\underbrace&#123;\te&#123;days&#125;&#125;_&#123;\A&#125;] \ra [\underbrace&#123;\te&#123;dollars&#125;/\te&#123;kg&#125;&#125;_&#123;\B&#125;], \\
+            m : [\underbrace&#123;\te&#123;days&#125;&#125;_&#123;\A&#125;] \ra [\underbrace&#123;\te&#123;kg&#125;&#125;_&#123;\C&#125;]\up&#123;1.2&#125;
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            then
+          </OuterP>
+          <Pause />
+          <MathBlock style="margin-bottom:-0.4em;margin-top:-0.1em">
+            $$
+            pm : [\underbrace&#123;\te&#123;days&#125;&#125;_&#123;\A&#125;] \ra [(\underbrace&#123;\te&#123;dollars&#125;/\te&#123;kg&#125;&#125;_&#123;\B&#125;)\underbrace&#123;\te&#123;kg&#125;&#125;_&#123;\C&#125; = \underbrace&#123;\te&#123;dollars&#125;&#125;_&#123;\B\C&#125;]
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            per the “multiplication” cell (second row, first column) of {" "}
+            <InChapterLink
+              href="#_152_h.a.i_"
+              class="in-chapter-link"
+            >
+              Table 1.1
+            </InChapterLink>
+            &#8288;.
+          </OuterP>
+        </Example>
+        <Pause />
+        <OuterP>
+          <i>
+            Note on {" "}
+            <InChapterLink
+              href="#_153_h.a.i_"
+              class="in-chapter-link"
+            >
+              Example 2
+            </InChapterLink>
+            &#8288;.
+          </i>
+          {" "}
+          For example, if
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          p(t)
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          is the dollars-per-kilogram price of apples on day {" "}
+          <NoBreak>
+            <Math>
+              $t$
+            </Math>
+            ,
+          </NoBreak>
+          {" "} and
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          m(t)
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          is the number of kilograms purchased on day {" "}
+          <Math>
+            $t$
+          </Math>
+          {" "} (of said apples), then
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          (pm)(t) = p(t)m(t)
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          is the dollars 
+          spent on apples on day {" "}
+          <NoBreak>
+            <Math>
+              $t$
+            </Math>
+            .
+          </NoBreak>
+        </OuterP>
       </Section>
     </>}
     {visibleRestSections() > 2 && <>
@@ -449,11 +563,21 @@ const Rest = () => {
             The unary function operations.
           </b>
           {" "}
-          Two unary function operations are {" "}
+          We will add two more not-yet-much-discussed
+        </OuterP>
+        <Pause />
+        <CentralDisplayItalic>
+          unary
+        </CentralDisplayItalic>
+        <Pause />
+        <OuterP>
+          function operations to our list of officially
+          considered function operations, being {" "}
           <i>
             negation
           </i>
-          {" "} and {" "}
+          {" "}
+          and {" "}
           <i>
             reciprocal
           </i>
@@ -472,14 +596,26 @@ const Rest = () => {
             <Math>
               $1/f$
             </Math>
-            ”,
+            ”
           </NoBreak>
-          {" "} and defined here:
+          {" "} respectively
+          —note that
+          the reciprocal of {" "}
+          <Math>
+            $f$
+          </Math>
+          {" "} has a different signature than {" "}
+          <NoBreak>
+            <Math>
+              $f$
+            </Math>
+            :
+          </NoBreak>
         </OuterP>
         <Pause />
         <Image
           src="/tmp-images/c6_flowers_here_two_more_v3.svg"
-          id="_153_h.a.i_"
+          id="_154_h.a.i_"
           intrinsicWidth={700}
           intrinsicHeight={310}
         />
@@ -538,9 +674,55 @@ const Rest = () => {
         <Pause />
         <OuterP>
           for any units A, B.
-          Conversely, multiply the derivative's output units by its
-          input units to recover the original output units.
         </OuterP>
+        <Pause />
+        <Example>
+          <OuterP>
+            <b>
+              Example 3.
+            </b>
+            {" "}
+            If
+          </OuterP>
+          <Pause />
+          <MathBlock style="margin-bottom:-0.4em;margin-top:-0.1em">
+            $$
+            x : [\underbrace&#123;\s&#125;_&#123;\A&#125;] \ra [\underbrace&#123;\m&#125;_&#123;\B&#125;]
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            (“s” = seconds, “m” = meters)
+            is a differentiable function from {" "}
+            <Math>
+              $\rr$
+            </Math>
+            {" "} to {" "}
+            <Math>
+              $\rr$
+            </Math>
+            {" "} (e.g., the
+            horizontal position of an object as a function of time), then
+          </OuterP>
+          <Pause />
+          <MathBlock style="margin-bottom:-0.4em;margin-top:-0.1em">
+            $$
+            x' : [\underbrace&#123;\s&#125;_&#123;\A&#125;] \ra [\underbrace&#123;\m/\s&#125;_&#123;\B/\A&#125;]
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            gives a
+          </OuterP>
+          <Pause />
+          <CentralDisplayItalic>
+            meters per second
+          </CentralDisplayItalic>
+          <Pause />
+          <OuterP>
+            value, per the general rule above.
+          </OuterP>
+        </Example>
       </Section>
     </>}
     {visibleRestSections() > 4 && <>
@@ -585,7 +767,7 @@ const Rest = () => {
           The unary operations in {" "}
           <InChapterLink
             class="in-chapter-link"
-            href="#_153_h.a.i_"
+            href="#_154_h.a.i_"
           >
             Table 1.2
           </InChapterLink>
@@ -704,16 +886,146 @@ const Rest = () => {
             </Math>
             .
           </NoBreak>
-          {" "}
+        </OuterP>
+        <OuterP class="indent-10">
           To “check the units”, both sides must impose the same signature
           constraints and yield the same final signature.
         </OuterP>
         <OuterP class="indent-10">
-          On the left, {" "}
-          <Math>
-            $f + g$
-          </Math>
-          {" "} requires {" "}
+          On the left-hand side,
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          f + g
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          imposes signatures of the form
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \begin&#123;aligned&#125;
+          f : [\A] &amp;\ra [\B] \\
+          g : [\A] &amp;\ra [\B] \up&#123;1.35&#125;
+          \end&#123;aligned&#125;
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          as listed in {" "}
+          <InChapterLink
+            href="#_152_h.a.i_"
+            class="in-chapter-link"
+          >
+            Table 1.1
+          </InChapterLink>
+          &#8288;,
+          while the subsequent taking of a derivative doesn't
+          impose any new constraints.
+        </OuterP>
+        <OuterP class="indent-10">
+          On the right-hand side,
+          we start by adopting the agnostic point of view that
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \begin&#123;aligned&#125;
+          f : [\A] &amp;\ra [\B] \\
+          g : [\C] &amp;\ra [\D] \up&#123;1.35&#125;
+          \end&#123;aligned&#125;
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          for some arbitrary units {" "}
+          <NoBreak>
+            <Math>
+              $\A$
+            </Math>
+            ,
+          </NoBreak>
+          {" "} {" "}
+          <NoBreak>
+            <Math>
+              $\B$
+            </Math>
+            ,
+          </NoBreak>
+          {" "} {" "}
+          <NoBreak>
+            <Math>
+              $\C$
+            </Math>
+            ,
+          </NoBreak>
+          {" "} {" "}
+          <NoBreak>
+            <Math>
+              $\D$
+            </Math>
+            ;
+          </NoBreak>
+          {" "} then,
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \begin&#123;aligned&#125;
+          f' : [\A] &amp;\ra [\B/\A] \\
+          g' : [\C] &amp;\ra [\D/\C] \up&#123;1.35&#125;
+          \end&#123;aligned&#125;
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          and the fact that we are taking the sum
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          f' + g'
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          implies
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \A\,\,\, = \,\,\,\C
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          and
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \left[&#123;\B\over\A&#125;\right]\! =\! \left[&#123;\D\over\C&#125;\right]
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          by Table 1.1 again, which, together, imply
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \begin&#123;aligned&#125;
+          \,\A &amp;= \C, \\
+          \B &amp;= \D \up&#123;1.35&#125;
+          \end&#123;aligned&#125;
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          ...and we recover the same constraints on {" "}
           <Math>
             $f$
           </Math>
@@ -721,21 +1033,46 @@ const Rest = () => {
           <Math>
             $g$
           </Math>
-          {" "} to have the same
-          input and output units; differentiation adds no constraints.
-          On the right, if {" "}
+          {" "} as
+          exist on the left-hand side!
+        </OuterP>
+        <OuterP class="indent-10">
+          Assuming now that {" "}
           <Math>
-            $f : [\A] \ra [\B]$
+            $f$
           </Math>
-          {" "} and {" "}
-          <NoBreak>
-            <Math>
-              $g : [\C] \ra [\D]$
-            </Math>
-            ,
-          </NoBreak>
           {" "}
-          adding {" "}
+          and {" "}
+          <Math>
+            $g$
+          </Math>
+          {" "} have the form
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \begin&#123;aligned&#125;
+          f : [\A] &amp;\ra [\B] \\
+          g : [\A] &amp;\ra [\B] \up&#123;1.35&#125;
+          \end&#123;aligned&#125;
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          as required by either side of the equation, we have
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \begin&#123;aligned&#125;
+          \,(f + g)' &amp;: [\A] \ra [\tB/\tA], \\
+          f' + g' &amp;: [\A] \ra [\tB/\tA]. \up&#123;1.35&#125;
+          \end&#123;aligned&#125;
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          (For the second line, {" "}
           <Math>
             $f'$
           </Math>
@@ -743,49 +1080,25 @@ const Rest = () => {
           <Math>
             $g'$
           </Math>
-          {" "} requires
-        </OuterP>
-        <Pause />
-        <MathBlock>
-          $$
-          \A = \C, \qquad \B/\A = \D/\C,
-          $$
-        </MathBlock>
-        <Pause />
-        <OuterP>
-          hence {" "}
-          <Math>
-            $\B = \D$
-          </Math>
-          {" "} as well: the same constraints!
-          With {" "}
+          {" "} each have signature
+          {" "}
           <NoBreak>
             <Math>
-              $f, g : [\A] \ra [\B]$
+              $[\A] \ra [\tB/\tA]$
             </Math>
             ,
           </NoBreak>
-          {" "} we have
+          {" "} and adding them preserves that signature.)
+          So the sum rule “checks out” insofar
+          as units are concerned: 
+          both sides impose the same constraints on units, and
+          evaluate to the same signature!
         </OuterP>
         <Pause />
-        <MathBlock>
-          $$
-          \begin&#123;aligned&#125;
-          (f + g)' &amp;: [\A] \ra [\tB/\tA] \\
-          f' + g' &amp;: [\A] \ra [\tB/\tA] \up&#123;1.35&#125;
-          \end&#123;aligned&#125;
-          $$
-        </MathBlock>
-        <Pause />
-        <OuterP>
-          The sum rule “checks out” insofar as units are concerned:
-          nothing untoward has been found!
-        </OuterP>
-        <Pause />
-        <Example id="_154_h.a.i_">
+        <Example id="_155_h.a.i_">
           <OuterP>
             <b>
-              Example 2.
+              Example 4.
             </b>
             {" "}
             Let {" "}
@@ -799,27 +1112,62 @@ const Rest = () => {
           <Pause />
           <MathBlock>
             $$
-            \begin&#123;aligned&#125;
-            (x_1 + x_2)' &amp;: [\te&#123;s&#125;] \ra [\te&#123;m&#125;/\te&#123;s&#125;] \\
-            x_1' + x_2' &amp;: [\te&#123;s&#125;] \ra [\te&#123;m&#125;/\te&#123;s&#125;] \up&#123;1.35&#125;
-            \end&#123;aligned&#125;
+            \,(x_1 + x_2)' : [\te&#123;s&#125;] \ra [\te&#123;m&#125;/\te&#123;s&#125;], \\
+            \,\,x_1' + x_2' : [\te&#123;s&#125;] \ra [\te&#123;m&#125;/\te&#123;s&#125;] \up&#123;1.35&#125;
             $$
           </MathBlock>
           <Pause />
           <OuterP>
-            Here the sum rule says that
+            as one can check by first constructing the
+            signature of {" "}
+            <NoBreak>
+              <Math>
+                $x_1 + x_2$
+              </Math>
+              ,
+            </NoBreak>
+            {" "} the differentiating,
+            or vice-versa constructing the signatures of
+            {" "}
+            <Math>
+              $x_1'$
+            </Math>
+            {" "} and {" "}
+            <NoBreak>
+              <Math>
+                $x_2'$
+              </Math>
+              ,
+            </NoBreak>
+            {" "} then adding.
+            In this case, the sum rule says that
           </OuterP>
           <Pause />
           <CentralDisplayItalic>
             the velocity of a sum of two points
             is the sum of their velocities
           </CentralDisplayItalic>
+          <Pause />
+          <OuterP>
+            with {" "}
+            <Math>
+              $(x_1+x_2)'$
+            </Math>
+            {" "}
+            being “the velocity of a sum
+            of two points” and {" "}
+            <Math>
+              $x_1'+x_2'$
+            </Math>
+            {" "} being “the sum
+            of their velocities”.
+          </OuterP>
         </Example>
         <Pause />
-        <Example id="_155_h.a.i_">
+        <Example id="_156_h.a.i_">
           <OuterP>
             <b>
-              Example 3.
+              Example 5.
             </b>
             {" "}
             If
@@ -974,7 +1322,7 @@ const Rest = () => {
             when we present the sum rule, or other such rules.)
           </OuterP>
         </Example>
-        <Pause />
+        <Pause id="_157_h.a.i_" />
         <OuterP>
           <i>
             Postscript.
@@ -991,7 +1339,7 @@ const Rest = () => {
           both differentiable it is still 
           true, however, that
         </OuterP>
-        <Boxed id="_156_h.a.i_">
+        <Boxed>
           <MathBlock>
             $$
             (f + g)'(x_0) = f'(x_0) + g'(x_0)
@@ -1047,9 +1395,7 @@ const Rest = () => {
           distinction of making and correcting this
           guess 
           in the span 
-          of a single day,
-          as we know from his notes,
-          whence this equation's moniker.
+          of a single day.
         </OuterP>
         <OuterP class="indent-10">
           Both sides require the same input units for {" "}
@@ -1123,10 +1469,10 @@ const Rest = () => {
           </NoBreak>
         </OuterP>
         <Pause />
-        <Example id="_157_h.a.i_">
+        <Example id="_158_h.a.i_">
           <OuterP>
             <b>
-              Example 4.
+              Example 6.
             </b>
             {" "}
             With {" "}
@@ -1136,10 +1482,10 @@ const Rest = () => {
             {" "} as in
             {" "}
             <InChapterLink
-              href="#_154_h.a.i_"
+              href="#_155_h.a.i_"
               class="in-chapter-link"
             >
-              Example 2
+              Example 4
             </InChapterLink>
             &#8288;,
           </OuterP>
@@ -1219,10 +1565,10 @@ const Rest = () => {
             <i>
               Note on {" "}
               <InChapterLink
-                href="#_157_h.a.i_"
+                href="#_158_h.a.i_"
                 class="in-chapter-link"
               >
-                Example 4
+                Example 6
               </InChapterLink>
               &#8288;.
             </i>
@@ -1262,49 +1608,43 @@ const Rest = () => {
             The chain rule.
           </b>
           {" "}
-          Can we use dimensional analysis to {" "}
-          <i>
-            guess
-          </i>
-          {" "} a formula for
-          {" "}
+          We would like a formula for
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          (f \circ g)'
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          similar to the sum rule,
+          and we can try guessing such a formula using
+          dimensional analysis.
+        </OuterP>
+        <OuterP class="indent-10">
+          To be clear, such a formula should use only the
+          “atomic components”
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          f,\,g,\,f',\,g'
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          on its right-hand side. These are the “lego pieces”
+          from which we seek to assemble {" "}
           <NoBreak>
             <Math>
               $(f \circ g)'$
             </Math>
-            ?
-          </NoBreak>
-          {" "} Our “lego pieces” are {" "}
-          <NoBreak>
-            <Math>
-              $f$
-            </Math>
-            ,
-          </NoBreak>
-          {" "} {" "}
-          <NoBreak>
-            <Math>
-              $g$
-            </Math>
-            ,
-          </NoBreak>
-          {" "} {" "}
-          <NoBreak>
-            <Math>
-              $f'$
-            </Math>
-            ,
-          </NoBreak>
-          {" "} {" "}
-          <NoBreak>
-            <Math>
-              $g'$
-            </Math>
             .
           </NoBreak>
-          {" "}
-          With the composition's input and output units matched (Table 1.1),
-          their signatures are
+        </OuterP>
+        <OuterP class="indent-10">
+          The “lego pieces” have generic signatures
         </OuterP>
         <Pause />
         <MathBlock>
@@ -1319,20 +1659,40 @@ const Rest = () => {
         </MathBlock>
         <Pause />
         <OuterP>
-          Our target is {" "}
-          <NoBreak>
-            <Math>
-              $(f\circ g)' : [\tA] \ra [\tC/\tA]$
-            </Math>
-            .
-          </NoBreak>
-          {" "}
-          Since
+          (cf. {" "}
+          <InChapterLink
+            href="#_152_h.a.i_"
+            class="in-chapter-link"
+          >
+            Table 1.1
+          </InChapterLink>
+          &#8288;), whereas the target
         </OuterP>
         <Pause />
         <MathBlock>
           $$
-          [\tC/\tA] = \left[&#123;\tC\over \tB&#125;\right]\cdot\left[&#123;\tB\over\tA&#125;\right],
+          (f \circ g)'
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          has signature
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          [\tA] \ra [\tC/\tA]
+          $$
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          as is easy to check—this is not the signature
+          of any of the pieces, but since
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          [\tC/\tA] = \left[&#123;\tC\over \tB&#125;\right]\cdot\left[&#123;\tB\over\tA&#125;\right]
           $$
         </MathBlock>
         <Pause />
@@ -1346,46 +1706,77 @@ const Rest = () => {
             <Math>
               $g'$
             </Math>
-            .
+            ;
           </NoBreak>
-          {" "} But their input units differ!
-          Feeding {" "}
+          {" "}
+          and yet the product
+          {" "}
           <Math>
-            $g$
+            $f'g'$
           </Math>
-          {" "} into {" "}
+          {" "}
+          {" "}
+          <i>
+            cannot be formed
+          </i>
+          {" "} since {" "}
           <Math>
             $f'$
           </Math>
-          {" "} fixes that: try
+          {" "} and {" "}
+          <Math>
+            $g'$
+          </Math>
+          {" "} have different
+          input units!; 
+          the answer is to pre-process inputs to {" "}
+          <Math>
+            $f'$
+          </Math>
+          {" "} via {" "}
+          <NoBreak>
+            <Math>
+              $g$
+            </Math>
+            ,
+          </NoBreak>
+          {" "}
+          i.e., take
         </OuterP>
         <Pause />
         <MathBlock>
           $$
-          (f'\circ g)g'.
+          (f'\circ g)g'
           $$
         </MathBlock>
         <Pause />
         <OuterP>
-          The signatures are
+          which product makes sense because
         </OuterP>
         <Pause />
         <MathBlock>
           $$
-          \begin&#123;aligned&#125;
-          f'\circ g &amp;: [\tA] \ra [\tC/\tB] \\
-          g' &amp;: [\tA] \ra [\tB/\tA] \up&#123;1.35&#125;
-          \end&#123;aligned&#125;
+          \,f'\circ g : [\tA] \ra [\tC/\tB], \\
+          g' : [\tA] \ra [\tB/\tA] \up&#123;1.35&#125;
           $$
         </MathBlock>
         <Pause />
         <OuterP>
-          Both accept A, and their output units multiply to {" "}
+          have the same input units {" "}
+          <NoBreak>
+            <Math>
+              $[\A]$
+            </Math>
+            ,
+          </NoBreak>
+          {" "}
+          and moreover, 
+          multiplying their outputs gives the desired output units {" "}
           <NoBreak>
             <Math>
               $\tC/\tA$
             </Math>
-            .
+            !
           </NoBreak>
           <ImageRight
             src="/build-img/svgo-svg/zysM.svg"
@@ -1420,22 +1811,17 @@ const Rest = () => {
             ,
           </NoBreak>
           {" "}
-          a formula known as the eponymous {" "}
+          a formula known as the {" "}
           <i>
             chain rule
           </i>
-          <NoBreak>
-            <Math>
-              $\rt&#123;0.1&#125;$
-            </Math>
-            !!
-          </NoBreak>
+          .
         </OuterP>
         <Pause />
         <Example>
           <OuterP>
             <b>
-              Example 5.
+              Example 7.
             </b>
             {" "}
             Say that a cute
@@ -1464,44 +1850,101 @@ const Rest = () => {
           <MathBlock>
             $$
             \begin&#123;gathered&#125;
-            f : [\te&#123;m&#125;] \ra [\te&#123;\$&#125;] \\
-            g : [\te&#123;s&#125;] \ra [\te&#123;m&#125;] \up&#123;1.35&#125;
+            \,f : [\te&#123;m&#125;] \ra [\te&#123;\$&#125;], \\
+            \,g : [\te&#123;s&#125;] \ra [\te&#123;m&#125;]. \up&#123;1.35&#125;
             \end&#123;gathered&#125;
             $$
           </MathBlock>
           <Pause />
           <OuterP>
-            At {" "}
-            <Math>
-              $t_0$
-            </Math>
-            {" "} seconds, the fundraising rate {" "}
-            <Math>
-              $(f\circ g)'(t_0)$
-            </Math>
-            {" "} is in dollars per second.
-            To obtain it, multiply the dollars-per-meter rate at the rat's
-            position, {" "}
-            <NoBreak>
-              <Math>
-                $f'(g(t_0))$
-              </Math>
-              ,
-            </NoBreak>
-            {" "} by its meters-per-second velocity, {" "}
-            <NoBreak>
-              <Math>
-                $g'(t_0)$
-              </Math>
-              :
-            </NoBreak>
+            Then
           </OuterP>
           <Pause />
           <MathBlock>
             $$
-            (f\circ g)'(t_0) = f'(g(t_0))g'(t_0).
+            f\circ g
             $$
           </MathBlock>
+          <Pause />
+          <OuterP>
+            gives money raised as a function of time,
+            and
+          </OuterP>
+          <Pause />
+          <MathBlock>
+            $$
+            (f\circ g)'
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            gives the fundraising rate in dollars per second.
+          </OuterP>
+          <OuterP class="indent-10">
+            Meanwhile,
+          </OuterP>
+          <Pause />
+          <MathBlock>
+            $$
+            f'
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            gives the dollars-per-meter rate as
+            a function of position, so
+          </OuterP>
+          <Pause />
+          <MathBlock>
+            $$
+            f'(g(t_0))
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            is the dollars-per-meter rate at which the rat is
+            fundraising at time {" "}
+            <NoBreak>
+              <Math>
+                $t_0$
+              </Math>
+              ,
+            </NoBreak>
+            {" "} as we have fed the rat's position {" "}
+            <Math>
+              $g(t_0)$
+            </Math>
+            {" "} into
+            {" "}
+            <NoBreak>
+              <Math>
+                $f'$
+              </Math>
+              .
+            </NoBreak>
+          </OuterP>
+          <OuterP class="indent-10">
+            As for the dollars-per-second rate, one can obtain
+            that by multiplying the dollars-per-meter rate by the
+            rat's meters-per-second velocity, i.e., by taking the product
+          </OuterP>
+          <Pause />
+          <MathBlock>
+            $$
+            f'(g(t_0))g'(t_0)
+            $$
+          </MathBlock>
+          <Pause />
+          <OuterP>
+            which is indeed {" "}
+            <NoBreak>
+              <Math>
+                $(f\circ g)'(t_0)$
+              </Math>
+              .
+            </NoBreak>
+            {" "} I.e.:
+          </OuterP>
           <Pause />
           <Image
             width="530px"
@@ -1511,53 +1954,130 @@ const Rest = () => {
           />
           <Pause />
           <OuterP>
+            Since {" "}
+            <NoBreak>
+              <Math>
+                $f'(g(t_0)) = (f'\circ g)(t_0)$
+              </Math>
+              ,
+            </NoBreak>
+            {" "} this is the chain rule
+            {" "}
+            <Math>
+              $(f \circ g)' = (f'\circ g)g'$
+            </Math>
+            {" "} evaluated at {" "}
+            <NoBreak>
+              <Math>
+                $t_0$
+              </Math>
+              .
+            </NoBreak>
+          </OuterP>
+          <Pause />
+          <OuterP>
             <i>
               Note.
             </i>
-            {" "} This equation only requires {" "}
+            {" "} Another common way to write the chain rule is
+          </OuterP>
+          <Boxed>
+            <MathBlock>
+              $$
+              (f \circ g)'(x) = f'(g(x))g'(x)
+              $$
+            </MathBlock>
+          </Boxed>
+          <OuterP>
+            as just seen with {" "}
+            <NoBreak>
+              “
+              <Math>
+                $t_0$
+              </Math>
+              ”
+            </NoBreak>
+            {" "}
+            in place of {" "}
+            <NoBreak>
+              “
+              <Math>
+                $x$
+              </Math>
+              ”.
+            </NoBreak>
+            {" "} 
+            In this case, the assumption
+          </OuterP>
+          <Pause />
+          <CentralDisplayItalic>
+            for {" "}
+            <NoBreak>
+              <Math>
+                $f$
+              </Math>
+              ,
+            </NoBreak>
+            {" "} {" "}
+            <Math>
+              $g : \rr \ra \rr$
+            </Math>
+            {" "} differentiable
+          </CentralDisplayItalic>
+          <Pause />
+          <OuterP>
+            can be replaced by the more surgical
+          </OuterP>
+          <Pause />
+          <CentralDisplayItalic>
+            for {" "}
+            <NoBreak>
+              <Math>
+                $f, g : \rr \ra \rr$
+              </Math>
+              ,
+            </NoBreak>
+            {" "} {" "}
+            <Math>
+              $x \in \rr$
+            </Math>
+            {" "} such that {" "}
             <Math>
               $g$
             </Math>
-            {" "} to be differentiable
-            at {" "}
+            {" "} is 
+            differentiable at {" "}
             <Math>
-              $t_0$
+              $x$
             </Math>
             {" "} and {" "}
             <Math>
               $f$
             </Math>
-            {" "} to be differentiable at {" "}
-            <NoBreak>
-              <Math>
-                $g(t_0)$
-              </Math>
-              ,
-            </NoBreak>
-            {" "}
+            {" "} differentiable at {" "}
+            <Math>
+              $g(x)$
+            </Math>
+          </CentralDisplayItalic>
+          <Pause />
+          <OuterP>
             similarly to the {" "}
             <InChapterLink
               class="in-chapter-link"
-              href="#_156_h.a.i_"
+              href="#_157_h.a.i_"
             >
-              postscript
-            </InChapterLink>
-            {" "} following {" "}
-            <InChapterLink
-              href="#_155_h.a.i_"
-              class="in-chapter-link"
-            >
-              Example 3
+              postscript following Example 
+              5
             </InChapterLink>
             &#8288;,
             relative to the sum rule.
           </OuterP>
         </Example>
         <Pause />
-        <Example id="_158_h.a.i_">
+        <Example id="_159_h.a.i_">
           <OuterP>
             <b>
-              Example 6.
+              Example 8.
             </b>
             {" "}
             We have
@@ -1615,19 +2135,13 @@ const Rest = () => {
             $$
             (\cos \circ \cos)'(x) = \sin(\cos(x))\sin(x).
             $$
-            <ImageRight
-              src="/build-img/svgo-svg/e_hV.svg"
-              atLeastAsWide={true}
-              intrinsicWidth={800}
-              intrinsicHeight={200}
-            />
           </MathBlock>
         </Example>
         <Pause />
-        <Example id="_159_h.a.i_">
+        <Example id="_160_h.a.i_">
           <OuterP>
             <b>
-              Example 7.
+              Example 9.
             </b>
             {" "}
             We have
@@ -1642,19 +2156,21 @@ const Rest = () => {
           <OuterP>
             by {" "}
             <InChapterLink
-              href="#_158_h.a.i_"
+              href="#_159_h.a.i_"
               class="in-chapter-link"
             >
-              Example 6
+              Example 8
             </InChapterLink>
             &#8288;,
             which
             looks visually compatible with the graph
             of {" "}
-            <Math>
-              $x \ra \cos(\cos(x))$
-            </Math>
-            {" "} [nb: it should be the slope]:
+            <NoBreak>
+              <Math>
+                $x \ra \cos(\cos(x))$
+              </Math>
+              :
+            </NoBreak>
           </OuterP>
           <Pause />
           <Image
@@ -1669,10 +2185,10 @@ const Rest = () => {
             <i>
               Note on {" "}
               <InChapterLink
-                href="#_159_h.a.i_"
+                href="#_160_h.a.i_"
                 class="in-chapter-link"
               >
-                Example 7
+                Example 9
               </InChapterLink>
             </i>
             . 
@@ -1852,13 +2368,8 @@ const Rest = () => {
             <Math>
               $3$
             </Math>
-            ;
+            !
           </NoBreak>
-          {" "} the time is {" "}
-          <Math>
-            $3$
-          </Math>
-          {" "} seconds!
         </OuterP>
       </Section>
     </>}
@@ -1868,90 +2379,124 @@ const Rest = () => {
         at_end_of_page={true}
         mode="dual"
         show_curlicue={true}
-        id="_174_h.a.i_"
+        id="_178_h.a.i_"
       >
         <Exercise number={1}>
-          <ExerciseStatement id="_160_h.a.i_">
+          <ExerciseStatement id="_161_h.a.i_">
             <OuterP>
               <b>
                 Exercise 1.
               </b>
               {" "}
-              What constraints does the composition
+              If the expression
             </OuterP>
             <Pause />
             <MathBlock>
               $$
-              f \circ f
+              \Large \cos(\omega t)
               $$
             </MathBlock>
             <Pause />
             <OuterP>
-              impose on the signature of {" "}
-              <NoBreak>
-                <Math>
-                  $f$
-                </Math>
-                ?
-              </NoBreak>
+              is to be dimensionally consistent,
+              and if {" "}
+              <Math>
+                $t$
+              </Math>
+              {" "} has units of seconds, then what units
+              must {" "}
+              <Math>
+                $\omega$
+              </Math>
+              {" "} have?
             </OuterP>
           </ExerciseStatement>
           <Solution>
             <OuterP>
-              A signature of the form
+              Since
             </OuterP>
             <Pause />
             <MathBlock>
               $$
-              f : [\tA] \ra [\tA]
+              \cos : [1] \ra [1]
               $$
             </MathBlock>
             <Pause />
             <OuterP>
-              is necessary and sufficient.
+              or
             </OuterP>
-            <OuterP class="indent-10">
-              The output of {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} is fed back into {" "}
+            <Pause />
+            <MathBlock>
+              $$
+              \cos : [\rad] \ra [1]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              rephrased (we have {" "}
               <NoBreak>
                 <Math>
-                  $f$
+                  $[\rad] = [1]$
                 </Math>
-                ,
+                ),
               </NoBreak>
-              {" "} so its output
-              units must match its input units.
+              {" "} {" "}
+              <Math>
+                $\omega$
+              </Math>
+              {" "} must have units of
             </OuterP>
+            <Pause />
+            <CentralDisplayItalic>
+              radians per second
+            </CentralDisplayItalic>
+            <Pause />
+            <OuterP>
+              or
+            </OuterP>
+            <Pause />
+            <CentralDisplayItalic>
+              per second
+            </CentralDisplayItalic>
+            <Pause />
+            <OuterP>
+              (equiv.) in order to cancel out the seconds in {" "}
+              <NoBreak>
+                “
+                <Math>
+                  $t$
+                </Math>
+                ”.
+              </NoBreak>
+            </OuterP>
+            <Pause />
+            <Image
+              src="/build-img/svgo-svg/5qHf.svg"
+              intrinsicWidth={400}
+              intrinsicHeight={150}
+            />
           </Solution>
         </Exercise>
         <Exercise number={2}>
-          <ExerciseStatement id="_161_h.a.i_">
+          <ExerciseStatement id="_162_h.a.i_">
             <OuterP>
               <b>
                 Exercise 2.
               </b>
               {" "}
-              What constraints does the composition
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              f \circ g \circ f
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              impose on the signatures of {" "}
+              If {" "}
               <Math>
-                $f$
+                $x$
               </Math>
-              {" "} and {" "}
+              {" "} is position and {" "}
+              <Math>
+                $v$
+              </Math>
+              {" "} is velocity, what is
+              the dimension of {" "}
               <NoBreak>
                 <Math>
-                  $g$
+                  $x/v$
                 </Math>
                 ?
               </NoBreak>
@@ -1959,493 +2504,59 @@ const Rest = () => {
           </ExerciseStatement>
           <Solution>
             <OuterP>
-              The composition requires {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} and {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} of the
-              form
+              Since velocity has dimensions
+              “distance over time”, which cancels the “distance”
+              dimension on top, it is “time”:
             </OuterP>
             <Pause />
             <MathBlock>
               $$
-              \begin&#123;gathered&#125;
-              f : [\tA] \ra [\tB] \\
-              \up&#123;1.6&#125;g : [\tB] \ra [\tA]
-              \end&#123;gathered&#125;
+              &#123;\te&#123;DISTANCE&#125;\over\te&#123;SPEED&#125;&#125; = &#123;\te&#123;DISTANCE&#125;\over \left(&#123;\te&#123;DISTANCE&#125; \over &#123;\te&#123;TIME&#125;&#125;&#125;\right)&#125; = &#123;\te&#123;DISTANCE&#125;&#125;\cdot &#123;\te&#123;TIME&#125;\over \te&#123;DISTANCE&#125;&#125; = \te&#123;TIME&#125;
               $$
             </MathBlock>
             <Pause />
             <OuterP>
-              for some units A and B, as the output of {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "}
-              is passed to {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} and the output of {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} is passed to {" "}
-              <NoBreak>
-                <Math>
-                  $f$
-                </Math>
-                .
-              </NoBreak>
+              (The greater the velocity, the smaller the amount
+              of time.) (Remember: {" "}
+              <i>
+                position over velocity is time
+              </i>
+              ;
+              or: {" "}
+              <i>
+                displacement over velocity is time
+              </i>
+              .)
             </OuterP>
           </Solution>
         </Exercise>
         <Exercise number={3}>
-          <ExerciseStatement id="_162_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 3.
-              </b>
-              {" "}
-              What constraints does the assemblage
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              f \circ &#123;f\over f\circ f&#125;
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              impose on the signature of {" "}
-              <NoBreak>
-                <Math>
-                  $f$
-                </Math>
-                ?
-              </NoBreak>
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              To start with, the presence of {" "}
-              <Math>
-                $f \circ f$
-              </Math>
-              {" "} as a sub-expression
-              imposes a restricted signature of the form
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              f : [\tA] \ra [\tA]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              on {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} by {" "}
-              <InChapterLink
-                href="#_160_h.a.i_"
-                class="in-chapter-link"
-              >
-                Exercise 1
-              </InChapterLink>
-              &#8288;.
-              But then
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              &#123;f\over f\circ f&#125; : [\tA] \ra [1]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              because the output units at top and bottom of the fraction are
-              both A, which cancels. (Or
-            </OuterP>
-            <Pause />
-            <Image
-              src="/build-img/svgo-svg/Udaw.svg"
-              intrinsicWidth={500}
-              intrinsicHeight={120}
-            />
-            <Pause />
-            <OuterP>
-              where {" "}
-              <NoBreak>
-                <Math>
-                  $\tA/\tA = 1$
-                </Math>
-                .)
-              </NoBreak>
-              {" "} As
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              &#123;f\over f\circ f&#125;
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              is fed back to {" "}
-              <NoBreak>
-                <Math>
-                  $f$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} this forces...
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              [\tA] = [1]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              <NoBreak>
-                ...
-                <Math>
-                  $f$
-                </Math>
-              </NoBreak>
-              {" "} to accept dimensionless inputs, and...
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              f : [1] \ra [1]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              ...since {" "}
-              <NoBreak>
-                <Math>
-                  $f : [\tA] \ra [\tA]$
-                </Math>
-                .
-              </NoBreak>
-            </OuterP>
-          </Solution>
-        </Exercise>
-        <Exercise number={4}>
           <ExerciseStatement id="_163_h.a.i_">
             <OuterP>
               <b>
-                Exercise 4.
-              </b>
-              {" "}
-              What are the signatures of 
-              {" "}
-              <NoBreak>
-                <Math>
-                  $1/z$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} {" "}
-              <NoBreak>
-                <Math>
-                  $z^2$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} {" "}
-              <NoBreak>
-                <Math>
-                  $-z$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} {" "}
-              <NoBreak>
-                <Math>
-                  $z + z$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} {" "}
-              <NoBreak>
-                <Math>
-                  $z/z$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} {" "}
-              <NoBreak>
-                <Math>
-                  $z - z$
-                </Math>
-                ,
-              </NoBreak>
-              {" "}
-              and {" "}
-              <Math>
-                $z \circ z$
-              </Math>
-              {" "}
-              if {" "}
-              <NoBreak>
-                <Math>
-                  $z  : [\lbs] \ra [\pounds]$
-                </Math>
-                ?
-              </NoBreak>
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              Applying the rules of {" "}
-              <InChapterLink
-                href="#_152_h.a.i_"
-                class="in-chapter-link"
-              >
-                Table 1.1
-              </InChapterLink>
-              {" "} with {" "}
-              <Math>
-                $f = g = z$
-              </Math>
-              {" "}
-              and of {" "}
-              <InChapterLink
-                href="#_153_h.a.i_"
-                class="in-chapter-link"
-              >
-                Table 1.2
-              </InChapterLink>
-              {" "} with {" "}
-              <NoBreak>
-                <Math>
-                  $f = z$
-                </Math>
-                :
-              </NoBreak>
-            </OuterP>
-            <Boxed>
-              <MathBlock>
-                $$
-                (1/z) : [\lbs] \ra [1/\pounds]
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                z^2 : [\lbs] \ra [\rt&#123;0.1&#125;\te&#123;£&#125;^2\rt&#123;0.1&#125;]
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                (-z) : [\lbs] \ra [\pounds]
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                (z + z) : [\lbs] \ra [\pounds]
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                (z/z) : [\lbs] \ra [\rt&#123;0.1&#125;1\rt&#123;0.1&#125;]
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                (z - z) : [\lbs] \ra [\pounds]
-                $$
-              </MathBlock>
-            </Boxed>
-            <OuterP>
-              On the other hand,
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              z \circ z
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              is not a well-formed composition, and does not have
-              a well-defined signature, since the output units of
-              {" "}
-              <Math>
-                $z$
-              </Math>
-              {" "} do not match the input units of {" "}
-              <NoBreak>
-                <Math>
-                  $z$
-                </Math>
-                !
-              </NoBreak>
-            </OuterP>
-            <Pause />
-            <SolutionNote>
-              <OuterP>
-                <i>
-                  Note 1.
-                </i>
-                {" "}
-                Since
-              </OuterP>
-              <Pause />
-              <MathBlock>
-                $$
-                -z = (-1)z,
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                z + z = 2z,
-                $$
-              </MathBlock>
-              <Pause />
-              <MathBlock>
-                $$
-                z - z = 0z
-                $$
-              </MathBlock>
-              <Pause />
-              <OuterP>
-                three of the cases considered are just special
-                cases of multiplying the function by a 
-                constant. (Which does not change the signature, as long
-                as the constant is dimensionless.)
-              </OuterP>
-              <OuterP class="indent-10">
-                [Nb: The multiplication of a function by a constant
-                is formally treated in {" "}
-                <OutChapterLink
-                  href="/article/chapter4#_69_h.a.i_"
-                  class="out-chapter-link"
-                >
-                  Exercise 12 of Chapter 4
-                </OutChapterLink>
-                .]
-              </OuterP>
-            </SolutionNote>
-            <Pause />
-            <SolutionNote>
-              <OuterP>
-                <i>
-                  Note 2.
-                </i>
-                {" "}
-                It is indeed true that
-              </OuterP>
-              <Pause />
-              <MathBlock>
-                $$
-                z - z = 0
-                $$
-              </MathBlock>
-              <Pause />
-              <OuterP>
-                identically, but this is zero {" "}
-                <i>
-                  pounds
-                </i>
-                , you see?
-                [British.]
-              </OuterP>
-            </SolutionNote>
-          </Solution>
-        </Exercise>
-        <Exercise number={5}>
-          <ExerciseStatement id="_164_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 5.
-              </b>
-              {" "}
-              Is it possible to form a function of signature
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              [\lbs] \ra [\m/\s]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              from functions {" "}
-              <NoBreak>
-                <Math>
-                  $\alpha : [\pounds] \ra [\lbs/\s]$
-                </Math>
-                ,
-              </NoBreak>
-              {" "}
-              {" "}
-              <NoBreak>
-                <Math>
-                  $\beta : [\m/\s] \ra [\m^2/\s]$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} and 
-              {" "}
-              <NoBreak>
-                <Math>
-                  $\gamma : [\lbs] \ra [\s]$
-                </Math>
-                ?
-              </NoBreak>
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              No. These functions do not mix via composition,
-              nor addition or multiplication etc, because none of
-              the input units are the same, nor even do any of the
-              output units (or powers thereof) coincide with any
-              of the other input units—these functions are all like
-              oil and water to one another, despite superficial
-              similarities in the units!
-            </OuterP>
-          </Solution>
-        </Exercise>
-        <Exercise number={6}>
-          <ExerciseStatement id="_165_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 6.
+                Exercise 3.
               </b>
               {" "}
               If {" "}
               <Math>
                 $v$
               </Math>
-              {" "} and {" "}
+              {" "} is a speed and {" "}
               <Math>
                 $c$
               </Math>
-              {" "} are both speeds, what
-              is the dimension of
-              the expression below?
+              {" "} is the speed of light, what
+              is the dimension of the expression below?
+              (Known as the {" "}
+              <i>
+                Lorentz factor
+              </i>
+              .)
             </OuterP>
             <Pause />
             <MathBlock>
               $$
-              \sqrt&#123;1 - &#123;v^2\over c^2&#125;&#125;
+              &#123;1\over \sqrt&#123;1 - &#123;v^2\over c^2&#125;&#125;&#125;
               $$
             </MathBlock>
           </ExerciseStatement>
@@ -2461,52 +2572,19 @@ const Rest = () => {
             </MathBlock>
             <Pause />
             <OuterP>
-              is “speed over speed” is dimensionless,
+              is “speed over speed”, it is dimensionless,
               and since the sums, differences, squares,
-              and square roots, etc, of dimensionless
-              quantities is dimensionless, the entire
-              expression is dimensionless.
+              square roots, and reciprocals of dimensionless
+              quantities are dimensionless, the 
+              Lorentz factor is dimensionless.
             </OuterP>
-            <Pause />
-            <OuterP>
-              <i>
-                Vocabulary.
-              </i>
-              {" "}
-              When {" "}
-              <Math>
-                $c$
-              </Math>
-              {" "} is the speed of light
-              the reciprocal of this expression, often
-              written {" "}
-              <NoBreak>
-                ‘
-                <Math>
-                  $\gamma$
-                </Math>
-                ’,
-              </NoBreak>
-              {" "} is known as the
-              {" "}
-              <i>
-                Lorentz factor
-              </i>
-              {" "} in physics. It is also dimensionless:
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              \gamma = &#123;1\over \sqrt&#123;1 - &#123;v^2\over c^2&#125;&#125;&#125;.
-              $$
-            </MathBlock>
           </Solution>
         </Exercise>
-        <Exercise number={7}>
-          <ExerciseStatement id="_166_h.a.i_">
+        <Exercise number={4}>
+          <ExerciseStatement id="_164_h.a.i_">
             <OuterP>
               <b>
-                Exercise 7.
+                Exercise 4.
               </b>
               {" "}
               If units of time and space are chosen
@@ -2537,22 +2615,22 @@ const Rest = () => {
               Besides wanting to “remind the general
               formula”, one reason is
               to keep expressions dimensionally consistent.
-              For example, the Lorentz factor reciprocal
+              For example, the Lorentz factor
             </OuterP>
             <Pause />
             <MathBlock>
               $$
-              \sqrt&#123;1 - &#123;v^2\over c^2&#125;&#125;
+              &#123;1\over \sqrt&#123;1 - &#123;v^2\over c^2&#125;&#125;&#125;
               $$
             </MathBlock>
             <Pause />
             <OuterP>
               (cf. {" "}
               <InChapterLink
-                href="#_165_h.a.i_"
+                href="#_163_h.a.i_"
                 class="in-chapter-link"
               >
-                Exercise 6
+                Exercise 3
               </InChapterLink>
               &#8288;)
               would become
@@ -2560,7 +2638,7 @@ const Rest = () => {
             <Pause />
             <MathBlock>
               $$
-              \sqrt&#123;1 - v^2&#125;
+              &#123;1\over \sqrt&#123;1 - v^2&#125;&#125;
               $$
             </MathBlock>
             <Pause />
@@ -2609,17 +2687,799 @@ const Rest = () => {
                 ’,
               </NoBreak>
               {" "} which is also a speed squared,
-              but then the entire square root is a speed instead of
-              being dimensionless, as the Lorentz factor (or its
-              reciprocal) should be!
+              but then the entire expression has units of inverse speed
+              instead of being dimensionless, as the Lorentz factor should be!
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={5}>
+          <ExerciseStatement id="_165_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 5.
+              </b>
+              {" "}
+              Can one construct a function of signature
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              [\s] \ra [1]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              given a function {" "}
+              <NoBreak>
+                <Math>
+                  $f : [\s] \ra [\s]$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              Yes: the functions {" "}
+              <NoBreak>
+                <Math>
+                  $f'$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} {" "}
+              <Math>
+                $f/f$
+              </Math>
+              {" "} (which is {" "}
+              <Math>
+                $1$
+              </Math>
+              {" "} whenever {" "}
+              <NoBreak>
+                <Math>
+                  $f \ne 0$
+                </Math>
+                ,
+              </NoBreak>
+              {" "}
+              else undefined), {" "}
+              <NoBreak>
+                <Math>
+                  $\cos \circ f'$
+                </Math>
+                ,
+              </NoBreak>
+              {" "}
+              and others, all work—another exotic option is
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f^0
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              which is identically {" "}
+              <Math>
+                $1$
+              </Math>
+              {" "} on {" "}
+              <NoBreak>
+                <Math>
+                  $\dom f$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} that 
+              works becase
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f^n : [\s] \ra [\s^n]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              more generally for all integers {" "}
+              <NoBreak>
+                <Math>
+                  $n$
+                </Math>
+                .
+              </NoBreak>
+              {" "} (And {" "}
+              <NoBreak>
+                <Math>
+                  $[\s^0] = [1]$
+                </Math>
+                ,
+              </NoBreak>
+              {" "}
+              if one can make the latter an article of faith.)
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={6}>
+          <ExerciseStatement id="_166_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 6.
+              </b>
+              {" "}
+              Can one construct a function of signature
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              [\s] \ra [\te&#123;kg&#125;]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              from functions
+              {" "}
+              <NoBreak>
+                <Math>
+                  $f : [\s] \ra [\m]$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} {" "}
+              <NoBreak>
+                <Math>
+                  $g : [\m^2] \ra [\te&#123;kg&#125;]$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              Yes: one can take {" "}
+              <NoBreak>
+                <Math>
+                  $g \circ f^2$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} since {" "}
+              <NoBreak>
+                <Math>
+                  $f^2 : [\s] \ra [\m^2]$
+                </Math>
+                .
+              </NoBreak>
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={7}>
+          <ExerciseStatement id="_167_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 7.
+              </b>
+              {" "}
+              Can one construct a function of signature
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              [\s] \ra [\te&#123;kg&#125;]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              from functions
+              {" "}
+              <NoBreak>
+                <Math>
+                  $f : [\s] \ra [\m]$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} {" "}
+              <NoBreak>
+                <Math>
+                  $g : [\te&#123;kg&#125;^2] \ra [\te&#123;kg&#125;]$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              👎
+              It is impossible to manufacture a kilogram
+              out of thin air: the only thing that can come
+              upstream of {" "}
+              <Math>
+                $g$
+              </Math>
+              {" "} is “more {" "}
+              <NoBreak>
+                <Math>
+                  $g$
+                </Math>
+                ”.
+              </NoBreak>
+              {" "}
+              👎
             </OuterP>
           </Solution>
         </Exercise>
         <Exercise number={8}>
-          <ExerciseStatement id="_167_h.a.i_">
+          <ExerciseStatement id="_168_h.a.i_">
             <OuterP>
               <b>
                 Exercise 8.
+              </b>
+              {" "}
+              Can one construct a function of signature
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              [\s] \ra [\te&#123;kg&#125;]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              from functions
+              {" "}
+              <NoBreak>
+                <Math>
+                  $f : [\s] \ra [\m]$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} {" "}
+              <NoBreak>
+                <Math>
+                  $g : [\m^&#123;-1&#125;] \ra [\te&#123;kg&#125;]$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              Yes: take {" "}
+              <NoBreak>
+                <Math>
+                  $g \circ (1/f)$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} since
+              {" "}
+              <NoBreak>
+                <Math>
+                  $1/f : [\s] \ra [\m^&#123;-1&#125;]$
+                </Math>
+                .
+              </NoBreak>
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={9}>
+          <ExerciseStatement id="_169_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 9.
+              </b>
+              {" "}
+              Let
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f^&#123;-1&#125;
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              stand for the “inverse” of a function {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "}
+              for which such an inverse exists. 
+              Specifically, 
+              this means that {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} maps distinct
+              inputs to distinct outputs, as in this graph:
+            </OuterP>
+            <Pause />
+            <Image
+              src="/build-img/svgo-svg/bzLT.svg"
+              intrinsicWidth={450}
+              intrinsicHeight={295}
+            />
+            <Pause />
+            <OuterP>
+              The inverse {" "}
+              <Math>
+                $f^&#123;-1&#125;$
+              </Math>
+              {" "} (no relation to {" "}
+              <NoBreak>
+                “
+                <Math>
+                  $1/f$
+                </Math>
+                ”)
+              </NoBreak>
+              {" "}
+              is the function that inverts the flow, treating {" "}
+              <NoBreak>
+                <Math>
+                  $y$
+                </Math>
+                's
+              </NoBreak>
+              {" "} as inputs, and
+              {" "}
+              <NoBreak>
+                <Math>
+                  $x$
+                </Math>
+                's
+              </NoBreak>
+              {" "} as outputs:
+            </OuterP>
+            <Pause />
+            <Image
+              src="/build-img/svgo-svg/4pb6.svg"
+              intrinsicWidth={640}
+              intrinsicHeight={290}
+            />
+            <Pause />
+            <OuterP>
+              The picture above shows {" "}
+              <Math>
+                $f^&#123;-1&#125;$
+              </Math>
+              {" "} with inputs on the vertical axis
+              and outputs on the horizontal axis. What does the “ordinary” graph
+              of {" "}
+              <Math>
+                $f^&#123;-1&#125;$
+              </Math>
+              {" "} look like? (The one that had inputs on the horizontal axis and outputs on the vertical axis.)
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              The ordinary graph of {" "}
+              <Math>
+                $f^&#123;-1&#125;$
+              </Math>
+              {" "} is the reflection
+              of the (also “ordinary”) graph of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} through the
+              line {" "}
+              <NoBreak>
+                <Math>
+                  $x = y$
+                </Math>
+                :
+              </NoBreak>
+            </OuterP>
+            <Pause />
+            <Image
+              src="/tmp-images/e6_f_inverse_upright.svg"
+              intrinsicWidth={440}
+              intrinsicHeight={350}
+            />
+          </Solution>
+        </Exercise>
+        <Exercise number={10}>
+          <ExerciseStatement id="_170_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 10.
+              </b>
+              {" "}
+              If {" "}
+              <Math>
+                $f : [\A] \ra [\B]$
+              </Math>
+              {" "} is invertible (cf. {" "}
+              <InChapterLink
+                href="#_169_h.a.i_"
+                class="in-chapter-link"
+              >
+                Exercise 9
+              </InChapterLink>
+              &#8288;),
+              what are the signatures of
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f^&#123;-1&#125;,\qquad f^&#123;-1&#125;\circ f,\qquad f\circ f^&#123;-1&#125;,\qquad (f^&#123;-1&#125;)'?
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              (Assume the inverse is differentiable for the last part.)
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              The inverse swaps the roles of inputs
+              and outputs. Thus
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f^&#123;-1&#125; : [\B] \ra [\A]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              and
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              \begin&#123;gathered&#125;
+              f^&#123;-1&#125;\circ f : [\A] \ra [\A]\up&#123;1.35&#125; \\
+              f\circ f^&#123;-1&#125; : [\B] \ra [\B]\up&#123;1.35&#125; \\
+              (f^&#123;-1&#125;)' : [\B] \ra [\A/\B]\up&#123;1.35&#125;
+              \end&#123;gathered&#125;
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              by the usual rules for signatures.
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={11}>
+          <ExerciseStatement id="_171_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 11.
+              </b>
+              {" "}
+              If {" "}
+              <Math>
+                $x$
+              </Math>
+              {" "} is position, {" "}
+              <Math>
+                $v$
+              </Math>
+              {" "} is velocity,
+              and {" "}
+              <Math>
+                $c$
+              </Math>
+              {" "} is the speed of light, what are
+              the dimensions of {" "}
+              <NoBreak>
+                <Math>
+                  $xv/c^2$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              The factor
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              &#123;v\over c&#125;
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              is dimensionless since {" "}
+              <Math>
+                $v$
+              </Math>
+              {" "} and {" "}
+              <Math>
+                $c$
+              </Math>
+              {" "} both
+              have dimensions of speed (nb: velocity = speed,
+              insofar as dimensionality is concerned—one being
+              the absolute value of the other does not change
+              the units!),
+              so
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              &#123;xv\over c^2&#125; = &#123;v\over c&#125;\cdot&#123;x\over c&#125;
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              has the same dimensions as
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              &#123;x\over c&#125;
+              $$
+              <ImageRight
+                atLeastAsWide={false}
+                src="/build-img/svgo-svg/Z9Xf.svg"
+                offsetX="1em"
+                intrinsicWidth={200}
+                intrinsicHeight={100}
+              />
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              which has dimensions of time by
+              {" "}
+              <InChapterLink
+                href="#_162_h.a.i_"
+                class="in-chapter-link"
+              >
+                Exercise 2
+              </InChapterLink>
+              &#8288;.
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={12}>
+          <ExerciseStatement id="_172_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 12.
+              </b>
+              {" "}
+              What constraints does the composition
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f \circ f
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              impose on the signature of {" "}
+              <NoBreak>
+                <Math>
+                  $f$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              The output of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} is fed back into {" "}
+              <NoBreak>
+                <Math>
+                  $f$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} so its output
+              units must match its input units, i.e.,
+              a signature of the form
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f : [\tA] \ra [\tA]
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              is necessary and sufficient.
+            </OuterP>
+          </Solution>
+        </Exercise>
+        <Exercise number={13}>
+          <ExerciseStatement id="_173_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 13.
+              </b>
+              {" "}
+              What constraints does the composition
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f \circ g \circ f
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              impose on the signatures of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} and {" "}
+              <NoBreak>
+                <Math>
+                  $g$
+                </Math>
+                ?
+              </NoBreak>
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              Signatures of the form
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              \begin&#123;gathered&#125;
+              f : [\tA] \ra [\tB] \\
+              \up&#123;1.6&#125;g : [\tB] \ra [\tA]
+              \end&#123;gathered&#125;
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              are necessary and sufficient, as {" "}
+              <Math>
+                $g$
+              </Math>
+              {" "} ferries
+              outputs of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} to inputs of {" "}
+              <NoBreak>
+                <Math>
+                  $f$
+                </Math>
+                .
+              </NoBreak>
+            </OuterP>
+            <Pause />
+            <Image
+              style="margin-top:-1em"
+              src="/build-img/svgo-svg/KJbs.svg"
+              intrinsicWidth={600}
+              intrinsicHeight={145}
+            />
+          </Solution>
+        </Exercise>
+        <Exercise number={14}>
+          <ExerciseStatement id="_174_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 14.
+              </b>
+              {" "}
+              What constraints does the composition
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              f^&#123;-1&#125; \circ g \circ f
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              impose on the signatures of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} and {" "}
+              <NoBreak>
+                <Math>
+                  $g$
+                </Math>
+                ,
+              </NoBreak>
+              {" "}
+              assuming that {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} is a function for which
+              an inverse exists? (Cf. {" "}
+              <InChapterLink
+                href="#_169_h.a.i_"
+                class="in-chapter-link"
+              >
+                Exercise 9
+              </InChapterLink>
+              &#8288;.)
+            </OuterP>
+          </ExerciseStatement>
+          <Solution>
+            <OuterP>
+              This pattern requires {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} and {" "}
+              <Math>
+                $g$
+              </Math>
+              {" "} of the form
+            </OuterP>
+            <Pause />
+            <MathBlock>
+              $$
+              \begin&#123;gathered&#125;
+              f : [\tA] \ra [\tB] \\
+              \up&#123;1.6&#125;g : [\tB] \ra [\tB]
+              \end&#123;gathered&#125;
+              $$
+            </MathBlock>
+            <Pause />
+            <OuterP>
+              since outputs of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} become inputs
+              of {" "}
+              <Math>
+                $g$
+              </Math>
+              {" "} and outputs of {" "}
+              <Math>
+                $g$
+              </Math>
+              {" "} become inputs
+              of 
+              {" "}
+              <NoBreak>
+                <Math>
+                  $f^&#123;-1&#125;$
+                </Math>
+                ,
+              </NoBreak>
+              {" "} where {" "}
+              <Math>
+                $f^&#123;-1&#125; : [\B] \ra [\A]$
+              </Math>
+              {" "} if {" "}
+              <NoBreak>
+                <Math>
+                  $f : [\A] \ra [\B]$
+                </Math>
+                .
+              </NoBreak>
+            </OuterP>
+            <Pause />
+            <Image
+              style="margin-top:-1em"
+              src="/build-img/svgo-svg/y-Ij.svg"
+              intrinsicWidth={600}
+              intrinsicHeight={145}
+            />
+          </Solution>
+        </Exercise>
+        <Exercise number={15}>
+          <ExerciseStatement id="_175_h.a.i_">
+            <OuterP>
+              <b>
+                Exercise 15.
               </b>
               {" "}
               Give a dimensional analysis of the (real,
@@ -2741,11 +3601,11 @@ const Rest = () => {
             </OuterP>
           </Solution>
         </Exercise>
-        <Exercise number={9}>
-          <ExerciseStatement id="_168_h.a.i_">
+        <Exercise number={16}>
+          <ExerciseStatement id="_176_h.a.i_">
             <OuterP>
               <b>
-                Exercise 9.
+                Exercise 16.
               </b>
               {" "}
               Use dimensional analysis to
@@ -2764,15 +3624,11 @@ const Rest = () => {
                 $f : \rr \ra \rr$
               </Math>
               {" "} differentiable. 
-              (The “building blocks” that appear in the formula
-              should be {" "}
-              <NoBreak>
-                <Math>
-                  $f$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} {" "}
+              (Build your formula out of {" "}
+              <Math>
+                $f$
+              </Math>
+              {" "} and {" "}
               <NoBreak>
                 <Math>
                   $f'$
@@ -2896,7 +3752,7 @@ const Rest = () => {
               Our conjecture is “consistently wrong”—it has the wrong sign.
               Negation leaves its signature unchanged (&#8288;
               <InChapterLink
-                href="#_153_h.a.i_"
+                href="#_154_h.a.i_"
                 class="in-chapter-link"
               >
                 Table 1.2
@@ -2926,350 +3782,22 @@ const Rest = () => {
                   Note 1.
                 </i>
                 {" "}
-                The formula is correct. As it takes its place in the
-                mathematical pantheon, what name should it have?
-                Just as we have the {" "}
-                <i>
-                  sum rule
-                </i>
-                {" "} and {" "}
-                <i>
-                  product rule
-                </i>
-                , this
-                is the {" "}
+                The formula is correct! It is called the {" "}
                 <i>
                   reciprocal rule
                 </i>
-                . (!)
+                .
               </OuterP>
             </SolutionNote>
           </Solution>
         </Exercise>
-        <Exercise number={10}>
-          <ExerciseStatement id="_169_h.a.i_">
+        <Exercise number={17}>
+          <ExerciseStatement id="_177_h.a.i_">
             <OuterP>
               <b>
-                Exercise 10.
+                Exercise 17.
               </b>
               {" "}
-              If the expression
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              \Large \cos(\omega t)
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              is to be dimensionally consistent,
-              and if {" "}
-              <Math>
-                $t$
-              </Math>
-              {" "} has units of seconds, then what units
-              must {" "}
-              <Math>
-                $\omega$
-              </Math>
-              {" "} have?
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              Since
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              \cos : [1] \ra [1]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              or
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              \cos : [\rad] \ra [1]
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              rephrased (we have {" "}
-              <NoBreak>
-                <Math>
-                  $[\rad] = [1]$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} putting “radians” is a
-              matter of “author's choice” semantic emphasis), {" "}
-              <Math>
-                $\omega$
-              </Math>
-              {" "} must have units of
-            </OuterP>
-            <Pause />
-            <CentralDisplayItalic>
-              radians per second
-            </CentralDisplayItalic>
-            <Pause />
-            <OuterP>
-              or
-            </OuterP>
-            <Pause />
-            <CentralDisplayItalic>
-              per second
-            </CentralDisplayItalic>
-            <Pause />
-            <OuterP>
-              (equiv.) in order to cancel out the seconds in {" "}
-              <NoBreak>
-                “
-                <Math>
-                  $t$
-                </Math>
-                ”.
-              </NoBreak>
-            </OuterP>
-            <Pause />
-            <Image
-              src="/build-img/svgo-svg/5qHf.svg"
-              intrinsicWidth={400}
-              intrinsicHeight={150}
-            />
-          </Solution>
-        </Exercise>
-        <Exercise number={11}>
-          <ExerciseStatement id="_170_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 11.
-              </b>
-              {" "}
-              If {" "}
-              <Math>
-                $x$
-              </Math>
-              {" "} is position and {" "}
-              <Math>
-                $v$
-              </Math>
-              {" "} is velocity, what is
-              the dimension of {" "}
-              <NoBreak>
-                <Math>
-                  $x/v$
-                </Math>
-                ?
-              </NoBreak>
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              It is time, since velocity has dimensions
-              “distance over time”, which cancels the “distance”
-              dimension on top:
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              &#123;\te&#123;DISTANCE&#125;\over\te&#123;SPEED&#125;&#125; = &#123;\te&#123;DISTANCE&#125;\over \left(&#123;\te&#123;DISTANCE&#125; \over &#123;\te&#123;TIME&#125;&#125;&#125;\right)&#125; = &#123;\te&#123;DISTANCE&#125;&#125;\cdot &#123;\te&#123;TIME&#125;\over \te&#123;DISTANCE&#125;&#125; = \te&#123;TIME&#125;.
-              $$
-            </MathBlock>
-          </Solution>
-        </Exercise>
-        <Exercise number={12}>
-          <ExerciseStatement id="_171_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 12.
-              </b>
-              {" "}
-              If {" "}
-              <Math>
-                $x$
-              </Math>
-              {" "} is position, {" "}
-              <Math>
-                $v$
-              </Math>
-              {" "} is velocity,
-              and {" "}
-              <Math>
-                $c$
-              </Math>
-              {" "} is the speed of light, what are
-              the dimensions of {" "}
-              <NoBreak>
-                <Math>
-                  $xv/c^2$
-                </Math>
-                ?
-              </NoBreak>
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              The factor
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              &#123;v\over c&#125;
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              is dimensionless since {" "}
-              <Math>
-                $v$
-              </Math>
-              {" "} and {" "}
-              <Math>
-                $c$
-              </Math>
-              {" "} both
-              have dimensions of speed (nb: velocity = speed,
-              insofar as dimensionality is concerned—one being
-              the absolute value of the other does not change
-              the units!),
-              so
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              &#123;xv\over c^2&#125; = &#123;v\over c&#125;\cdot&#123;x\over c&#125;
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              has the same dimensions as
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              &#123;x\over c&#125;
-              $$
-              <ImageRight
-                atLeastAsWide={false}
-                src="/build-img/svgo-svg/Z9Xf.svg"
-                offsetX="1em"
-                intrinsicWidth={200}
-                intrinsicHeight={100}
-              />
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              which has dimensions of time by
-              {" "}
-              <InChapterLink
-                href="#_170_h.a.i_"
-                class="in-chapter-link"
-              >
-                Exercise 11
-              </InChapterLink>
-              &#8288;.
-            </OuterP>
-          </Solution>
-        </Exercise>
-        <Exercise number={13}>
-          <ExerciseStatement id="_172_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 13.
-              </b>
-              {" "}
-              Let
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              f^&#123;-1&#125;
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              stand for the “inverse” of a function {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "}
-              for which such an inverse exists. 
-              This means that {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} has the kind of graph
-              below, in which distinct {" "}
-              <NoBreak>
-                <Math>
-                  $x$
-                </Math>
-                's
-              </NoBreak>
-              {" "} are mapped to
-              distinct {" "}
-              <NoBreak>
-                <Math>
-                  $y$
-                </Math>
-                's:
-              </NoBreak>
-            </OuterP>
-            <Pause />
-            <Image
-              src="/build-img/svgo-svg/bzLT.svg"
-              intrinsicWidth={450}
-              intrinsicHeight={295}
-            />
-            <Pause />
-            <OuterP>
-              ...and which means that we can invert the flow
-              of the function, treating {" "}
-              <NoBreak>
-                <Math>
-                  $y$
-                </Math>
-                's
-              </NoBreak>
-              {" "} as inputs, and recovering a
-              unique {" "}
-              <Math>
-                $x$
-              </Math>
-              {" "} for each {" "}
-              <Math>
-                $y$
-              </Math>
-              {" "} that is an output of {" "}
-              <NoBreak>
-                <Math>
-                  $f$
-                </Math>
-                —this
-              </NoBreak>
-              {" "}
-              “inverse flow” function is what we write as {" "}
-              <NoBreak>
-                “
-                <Math>
-                  $f^&#123;-1&#125;$
-                </Math>
-                ”:
-              </NoBreak>
-            </OuterP>
-            <Pause />
-            <Image
-              src="/build-img/svgo-svg/4pb6.svg"
-              intrinsicWidth={640}
-              intrinsicHeight={290}
-            />
-            <Pause />
-            <OuterP>
               Use dimensional analysis to conjecture a
               formula for the derivative of the inverse,
               i.e., a formula of the form
@@ -3398,11 +3926,18 @@ const Rest = () => {
                   inverse rule
                 </i>
                 .
-                It is valid for all invertible, differentiable
-                {" "}
+                It holds wherever {" "}
                 <NoBreak>
                   <Math>
-                    $f : \rr \ra \rr$
+                    $f'(f^&#123;-1&#125;(x)) \ne 0$
+                  </Math>
+                  ,
+                </NoBreak>
+                {" "} for invertible,
+                differentiable {" "}
+                <NoBreak>
+                  <Math>
+                    $f$
                   </Math>
                   .
                 </NoBreak>
@@ -3425,116 +3960,6 @@ const Rest = () => {
                 </MathBlock>
               </Boxed>
             </SolutionNote>
-          </Solution>
-        </Exercise>
-        <Exercise number={14}>
-          <ExerciseStatement id="_173_h.a.i_">
-            <OuterP>
-              <b>
-                Exercise 14.
-              </b>
-              {" "}
-              Let {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} be an invertible function with inverse {" "}
-              <Math>
-                $f^&#123;-1&#125;$
-              </Math>
-              {" "} (cf. {" "}
-              <InChapterLink
-                href="#_172_h.a.i_"
-                class="in-chapter-link"
-              >
-                Exercise 13
-              </InChapterLink>
-              &#8288;).
-              What is the most general signature of {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} and {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} for which the composition
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              f^&#123;-1&#125; \circ g \circ f
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              is well-formed?
-            </OuterP>
-          </ExerciseStatement>
-          <Solution>
-            <OuterP>
-              This pattern requires {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} and {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} of the form
-            </OuterP>
-            <Pause />
-            <MathBlock>
-              $$
-              \begin&#123;gathered&#125;
-              f : [\tA] \ra [\tB] \\
-              \up&#123;1.6&#125;g : [\tB] \ra [\tB]
-              \end&#123;gathered&#125;
-              $$
-            </MathBlock>
-            <Pause />
-            <OuterP>
-              since outputs of {" "}
-              <Math>
-                $f$
-              </Math>
-              {" "} become inputs
-              of {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} and outputs of {" "}
-              <Math>
-                $g$
-              </Math>
-              {" "} become inputs
-              of 
-              {" "}
-              <NoBreak>
-                <Math>
-                  $f^&#123;-1&#125;$
-                </Math>
-                ,
-              </NoBreak>
-              {" "} where {" "}
-              <Math>
-                $f^&#123;-1&#125; : [\B] \ra [\A]$
-              </Math>
-              {" "} if {" "}
-              <NoBreak>
-                <Math>
-                  $f : [\A] \ra [\B]$
-                </Math>
-                .
-              </NoBreak>
-            </OuterP>
-            <Pause />
-            <Image
-              style="margin-top:-1em"
-              src="/build-img/svgo-svg/y-Ij.svg"
-              intrinsicWidth={600}
-              intrinsicHeight={145}
-            />
           </Solution>
         </Exercise>
       </Exercises>
