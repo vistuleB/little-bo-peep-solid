@@ -908,3 +908,33 @@ img + .t-3003:hover {
   inherits: true;
   initial-value: 1;
 }
+
+/* Keep the chapter arrows legible above the minimap, with an opaque backing. */
+body:has([data-minimap]) [data-header-control="right"] [data-header-control-background] {
+  opacity: 1 !important;
+}
+body:has([data-minimap]) [data-header-control="right"] [data-header-control-content] {
+  opacity: max(0.35, var(--header-control-opacity)) !important;
+  border-color: rgba(var(--nav-border-r), var(--nav-border-g), var(--nav-border-b), max(0.25, var(--header-control-border-opacity))) !important;
+  transition: opacity 150ms;
+}
+body:has([data-minimap-arrow-hover="true"]) [data-header-control="right"] [data-header-control-content],
+body:has([data-minimap]:hover) [data-header-control="right"] [data-header-control-content],
+body:has([data-minimap]) [data-header-control="right"]:hover [data-header-control-content],
+body:has([data-minimap]) [data-header-control="right"]:focus-within [data-header-control-content] {
+  opacity: 1 !important;
+}
+
+/* Centre the pair over the actual minimap; omit the old asymmetric margins. */
+body:has([data-minimap]) [data-header-control="right"] [data-header-control-content] {
+  width: var(--minimap-width);
+  padding-inline: 0 !important;
+  gap: 4px;
+}
+body:has([data-minimap]) [data-header-control="right"] :is(#prev-btn, #next-btn) {
+  margin-inline: 0;
+}
+/* Intentional asymmetry: shift the left arrow 1px left for optical balance. */
+body:has([data-minimap]) [data-header-control="right"] #prev-btn svg {
+  transform: translateX(-1px);
+}

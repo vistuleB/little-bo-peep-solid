@@ -8,6 +8,7 @@ import {
   HEADER_BOTTOM_BORDER_SCROLLY_START_FADE,
   HEADER_BOTTOM_BORDER_SCROLLY_END_FADE,
   MOBILE_MAX_WIDTH,
+  MINIMAP_WIDTH,
 } from "../constants";
 import useOnMobile from "../hooks/useOnMobile";
 import { useGlobalContext } from "../store/StoreProvider";
@@ -144,7 +145,7 @@ const ButtonsContainer = (props: ParentProps) => {
             store.scrollWidth / 2 + MOBILE_MAX_WIDTH / 2
         }
         contentClass="flex items-center justify-center h-8"
-        contentStyle={{ "box-sizing": "content-box", padding: "11.5px 12px" }}
+        contentStyle={{ "box-sizing": "content-box", padding: "11.5px 12px", "--minimap-width": `${MINIMAP_WIDTH}px` }}
       >
         {props.children}
       </HeaderControlSurface>

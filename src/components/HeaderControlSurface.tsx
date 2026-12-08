@@ -24,6 +24,8 @@ const HeaderControlSurface = (
           : undefined,
       right: props.side === "right" ? "0px" : undefined,
       height: "var(--header-height)",
+      "--header-control-opacity": props.opacity,
+      "--header-control-border-opacity": props.borderOpacity,
     }}
   >
     <div
