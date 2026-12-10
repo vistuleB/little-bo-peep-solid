@@ -814,13 +814,13 @@
         distance between
 
         $$
-        P = (0, 1, 0, 1, 1, 0)
+        P = (0, 0, 0, 1, 1, 0)
         $$
 
         and
 
         $$
-        Q = (0, 0, 1, 1, 1, 1)
+        Q = (0, 1, 1, 1, 1, 1)
         $$
 
         in $\rr^6$ is $\sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}$,
@@ -828,10 +828,59 @@
         while the remaining three coincide. In full detail:
 
         $$
-        \ov{PQ} = \sqrt{(0-0)^2 + (1-0)^2 + (0-1)^2 + (1 - 1)^2 + (1 - 1)^2 + (0 - 1)^2} = \sqrt{0^2 + 1^2 + (-1)^2 + 0^2 + 0^2 + (-1)^2} = \sqrt{3}.
+        \ov{PQ} = \sqrt{(0-0)^2 + (0-1)^2 + (0-1)^2 + (1 - 1)^2 + (1 - 1)^2 + (0 - 1)^2} = \sqrt{0^2 + (-1)^2 + (-1)^2 + 0^2 + 0^2 + (-1)^2} = \sqrt{3}.
         $$
 
         (This is a _six-dimensional_ distance.)
+
+    !! for $x_1, y_1 \in \rr$; or, since the subscripts “1”
+    !! serve no 
+    
+!! |> Section
+!!     *The squares.* Observe this computation ofthe
+!!     area of a certain square:
+
+!!     |> Image
+!!         src=tmp-images/bt3_tapestry.svg
+
+!!     !! Because the area of the square is $2$, its
+!!     !! sidelength is $\sqrt{2}$.
+!!     !! If we tilt the square at a different angle
+!!     !! we can carry it out again, for a less trivial
+!!     !! instance:
+
+!!     !! The interest of doing the computation this 
+!!     !! roundabout way (as opposed to directly cutting
+!!     !! the square into 4 triangles 
+!!     !! |> InlineImage
+!!     !!     width=1.7em
+!!     !!     style=margin-block:-1em;vertical-align:middle
+!!     !!     src=tmp-images/bt3_tapestry_square_divided.svg
+!!     !! )
+!!     !! is that we can replicate the same subtract-the-corner-triangles
+!!     !! approach for a differently tilted square:
+
+!!     We could have cut up the square directly 
+!!     into four triangles of area $1/2$ 
+!!     |> NoBreak
+!!         (
+!!         |> InlineImage
+!!             width=1.7em
+!!             style=margin-block:-1em;vertical-align:middle
+!!             src=tmp-images/bt3_tapestry_square_divided.svg
+!!         )
+!!     \ but the interest of the above 
+!!     !! subtract-the-corner-triangles 
+!!     approach is that it
+!!     generalizes to a tilted square:
+
+!!     |> Image
+!!         src=tmp-images/bt3_tapestry2.svg
+
+!!     (Different square, different area—naturally!)
+!!     Or keeping the triangle legs as arbitrary variables
+!!     $a$ and $b$, which gives us a “general formula” for the
+!!     area:
 
 |> Section
     *The distance formula in 1 dimension.*
@@ -896,54 +945,61 @@
     $n$-dimensional distance formula “didn't screw up”
     for $n = 1$.)
 
-    !! for $x_1, y_1 \in \rr$; or, since the subscripts “1”
-    !! serve no 
+|> Section
+    *Circle equations.*
+    In human terms, 
+    the points $(x, y) \in \rr^2$ such that
     
-!! |> Section
-!!     *The squares.* Observe this computation ofthe
-!!     area of a certain square:
-
-!!     |> Image
-!!         src=tmp-images/bt3_tapestry.svg
-
-!!     !! Because the area of the square is $2$, its
-!!     !! sidelength is $\sqrt{2}$.
-!!     !! If we tilt the square at a different angle
-!!     !! we can carry it out again, for a less trivial
-!!     !! instance:
-
-!!     !! The interest of doing the computation this 
-!!     !! roundabout way (as opposed to directly cutting
-!!     !! the square into 4 triangles 
-!!     !! |> InlineImage
-!!     !!     width=1.7em
-!!     !!     style=margin-block:-1em;vertical-align:middle
-!!     !!     src=tmp-images/bt3_tapestry_square_divided.svg
-!!     !! )
-!!     !! is that we can replicate the same subtract-the-corner-triangles
-!!     !! approach for a differently tilted square:
-
-!!     We could have cut up the square directly 
-!!     into four triangles of area $1/2$ 
-!!     |> NoBreak
-!!         (
-!!         |> InlineImage
-!!             width=1.7em
-!!             style=margin-block:-1em;vertical-align:middle
-!!             src=tmp-images/bt3_tapestry_square_divided.svg
-!!         )
-!!     \ but the interest of the above 
-!!     !! subtract-the-corner-triangles 
-!!     approach is that it
-!!     generalizes to a tilted square:
-
-!!     |> Image
-!!         src=tmp-images/bt3_tapestry2.svg
-
-!!     (Different square, different area—naturally!)
-!!     Or keeping the triangle legs as arbitrary variables
-!!     $a$ and $b$, which gives us a “general formula” for the
-!!     area:
+    $$
+    \sqrt{(x-16)^2 + (y-4)^2} = 11
+    $$
+    
+    form a circle of radius $11$ centered
+    at $(16, 4)$: if you draw a red dot for each
+    such point, you get...
+    
+    |> Image
+        
+    ...this figure. The reason is that the
+    square root
+    
+    $$
+    \sqrt{(x-16)^2 + (y-4)^2}
+    $$
+    
+    is
+    
+    __the distance from $(x,y)$ to $(16,4)$__
+    
+    and those points at distance $11$ form
+    a circle.
+        
+    Equivalently—⚠️—the 
+    the same circle can be written...
+    
+    $$
+    (x-16)^2 + (y-4)^2 = 121
+    $$
+    
+    ...by squaring both sides!! (And this time 
+    it should be read
+    “the distance _squared_ from $(x,y)$
+    to $(16,4)$ is $121$” not “the distance
+    from $(x,y)$ to $(16,4)$ is $11$”.)
+    
+|> Section
+    *Symmetry of the circle equation.*
+    If look again at the circle
+    equation, you'll notice that it
+    doesn't matter if $x$ greater than
+    $16$ by some quantity, or less than
+    $16$ by the same quantity, because
+    after we square it, the minus
+    sign will disappear:
+    
+    $$
+    \underbrace{(x-16)^2}{a} + (y-4)^2 = 121
+    $$
 
 |> Section
     !! *The equation of a circle.*
@@ -954,8 +1010,75 @@
     \sqrt{(x-16)^2 + (y-4)^2} = 11
     $$
     
-    back into human terms,
-    this is 
+    is the equation of a circle of
+    radius 11 and center $(16, 4)$.
+    More generally,
+    
+    $$
+    \sqrt{(x-a)^2 + (y-b)^2} = r
+    $$
+    
+    is the equation of a circle of
+    radius $r$ and center $(a,b)$.
+    Though some people prefer to write
+    it
+    
+    $$
+    (x-a)^2 + (y-b)^2 = r^2
+    $$
+    
+    which is equivalent, by squaring,
+    because both $r$ and $(x-a)^2 + (y-b)^2$
+    are nonnegative. (Well, we said it now:
+    $r$ is nonnegative.)
+    
+    |> Example
+        
+        A point $(x, y)$ satisfies
+        
+        $$
+        (x-1.1)^2 + (y+1.3)^2 = 0.0001
+        $$
+        
+        if and only if $(x, y)$ lies
+        on the circle of radius $0.01$
+        centered at $(1.1, -1.3)$, because:
+        $0.0001 = 0.01^2$, and: $y+1.3 = y-(-1.3)$!
+        
+|> Section
+    
+    *The unit circle.*
+    Since $1^2$ and $(x-0)^2 = x^2$,
+    $(y-0)^2 = y^2$,
+    
+    $$
+    x^2 + y^2 = 1
+    $$
+    
+    is the equation of a circle of
+    radius $1$ centered at $(0, 0)$
+    in $\rr^2$, also known as the _unit
+    circle_.
+        
+    !! |> Example
+        
+    !!     Most famous among famous circles,
+        
+    !!     $$
+    !!     x^2 + y^2 = 1
+    !!     $$
+        
+    !!     is the equation of the circle radius
+    !!     $1$ centered at $(0, 0)$,
+    !!     the _unit circle_.
+        
+    !! |> Example
+        
+    !!     The equation
+        
+    !!     $$
+        
+    !!     $$
 
 |> Section
     |> CodexSuggestion
