@@ -974,7 +974,7 @@
     and those points at distance $11$ form
     a circle.
         
-    Equivalently—⚠️—the 
+    Equivalently—⚠️⚠️⚠️—the 
     the same circle can be written...
     
     $$
@@ -989,17 +989,45 @@
     
 |> Section
     *Symmetry of the circle equation.*
-    If look again at the circle
+    If you look again at the circle
     equation, you'll notice that it
     doesn't matter if $x$ greater than
-    $16$ by some quantity, or less than
-    $16$ by the same quantity, because
+    $16$ by some amount, or less than
+    $16$ by the same amount, because
     after we square it, the minus
     sign will disappear:
     
     $$
-    \underbrace{(x-16)^2}{a} + (y-4)^2 = 121
+    !! \underbrace{(x-16)^2}_{x=17\,\,\leftrightarrow\\x=15\,\,\te{🤷‍♀️}} + \,(y-4)^2 = 121
+    \underbrace{(x-16)^2}_{\te{🤷‍♀️}} + \,(y-4)^2 = 121
+    !! (x-16)^2 + (y-4)^2 = 121
     $$
+    
+    Likewise, it doesn't matter if $y$
+    is above or below $4$ by a given amount.
+    This tells you that the graph of the
+    solution of the equation is
+    
+    __horizontally symmetric about $x = 16$__
+    
+    (vertically?) and
+    
+    __vertically symmetric about $y = 4$__
+    
+    (horizontally?) so that for example, if all someone
+    showed us of the graph was this one quadrant,
+    while keeping the others hidden...
+    
+    |> Image
+        
+    ...we would know that the full graph looks like so...
+    
+    |> Image
+        
+    ...by symmetry. Though, in reality, we know the
+    graph is a circle—but that is consistent with this
+    knowledge too!
+    
 
 |> Section
     !! *The equation of a circle.*
