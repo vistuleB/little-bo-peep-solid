@@ -1091,40 +1091,52 @@
     *The sphere equation.*
     The distance in between a point $A=(a_1,a_2,a_3)$ and a point 
     $B=(b_1,b_2,b_3)$ is: 
-    $$\sqrt{(a_1-b_1)^2 + (a_2-b_2)^2 + (a_3-b_3)^2}$$
+    $$\sqrt{(a_1-b_1)^2 + (a_2-b_2)^2 + (a_3-b_3)^2}.$$
     
     Since a sphere is the set of points at some fixed distance (its radius)
     from one point (its centre) in 3 dimensional space, its equation is:
     
-    $$(c_1-x)^2 + (c_2-y)^2 + (c_3-z)^2 = r^2 $$
+    $$(c_1-x)^2 + (c_2-y)^2 + (c_3-z)^2 = r^2.$$
     
     Where $C = (c_1,c_2,c_3)$ is the centre, $r$ is the radius and 
     $P=(x,y,z)$ is a point of the circle.
     If we try to solve for x we get $(c_1-x)^2 = r^2 - (c_2-y)^2 - (c_3-z)^2$, 
     which implies $a-x = \pm \sqrt{r^2 - (c_2-y)^2 - (c_3-z)^2}$, thus we get:
     
-    $$x = a \mp \sqrt{r^2 - (c_2-y)^2 - (c_3-z)^2}$$
+    $$x = a \mp \sqrt{r^2 - (c_2-y)^2 - (c_3-z)^2}.$$
     
     It can also similarly be solved for y or for z.
-    As in the case of the circle, the plus sign is one half of the sphere and 
-    the minus sign is the other half. Also like in two dimensions, one interesting 
-    case is the unit sphere, where the centre is in  $(0,0,0)$ and the radius is one. 
-    it's equation looks quite similar to the unit cicle's equation:
+    As in the case of the circle, the plus sign is one half (the front half) of the 
+    sphere and the minus sign is the other half (the back). Also like in two 
+    dimensions, one interesting case is the unit sphere, where the centre is in  
+    $(0,0,0)$ and the radius is one. It's equation looks quite similar to the unit circle's
+    equation:
     
-    $$ x^2 + y^2 + z^2 = 1$$
+    $$ x^2 + y^2 + z^2 = 1.$$
     
 |> Section
     *The n-dimensional circle equation.*
     For the same reasons as in two or three dimensions, the equation for an 
-    n-dimensional circle is:
+    $n$-dimensional circle is:
     
-    $$(c_1-p_1)^2 + (c_2-p_2)^2 + ... + (c_n-p_n)^2 = \sum_{i=1}^{n}(c_i-p_i)^2 = r^2$$
+    $$(c_1-p_1)^2 + (c_2-p_2)^2 + ... + (c_n-p_n)^2 = \sum_{i=1}^{n}(c_i-p_i)^2 = r^2.$$
     
     Where $C = (c_1,c_2,...,c_n)$ is the centre, $r$ is the radius and 
     $P=(p_1,p_2,...,p_n)$ is a point of the circle.
     By the same logic as in the case of the sphere, if one solves for $p_k$ one gets:
     
-    $$p_k = c_k \mp \sqrt{r^2 - \sum_{i=1_{i\not=k}}^{n}(c_i-p_i)^2}$$
+    $$p_k = c_k \mp \sqrt{r^2 - \sum_{i=1,\,i\not=k}^{n}(c_i-p_i)^2}.$$
+    
+    Like in two and three dimensions, the most noteworthy case is the $n$-dimensional 
+    unit circle:
+    
+    $$p_1^2 + p_2^2 + ... + p_n^2 = \sum_{i=1}^{n}p_i^2 = 1$$
+    
+    
+    
+|> Section
+    *Vectors.*
+    A vector is an arrow in space, usually written $a$
     
     
     
@@ -1158,7 +1170,6 @@
 !!     because both $r$ and $(x-a)^2 + (y-b)^2$
 !!     are nonnegative. (Well, we said it now:
 !!     $r$ is nonnegative.)
-    
 !!     |> Example
         
 !!         A point $(x, y)$ satisfies
