@@ -1132,8 +1132,6 @@
     
     $$p_1^2 + p_2^2 + ... + p_n^2 = \sum_{i=1}^{n}p_i^2 = 1$$
     
-    
-    
 |> Section
     *Vectors.*
     A vector is an arrow in space, usually written $a$
@@ -1358,3 +1356,11 @@
     |> CodexSuggestion
 
         Reserve, if still wanted: a coordinate-based pair of questions on the distance between two vector endpoints and whether two three-dimensional vectors are orthogonal. First expand the endpoint differences explicitly; only then identify that distance as $\|u-v\|$. A right-angle test can use the three lengths and the Pythagorean theorem. This is not part of the three-pass core, and should not require an unexplained norm identity or introduce the dot product in passing.
+
+|> Section
+    *Length of vectors.*
+    A _vector_ is a point in $\rr^2$ or $\rr^3$ or above (or below: $\rr = \rr^1$),
+    that we draw as an arrow. 
+    For example, the vector 
+    
+    The _length_ of a vector is the length of the arrow.
