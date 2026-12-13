@@ -183,3 +183,63 @@ test("Return after a Writerly marker at a four-column boundary indents its child
     assert.equal(newlineEdit(value, value.length, value.length).text, expected);
   assert.equal(newlineEdit("    |> Note   text", 11, 11).text, "\n        ");
 });
+
+test("duplicate-and-comment expands lines, toggles originals and selects untouched lower copy", async () => {
+  const { duplicateAndCommentLines } = await import("../ui/line-actions.mjs");
+  for (const [text, start, end, expected, selected] of [
+    ["one\ntwo\nthree", 5, 6, "one\n!! two\ntwo\nthree", "two\n"],
+    ["one\ntwo", 1, 5, "!! one\n!! two\none\ntwo", "one\ntwo"],
+    ["one\ntwo", 0, 4, "!! one\none\ntwo", "one\n"],
+    ["one", 1, 1, "!! one\none", "one"],
+    ["    !! one\n      !!two", 5, 22, "    one\n      two\n    !! one\n      !!two", "    !! one\n      !!two"],
+    ["     one\n\n        !! two", 0, 25, "    !!  one\n\n    !!     !! two\n     one\n\n        !! two", "     one\n\n        !! two"],
+    ["  \nnext", 0, 2, "  \n  \nnext", "  \n"],
+    ["", 0, 0, "\n", ""],
+  ]) {
+    const edit = duplicateAndCommentLines(text, start, Math.min(end, text.length));
+    const result = text.slice(0, edit.from) + edit.text + text.slice(edit.to);
+    assert.equal(result, expected);
+    assert.equal(result.slice(edit.start, edit.end), selected);
+  }
+});
+
+test("only left Option + physical Slash handles ÷, with one native undoable edit", async () => {
+  const { installLineActions } = await import("../ui/line-actions.mjs");
+  const windowHandlers = {}, editorHandlers = {};
+  let writes = 0;
+  const win = {
+    addEventListener: (name, fn) => { windowHandlers[name] = fn; },
+    getComputedStyle: () => ({ lineHeight: "20", paddingTop: "0" }),
+  };
+  const editor = {
+    value: "one", selectionStart: 1, selectionEnd: 1,
+    selectionDirection: "forward", scrollTop: 0, scrollLeft: 0, clientHeight: 200,
+    parentElement: { querySelector: () => null },
+    addEventListener: (name, fn) => { editorHandlers[name] = fn; },
+    setSelectionRange(start, end) { this.selectionStart = start; this.selectionEnd = end; },
+    ownerDocument: {
+      defaultView: win, addEventListener() {},
+      execCommand(command, _, text) {
+        assert.equal(command, "insertText"); writes++;
+        editor.value = editor.value.slice(0, editor.selectionStart) + text + editor.value.slice(editor.selectionEnd);
+        return true;
+      },
+    },
+  };
+  installLineActions(editor);
+  const slash = { code: "Slash", key: "÷", altKey: true, preventDefault() { this.prevented = true; } };
+  windowHandlers.keydown({ code: "AltRight", altKey: true });
+  editorHandlers.keydown(slash);
+  assert.equal(writes, 0);
+  windowHandlers.keydown({ code: "AltLeft", altKey: true });
+  editorHandlers.keydown({ ...slash, shiftKey: true });
+  assert.equal(writes, 0);
+  editorHandlers.keydown(slash);
+  assert.equal(slash.prevented, true);
+  assert.equal(writes, 1);
+  assert.equal(editor.value, "!! one\none");
+  assert.equal(editor.value.slice(editor.selectionStart, editor.selectionEnd), "one");
+  windowHandlers.blur();
+  editorHandlers.keydown(slash);
+  assert.equal(writes, 1);
+});

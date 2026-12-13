@@ -304,8 +304,12 @@ export function installLineActions(editor) {
       editor.disabled
     )
       return;
-    if (!["KeyJ", "KeyK", "ArrowUp", "ArrowDown"].includes(event.code)) return;
+    if (!["KeyJ", "KeyK", "ArrowUp", "ArrowDown", "Slash"].includes(event.code)) return;
     event.preventDefault();
+    if (event.code === "Slash") {
+      applyEditorLineEdit(editor, duplicateAndCommentLines, true);
+      return;
+    }
     const start = editor.selectionStart,
       end = editor.selectionEnd;
     if (event.code === "KeyJ" || event.code === "KeyK") {
@@ -401,6 +405,25 @@ export function duplicateLines(text, start, end) {
   };
 }
 
+// One replacement keeps the comment toggle and duplicate in one undo step.
+export function duplicateAndCommentLines(text, start, end) {
+  const { from, to } = touchedLines(text, start, end);
+  const original = text.slice(from, to);
+  const comment = commentLines(text, from, to);
+  const toggled = comment
+    ? comment.text + text.slice(comment.to, to)
+    : original;
+  const separator = toggled.endsWith("\n") ? "" : "\n";
+  const copyStart = from + toggled.length + separator.length;
+  return {
+    from,
+    to,
+    text: toggled + separator + original,
+    start: copyStart,
+    end: copyStart + original.length,
+  };
+}
+
 export function deleteLines(text, start, end) {
   let { from, to } = touchedLines(text, start, end);
   // Deleting the final line also removes its preceding separator.
@@ -410,10 +433,14 @@ export function deleteLines(text, start, end) {
 }
 
 export function duplicateOrDeleteEditorLines(editor, duplicate = true) {
+  applyEditorLineEdit(editor, duplicate ? duplicateLines : deleteLines, duplicate);
+}
+
+function applyEditorLineEdit(editor, editLines, duplicate) {
   if (editor.readOnly || editor.disabled) return;
   const start = editor.selectionStart,
     end = editor.selectionEnd;
-  const edit = (duplicate ? duplicateLines : deleteLines)(
+  const edit = editLines(
     editor.value,
     start,
     end,

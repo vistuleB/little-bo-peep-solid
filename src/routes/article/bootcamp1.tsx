@@ -448,7 +448,7 @@ export default function __Bootcamp1__() {
 }
 
 const Rest = () => {
-  const visibleRestSections = useShowMore(12);
+  const visibleRestSections = useShowMore(13);
   return <>
     {visibleRestSections() > 0 && <>
       <Pause />
@@ -2024,7 +2024,8 @@ const Rest = () => {
           {" "}
           {" "}
           square root of that, what comes out is the
-          absolute value of that number, so this is actually
+          absolute value of that something, 
+          so the distance formula is actually
           saying that
         </OuterP>
         <Pause />
@@ -2039,13 +2040,13 @@ const Rest = () => {
           <span class="t-3003-c">
             i.e., that the distance between two points on a
             <span class="t-3003">
-              ./src/content/bt3/bt3.wly:890:5
+              ./src/content/bt3/bt3.wly:891:5
             </span>
           </span>
           {" "}
           {" "}
-          line is the absolute value of their difference,
-          regardless of their order. (This matches our existing
+          line is the absolute value of their difference.
+          (This matches our existing
           notion of “distance” on the real line from before 
           Pythagoras, and we can therefore declare that the
           {" "}
@@ -2069,13 +2070,49 @@ const Rest = () => {
     {visibleRestSections() > 8 && <>
       <Pause />
       <Section id="section-10">
+        <OuterP>
+          <b>
+            <span class="t-3003-c">
+              Circle equations.
+              <span class="t-3003">
+                ./src/content/bt3/bt3.wly:950:6
+              </span>
+            </span>
+          </b>
+          {" "}
+          In human terms,
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          \sqrt&#123;(x-16)^2 + (y-4)^2&#125; = 11
+          $$
+          <MathJaxSvgExportTooltip />
+        </MathBlock>
+        <Pause />
+        <OuterP>
+          <span class="t-3003-c">
+            back into human terms,
+            <span class="t-3003">
+              ./src/content/bt3/bt3.wly:957:5
+            </span>
+          </span>
+          {" "}
+          {" "}
+          this is
+        </OuterP>
+      </Section>
+    </>}
+    {visibleRestSections() > 9 && <>
+      <Pause />
+      <Section id="section-11">
         <CodexSuggestion>
           <p>
             <b>
               <span class="t-3003-c">
                 Distance.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:951:10
+                  ./src/content/bt3/bt3.wly:963:10
                 </span>
               </span>
             </b>
@@ -2084,7 +2121,7 @@ const Rest = () => {
             <span class="t-3003-c">
               First of three passes through the same sequence: two dimensions, three dimensions, {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:953:9
+                ./src/content/bt3/bt3.wly:965:9
               </span>
             </span>
             <Math>
@@ -2093,7 +2130,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} dimensions, then one dimension. Start with the Pythagorean theorem itself and a right-triangle picture. Use a three-four-five example before deriving the distance formula between {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:953:95
+                ./src/content/bt3/bt3.wly:965:95
               </span>
             </span>
             <Math>
@@ -2102,7 +2139,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} and {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:953:282
+                ./src/content/bt3/bt3.wly:965:282
               </span>
             </span>
             <NoBreak>
@@ -2112,7 +2149,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 :
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:953:294
+                  ./src/content/bt3/bt3.wly:965:294
                 </span>
               </span>
             </NoBreak>
@@ -2129,7 +2166,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Make the coordinate differences visible as the triangle's legs. Work in coordinates throughout; do not assume vector notation or vector fluency.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:959:9
+                ./src/content/bt3/bt3.wly:971:9
               </span>
             </span>
           </p>
@@ -2140,14 +2177,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 Distance in three dimensions.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:963:10
+                  ./src/content/bt3/bt3.wly:975:10
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} Apply the Pythagorean theorem twice: first in the horizontal plane, then with the vertical difference. Show how this gives the distance between {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:963:40
+                ./src/content/bt3/bt3.wly:975:40
               </span>
             </span>
             <Math>
@@ -2156,7 +2193,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} and {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:963:194
+                ./src/content/bt3/bt3.wly:975:194
               </span>
             </span>
             <NoBreak>
@@ -2166,7 +2203,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 :
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:963:208
+                  ./src/content/bt3/bt3.wly:975:208
                 </span>
               </span>
             </NoBreak>
@@ -2183,7 +2220,7 @@ const Rest = () => {
             <span class="t-3003-c">
               A box-diagonal picture and a small numerical example should carry the explanation. Keep the connection to the two-dimensional calculation explicit.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:969:9
+                ./src/content/bt3/bt3.wly:981:9
               </span>
             </span>
           </p>
@@ -2194,7 +2231,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 Distance in {" "}
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:973:10
+                  ./src/content/bt3/bt3.wly:985:10
                 </span>
               </span>
               <Math>
@@ -2203,14 +2240,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 {" "} dimensions.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:973:25
+                  ./src/content/bt3/bt3.wly:985:25
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} Introduce points as lists of {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:973:38
+                ./src/content/bt3/bt3.wly:985:38
               </span>
             </span>
             <Math>
@@ -2219,7 +2256,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} coordinates. Extend the pattern, writing out the terms rather than requiring summation notation:
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:973:71
+                ./src/content/bt3/bt3.wly:985:71
               </span>
             </span>
           </p>
@@ -2235,7 +2272,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Explain what the subscripts label. The numerical calculation should remain familiar even when the points cannot be pictured.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:979:9
+                ./src/content/bt3/bt3.wly:991:9
               </span>
             </span>
           </p>
@@ -2246,14 +2283,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 Distance in one dimension.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:983:10
+                  ./src/content/bt3/bt3.wly:995:10
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} End this first pass by reducing the formula to
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:983:37
+                ./src/content/bt3/bt3.wly:995:37
               </span>
             </span>
           </p>
@@ -2269,23 +2306,23 @@ const Rest = () => {
             <span class="t-3003-c">
               Return to the number line and distinguish distance from the signed coordinate difference. The one-dimensional case belongs last: absolute value emerges as the familiar version of the same distance formula.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:989:9
+                ./src/content/bt3/bt3.wly:1001:9
               </span>
             </span>
           </p>
         </CodexSuggestion>
       </Section>
     </>}
-    {visibleRestSections() > 9 && <>
+    {visibleRestSections() > 10 && <>
       <Pause />
-      <Section id="section-11">
+      <Section id="section-12">
         <CodexSuggestion>
           <p>
             <b>
               <span class="t-3003-c">
                 Circles and spheres.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:995:10
+                  ./src/content/bt3/bt3.wly:1007:10
                 </span>
               </span>
             </b>
@@ -2294,7 +2331,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Second pass through {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:997:9
+                ./src/content/bt3/bt3.wly:1009:9
               </span>
             </span>
             <NoBreak>
@@ -2304,14 +2341,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:997:38
+                  ./src/content/bt3/bt3.wly:1009:38
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} Reuse distance to describe all points at a fixed distance {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:997:38
+                ./src/content/bt3/bt3.wly:1009:38
               </span>
             </span>
             <Math>
@@ -2320,7 +2357,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} from a center. Take {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:997:101
+                ./src/content/bt3/bt3.wly:1009:101
               </span>
             </span>
             <Math>
@@ -2329,7 +2366,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} throughout this pass.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:997:127
+                ./src/content/bt3/bt3.wly:1009:127
               </span>
             </span>
           </p>
@@ -2337,7 +2374,7 @@ const Rest = () => {
             <span class="t-3003-c">
               In two dimensions, turn the distance formula into the circle equation
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:999:9
+                ./src/content/bt3/bt3.wly:1011:9
               </span>
             </span>
           </p>
@@ -2353,7 +2390,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Include the origin-centered circle and explicitly identify the unit circle:
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1005:9
+                ./src/content/bt3/bt3.wly:1017:9
               </span>
             </span>
           </p>
@@ -2369,7 +2406,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Emphasize that the equation describes a circumference, not the filled disk.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1011:9
+                ./src/content/bt3/bt3.wly:1023:9
               </span>
             </span>
           </p>
@@ -2380,14 +2417,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 A sphere in three dimensions.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1015:10
+                  ./src/content/bt3/bt3.wly:1027:10
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} Repeat the same fixed-distance question to obtain
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1015:40
+                ./src/content/bt3/bt3.wly:1027:40
               </span>
             </span>
           </p>
@@ -2403,7 +2440,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Include the unit sphere {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1021:9
+                ./src/content/bt3/bt3.wly:1033:9
               </span>
             </span>
             <NoBreak>
@@ -2413,14 +2450,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1021:48
+                  ./src/content/bt3/bt3.wly:1033:48
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} Again distinguish the surface from the solid interior, without turning terminology into a detour.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1021:48
+                ./src/content/bt3/bt3.wly:1033:48
               </span>
             </span>
           </p>
@@ -2431,7 +2468,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 A sphere in {" "}
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1025:10
+                  ./src/content/bt3/bt3.wly:1037:10
                 </span>
               </span>
               <Math>
@@ -2440,14 +2477,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 {" "} dimensions.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1025:25
+                  ./src/content/bt3/bt3.wly:1037:25
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} Continue the coordinate pattern:
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1025:38
+                ./src/content/bt3/bt3.wly:1037:38
               </span>
             </span>
           </p>
@@ -2463,7 +2500,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Include the origin-centered unit case. Say “a sphere in {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1031:9
+                ./src/content/bt3/bt3.wly:1043:9
               </span>
             </span>
             <Math>
@@ -2472,14 +2509,14 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} dimensions” to avoid the competing convention under which an {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1031:68
+                ./src/content/bt3/bt3.wly:1043:68
               </span>
             </span>
             <NoBreak>
               <span class="t-3003-c">
                 “
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1031:68
+                  ./src/content/bt3/bt3.wly:1043:68
                 </span>
               </span>
               <Math>
@@ -2488,14 +2525,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 -sphere”
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1031:134
+                  ./src/content/bt3/bt3.wly:1043:134
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} lies in {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1031:134
+                ./src/content/bt3/bt3.wly:1043:134
               </span>
             </span>
             <Math>
@@ -2504,7 +2541,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} dimensions.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1031:156
+                ./src/content/bt3/bt3.wly:1043:156
               </span>
             </span>
           </p>
@@ -2515,14 +2552,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 A sphere in one dimension.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1035:10
+                  ./src/content/bt3/bt3.wly:1047:10
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} Ask what the same equation becomes on the number line:
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1035:37
+                ./src/content/bt3/bt3.wly:1047:37
               </span>
             </span>
           </p>
@@ -2538,7 +2575,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Its two solutions are {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:9
+                ./src/content/bt3/bt3.wly:1053:9
               </span>
             </span>
             <Math>
@@ -2547,7 +2584,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} and {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:36
+                ./src/content/bt3/bt3.wly:1053:36
               </span>
             </span>
             <NoBreak>
@@ -2557,14 +2594,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 :
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1041:46
+                  ./src/content/bt3/bt3.wly:1053:46
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} exactly the points at distance {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:46
+                ./src/content/bt3/bt3.wly:1053:46
               </span>
             </span>
             <Math>
@@ -2573,7 +2610,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} from {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:82
+                ./src/content/bt3/bt3.wly:1053:82
               </span>
             </span>
             <NoBreak>
@@ -2583,14 +2620,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1041:91
+                  ./src/content/bt3/bt3.wly:1053:91
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} The origin-centered unit case is {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:91
+                ./src/content/bt3/bt3.wly:1053:91
               </span>
             </span>
             <NoBreak>
@@ -2600,14 +2637,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1041:133
+                  ./src/content/bt3/bt3.wly:1053:133
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} giving {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:133
+                ./src/content/bt3/bt3.wly:1053:133
               </span>
             </span>
             <Math>
@@ -2616,7 +2653,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} and {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:146
+                ./src/content/bt3/bt3.wly:1053:146
               </span>
             </span>
             <NoBreak>
@@ -2626,30 +2663,30 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1041:154
+                  ./src/content/bt3/bt3.wly:1053:154
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} Let this be the small surprise that closes the second pass; formal “zero-sphere” terminology is unnecessary here.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1041:154
+                ./src/content/bt3/bt3.wly:1053:154
               </span>
             </span>
           </p>
         </CodexSuggestion>
       </Section>
     </>}
-    {visibleRestSections() > 10 && <>
+    {visibleRestSections() > 11 && <>
       <Pause />
-      <Section id="section-12">
+      <Section id="section-13">
         <CodexSuggestion>
           <p>
             <b>
               <span class="t-3003-c">
                 Vector lengths.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1047:10
+                  ./src/content/bt3/bt3.wly:1059:10
                 </span>
               </span>
             </b>
@@ -2658,7 +2695,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Third pass through {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1049:9
+                ./src/content/bt3/bt3.wly:1061:9
               </span>
             </span>
             <NoBreak>
@@ -2668,14 +2705,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1049:37
+                  ./src/content/bt3/bt3.wly:1061:37
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} Introduce a vector concretely as an arrow with coordinate components, and explain those components before introducing the norm bars. Relate its length to the distance from the origin to its endpoint.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1049:37
+                ./src/content/bt3/bt3.wly:1061:37
               </span>
             </span>
           </p>
@@ -2683,7 +2720,7 @@ const Rest = () => {
             <span class="t-3003-c">
               In two dimensions, for {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1051:9
+                ./src/content/bt3/bt3.wly:1063:9
               </span>
             </span>
             <NoBreak>
@@ -2693,7 +2730,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1051:45
+                  ./src/content/bt3/bt3.wly:1063:45
                 </span>
               </span>
             </NoBreak>
@@ -2710,7 +2747,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Introduce “norm” as the name for this length. Use a coordinate example so that the new notation does not obscure an already familiar calculation.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1057:9
+                ./src/content/bt3/bt3.wly:1069:9
               </span>
             </span>
           </p>
@@ -2721,14 +2758,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 Vector length in three dimensions.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1061:10
+                  ./src/content/bt3/bt3.wly:1073:10
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} For {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1061:45
+                ./src/content/bt3/bt3.wly:1073:45
               </span>
             </span>
             <NoBreak>
@@ -2738,7 +2775,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1061:67
+                  ./src/content/bt3/bt3.wly:1073:67
                 </span>
               </span>
             </NoBreak>
@@ -2755,7 +2792,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Connect this directly to the three-dimensional distance formula, with one endpoint at the origin. The reader is reusing that result, not learning another independent formula.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1067:9
+                ./src/content/bt3/bt3.wly:1079:9
               </span>
             </span>
           </p>
@@ -2766,7 +2803,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 Vector length in {" "}
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1071:10
+                  ./src/content/bt3/bt3.wly:1083:10
                 </span>
               </span>
               <Math>
@@ -2775,14 +2812,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 {" "} dimensions.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1071:30
+                  ./src/content/bt3/bt3.wly:1083:30
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} For {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1071:43
+                ./src/content/bt3/bt3.wly:1083:43
               </span>
             </span>
             <NoBreak>
@@ -2792,7 +2829,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1071:68
+                  ./src/content/bt3/bt3.wly:1083:68
                 </span>
               </span>
             </NoBreak>
@@ -2809,7 +2846,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Keep the coordinate expansion visible.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1077:9
+                ./src/content/bt3/bt3.wly:1089:9
               </span>
             </span>
             {" "}
@@ -2821,7 +2858,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} or assume fluency with vector algebra.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1078:59
+                ./src/content/bt3/bt3.wly:1090:59
               </span>
             </span>
           </p>
@@ -2832,14 +2869,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 Vector length in one dimension.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1082:10
+                  ./src/content/bt3/bt3.wly:1094:10
                 </span>
               </span>
             </b>
             <span class="t-3003-c">
               {" "} A single coordinate {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1082:42
+                ./src/content/bt3/bt3.wly:1094:42
               </span>
             </span>
             <Math>
@@ -2848,7 +2885,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} gives
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1082:66
+                ./src/content/bt3/bt3.wly:1094:66
               </span>
             </span>
           </p>
@@ -2864,23 +2901,23 @@ const Rest = () => {
             <span class="t-3003-c">
               Close by recognizing absolute value as one-dimensional length. The three stories have returned to the same familiar object from different directions: distance between points, points at a prescribed distance, and length of a vector.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1088:9
+                ./src/content/bt3/bt3.wly:1100:9
               </span>
             </span>
           </p>
         </CodexSuggestion>
       </Section>
     </>}
-    {visibleRestSections() > 11 && <>
+    {visibleRestSections() > 12 && <>
       <Pause />
-      <Section id="section-13">
+      <Section id="section-14">
         <CodexSuggestion>
           <p>
             <b>
               <span class="t-3003-c">
                 Exercise possibilities.
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1094:10
+                  ./src/content/bt3/bt3.wly:1106:10
                 </span>
               </span>
             </b>
@@ -2889,7 +2926,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Keep exercises at the end of the bootcamp. Choose a small selection that revisits all three stories: compute a three-dimensional distance; recognize a circle or sphere's center and radius; describe the one-dimensional fixed-distance set; compute a vector's length, including one with negative components. Include a case where changing signs leaves the length unchanged.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1096:9
+                ./src/content/bt3/bt3.wly:1108:9
               </span>
             </span>
           </p>
@@ -2899,7 +2936,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Reserve, if still wanted: a coordinate-based pair of questions on the distance between two vector endpoints and whether two three-dimensional vectors are orthogonal. First expand the endpoint differences explicitly; only then identify that distance as {" "}
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1100:9
+                ./src/content/bt3/bt3.wly:1112:9
               </span>
             </span>
             <NoBreak>
@@ -2909,14 +2946,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./src/content/bt3/bt3.wly:1100:270
+                  ./src/content/bt3/bt3.wly:1112:270
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} A right-angle test can use the three lengths and the Pythagorean theorem. This is not part of the three-pass core, and should not require an unexplained norm identity or introduce the dot product in passing.
               <span class="t-3003">
-                ./src/content/bt3/bt3.wly:1100:270
+                ./src/content/bt3/bt3.wly:1112:270
               </span>
             </span>
           </p>
