@@ -1,3 +1,7 @@
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 20 20'>
-    <circle style='fill:#3f3fff;stroke:none;stroke-width:1' cx='10' cy='10' r='9.5'/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" role="img">
+    <title>Particle 4</title>
+    <desc>
+        Blue disk.
+    </desc>
+    <circle cx="10" cy="10" r="9.5" fill="#3f3fff"/>
 </svg>

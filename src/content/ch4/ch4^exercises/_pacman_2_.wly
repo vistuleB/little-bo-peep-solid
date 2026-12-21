@@ -290,7 +290,7 @@
         some small amount:
 
         |> Image
-            src=images/svg_ch4_pacman2_frankenstein_back_out_purple.svg
+            src=images/svg_ch4_pacman2_frankenstein_left_and_right_again_purple.svg
 
         At this point—and in particular at
         $t = 34\te{s}$—Pacman is between a moment

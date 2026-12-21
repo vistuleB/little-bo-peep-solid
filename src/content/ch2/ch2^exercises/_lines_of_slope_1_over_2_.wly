@@ -36,16 +36,6 @@
                 src=images/c2_slope_p_minus_one_over_p.svg
                 class=relative w-fit
 
-                !! |> ImageRight
-                !!     src=images/c2_slope_p_minus_one_over_p_cloud_right.svg
-                !!     offset-y=28%
-                !!     offset-x=-5%
-
-                !! |> ImageLeft
-                !!     src=images/c2_slope_p_minus_one_over_p_cloud_left.svg
-                !!     offset-x=-18%
-                !!     offset-y=44%
-
             |> StarDivider
 
         !! (If the axes are oriented the usual way then
