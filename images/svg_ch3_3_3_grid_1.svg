@@ -1,41 +1,17 @@
-<svg viewBox="-0.5 -0.5 4 4"
-     xmlns='http://www.w3.org/2000/svg'
-     xmlns:xlink='http://www.w3.org/1999/xlink'
-     preserveAspectRatio='none'
-     xmlns:inkscape='http://www.inkscape.org/namespaces/inkscape'
-     xmlns:sodipodi='http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd'
-     width='24'
-     height='24'
-     >
-    <sodipodi:namedview inkscape:window-width='1415' inkscape:window-height='905' inkscape:zoom='1'/>
-    <style>
-        .grid {
-            stroke-width: 0.1;
-            stroke: #9e9ed1;
-            stroke-linecap: square;
-        }
-        .circle-stroke {
-            stroke: red;
-            stroke-width: 0.2;
-        }
-        .red-line {
-            stroke: red;
-            stroke-width: 0.2;
-        }
-    </style>
-    <g transform="translate(0,0)">
-        <g class="grid">
-            <line x1="0" y1="0" x2="3" y2="0"></line>
-            <line x1="0" y1="1" x2="3" y2="1"></line>
-            <line x1="0" y1="2" x2="3" y2="2"></line>
-            <line x1="0" y1="3" x2="3" y2="3"></line>
-            <line x1="0" y1="0" x2="0" y2="3"></line>
-            <line x1="1" y1="0" x2="1" y2="3"></line>
-            <line x1="2" y1="0" x2="2" y2="3"></line>
-            <line x1="3" y1="0" x2="3" y2="3"></line>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="24" height="24" viewBox="0 0 24 24" role="img" preserveAspectRatio="none">
+    <title>Three across and one up</title>
+    <desc>
+        On a three by three grid, a red segment starts at the filled lower left corner and ends at an open circle one square up the right edge.
+    </desc>
+    <sodipodi:namedview inkscape:window-width="1415" inkscape:window-height="905" inkscape:zoom="1" inkscape:current-layer="grid"/>
+    <g id="grid" inkscape:groupmode="layer" inkscape:label="Grid">
+        <path d="M3 3H21M3 9H21M3 15H21M3 21H21M3 3V21M9 3V21M15 3V21M21 3V21" stroke="#9e9ed1" stroke-width=".6" stroke-linecap="square"/>
+    </g>
+    <g id="rise-over-run" inkscape:groupmode="layer" inkscape:label="Rise over run">
+        <g stroke="red" stroke-width="1.2">
+            <circle cx="3" cy="21" r="2.1" fill="red"/>
+            <line x1="3" y1="21" x2="19.2" y2="15.6"/>
+            <circle cx="21" cy="15" r="2.1" fill="none"/>
         </g>
-        <circle cx="0" cy="3" r="0.35" fill="red" class="circle-stroke"></circle>
-        <line x1="0" y1="3" x2="2.7" y2="2.1" class="red-line"></line>
-        <circle cx="3" cy="2" r="0.35" fill="none" class="circle-stroke"></circle>
     </g>
 </svg>
