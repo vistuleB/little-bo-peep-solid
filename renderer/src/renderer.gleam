@@ -458,16 +458,16 @@ pub const clean_option = "--clean"
 pub const author_mode_option = "--local"
 
 pub fn render(arguments: ds.ParsedCLIArguments) -> Nil {
-  let place =
-    place.resolve(dict.has_key(arguments.user_args, author_mode_option))
+  let include_tooltips = dict.has_key(arguments.user_args, author_mode_option)
+  let place = place.resolve(include_tooltips)
   let exports_dict = ei.lbp_exports_dictionary()
   let imports_lookup = ei.imports_lookup_dictionary_from_exports(exports_dict)
   let only = arguments.only_key_vals != [] || arguments.only_paths != []
-  let output_dir = "../src"
+  let output_dir = "../reader/src"
 
   let parameters =
     ds.RendererParameters(
-      input_dir: "../src/content",
+      input_dir: "../content",
       output_dir: output_dir,
       prettifier_behavior: ds.PrettifierOff,
     )
@@ -497,7 +497,7 @@ pub fn render(arguments: ds.ParsedCLIArguments) -> Nil {
       pipeline: our_pipeline(
         only,
         dict.has_key(arguments.user_args, clean_option),
-        place == "LOCAL",
+        include_tooltips,
         place == "EDITOR_SERVER",
       ),
       splitter: our_splitter,

@@ -1,8 +1,8 @@
 services:
   - type: web
     name: little-bo-peep-solid
-    buildCommand: "npm install && npm run build"
-    startCommand: "node .output/server/index.mjs"
+    buildCommand: "npm ci --prefix reader --include=dev && npm --prefix reader run build"
+    startCommand: "node reader/.output/server/index.mjs"
     runtime: node
     plan: free
     envVars:

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="482" height="145" viewBox="0 0 482 145" role="img" aria-labelledby="title" aria-describedby="description">
+    <title id="title">Opening up the angle</title>
+    <desc id="description">The black sides keep their lengths. As the angle between them opens through a right angle the opposite red side gets longer.</desc>
+    <defs>
+        <path id="TEX-I-1D703" d="M35 200Q35 302 74 415T180 610T319 704Q320 704 327 704T339 705Q393 701 423 656Q462 596 462 495Q462 380 417 261T302 66T168 -10H161Q125 -10 99 10T60 63T41 130T35 200ZM383 566Q383 668 330 668Q294 668 260 623T204 521T170 421T157 371Q206 370 254 370L351 371Q352 372 359 404T375 484T383 566ZM113 132Q113 26 166 26Q181 26 198 36T239 74T287 161T335 307L340 324H145Q145 321 136 286T120 208T113 132Z"/>
+        <path id="TEX-I-1D44E" d="M33 157Q33 258 109 349T280 441Q331 441 370 392Q386 422 416 422Q429 422 439 414T449 394Q449 381 412 234T374 68Q374 43 381 35T402 26Q411 27 422 35Q443 55 463 131Q469 151 473 152Q475 153 483 153H487Q506 153 506 144Q506 138 501 117T481 63T449 13Q436 0 417 -8Q409 -10 393 -10Q359 -10 336 5T306 36L300 51Q299 52 296 50Q294 48 292 46Q233 -10 172 -10Q117 -10 75 30T33 157ZM351 328Q351 334 346 350T323 385T277 405Q242 405 210 374T160 293Q131 214 119 129Q119 126 119 118T118 106Q118 61 136 44T179 26Q217 26 254 59T298 110Q300 114 325 217T351 328Z"/>
+        <path id="TEX-I-1D44F" d="M73 647Q73 657 77 670T89 683Q90 683 161 688T234 694Q246 694 246 685T212 542Q204 508 195 472T180 418L176 399Q176 396 182 402Q231 442 283 442Q345 442 383 396T422 280Q422 169 343 79T173 -11Q123 -11 82 27T40 150V159Q40 180 48 217T97 414Q147 611 147 623T109 637Q104 637 101 637H96Q86 637 83 637T76 640T73 647ZM336 325V331Q336 405 275 405Q258 405 240 397T207 376T181 352T163 330L157 322L136 236Q114 150 114 114Q114 66 138 42Q154 26 178 26Q211 26 245 58Q270 81 285 114T318 219Q336 291 336 325Z"/>
+        <path id="TEX-I-1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z"/>
+    </defs>
+    <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
+        <path d="M 78.55 45.86 L 19 112 L 123 112" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 78.55 45.86 L 123 112" fill="none" stroke="#ef1616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 40 112 A 21 21 0 0 0 33.05 96.39" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 156 23 L 156 112 L 260 112" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 156 23 L 260 112" fill="none" stroke="#ef1616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 169 112 L 169 99 L 156 99" fill="none" stroke="#111" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 307.21 41.87 L 362 112 L 466 112" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 307.21 41.87 L 466 112" fill="none" stroke="#ef1616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 383 112 A 21 21 0 0 0 349.07 95.45" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
+        <g inkscape:label="\theta" fill="#111" stroke="none" transform="translate(43.57 104.95) scale(0.016 -0.016)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D703" xlink:href="#TEX-I-1D703"></use></g></g></g>
+        <g inkscape:label="a" fill="#111" stroke="none" transform="translate(65.97 131.09) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44E" xlink:href="#TEX-I-1D44E"></use></g></g></g>
+        <g inkscape:label="b" fill="#111" stroke="none" transform="translate(29.7 87.42) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44F" xlink:href="#TEX-I-1D44F"></use></g></g></g>
+        <g inkscape:label="c" fill="#ef1616" stroke="none" transform="translate(103.88 69.81) scale(0.018 -0.018)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D450" xlink:href="#TEX-I-1D450"></use></g></g></g>
+        <g inkscape:label="\theta" fill="#111" stroke="none" transform="translate(174.17 95.64) scale(0.016 -0.016)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D703" xlink:href="#TEX-I-1D703"></use></g></g></g>
+        <g inkscape:label="a" fill="#111" stroke="none" transform="translate(202.97 131.09) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44E" xlink:href="#TEX-I-1D44E"></use></g></g></g>
+        <g inkscape:label="b" fill="#111" stroke="none" transform="translate(136.92 75.99) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44F" xlink:href="#TEX-I-1D44F"></use></g></g></g>
+        <g inkscape:label="c" fill="#ef1616" stroke="none" transform="translate(211.1 58.38) scale(0.018 -0.018)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D450" xlink:href="#TEX-I-1D450"></use></g></g></g>
+        <g inkscape:label="\theta" fill="#111" stroke="none" transform="translate(371.84 89.7) scale(0.016 -0.016)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D703" xlink:href="#TEX-I-1D703"></use></g></g></g>
+        <g inkscape:label="a" fill="#111" stroke="none" transform="translate(408.97 131.09) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44E" xlink:href="#TEX-I-1D44E"></use></g></g></g>
+        <g inkscape:label="b" fill="#111" stroke="none" transform="translate(315.53 85.42) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D44F" xlink:href="#TEX-I-1D44F"></use></g></g></g>
+        <g inkscape:label="c" fill="#ef1616" stroke="none" transform="translate(389.71 67.81) scale(0.018 -0.018)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D450" xlink:href="#TEX-I-1D450"></use></g></g></g>
+    </g>
+</svg>

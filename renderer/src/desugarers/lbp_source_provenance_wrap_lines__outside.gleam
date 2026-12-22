@@ -5,8 +5,7 @@ import vxml.{type Line, type VXML, Attr, Line, T, V}
 import vxml/blame as bl
 import vxml_pipeline/authoring
 import vxml_pipeline/core.{
-  type Desugarer, type DesugarerTransform, type DesugaringError,
-  type TrafficLight, Continue, GoBack,
+  type Desugarer, type DesugarerTransform, type TrafficLight, Continue, GoBack,
 }
 import vxml_pipeline/nodemaps_2_transform as n2t
 import vxml_pipeline/testing
@@ -24,7 +23,7 @@ pub fn constructor(param: Param, outside: List(String)) -> Desugarer {
     name: name,
     param: param,
     outside: outside,
-    prepare: param_to_inner_param(_, outside),
+    prepare: Ok,
     transform: inner_param_to_transform,
   )
 }
@@ -33,35 +32,21 @@ pub fn constructor(param: Param, outside: List(String)) -> Desugarer {
 type Param =
   String
 
-type InnerParam =
-  #(String, List(String))
-
-fn param_to_inner_param(
-  param: Param,
-  outside: List(String),
-) -> Result(InnerParam, DesugaringError) {
-  Ok(#(param, outside))
-}
-
 fn inner_param_to_transform(
-  inner: InnerParam,
+  prefix: String,
   outside: List(String),
 ) -> DesugarerTransform {
-  let nodemap: n2t.EarlyReturnOneToManyNoErrorNodemap = nodemap(_, inner)
+  let nodemap: n2t.EarlyReturnOneToManyNoErrorNodemap = nodemap(_, prefix)
   nodemap
   |> n2t.early_return_one_to_many_no_error_nodemap_2_desugarer_transform_outside(
     outside,
   )
 }
 
-fn nodemap(vxml: VXML, inner: InnerParam) -> #(List(VXML), TrafficLight) {
+fn nodemap(vxml: VXML, prefix: String) -> #(List(VXML), TrafficLight) {
   case vxml {
-    V(_, "OuterP", _, children) -> {
-      let #(_, children) = edit_first_t_descendant(children, inner)
-      #([V(..vxml, children: children)], GoBack)
-    }
     T(_, lines) -> #(
-      case edit_lines(lines, inner) {
+      case edit_lines(lines, prefix) {
         #(True, vxmls) -> vxmls
         _ -> [vxml]
       },
@@ -100,23 +85,21 @@ fn wrap_with_tooltip(location: String, content: VXML) -> VXML {
   ])
 }
 
-fn line_to_tooltip_span(line: Line, inner: InnerParam) -> #(Bool, VXML) {
+fn line_to_tooltip_span(line: Line, prefix: String) -> #(Bool, VXML) {
   let t = T(line.blame, [Line(line.blame, line.content)])
   use <- on.eager_true_false(line.content == "", #(False, t))
-  use location <- on.eager_error_ok(get_location(line.blame, inner.0), #(
+  use location <- on.eager_error_ok(get_location(line.blame, prefix), #(
     False,
     t,
   ))
   #(True, wrap_with_tooltip(location, t))
 }
 
-fn edit_lines(lines: List(Line), inner: InnerParam) -> #(Bool, List(VXML)) {
+fn edit_lines(lines: List(Line), prefix: String) -> #(Bool, List(VXML)) {
   let #(acc, vxmls) =
     list.map_fold(lines, False, fn(acc, line) {
-      case acc {
-        False -> line_to_tooltip_span(line, inner)
-        True -> #(True, T(line.blame, [Line(line.blame, line.content)]))
-      }
+      let #(wrapped, node) = line_to_tooltip_span(line, prefix)
+      #(acc || wrapped, node)
     })
   case acc {
     True -> #(
@@ -126,42 +109,6 @@ fn edit_lines(lines: List(Line), inner: InnerParam) -> #(Bool, List(VXML)) {
         |> list.intersperse(newline_t),
     )
     False -> #(False, [])
-  }
-}
-
-fn edit_first_t_descendant(
-  children: List(VXML),
-  inner: InnerParam,
-) -> #(Bool, List(VXML)) {
-  case children {
-    [] -> #(False, [])
-    [T(..) as first, ..rest] -> {
-      let #(z, replacements) = edit_lines(first.lines, inner)
-      case z {
-        True -> #(True, list.append(replacements, rest))
-        False -> {
-          let #(z, q) = edit_first_t_descendant(rest, inner)
-          #(z, [first, ..q])
-        }
-      }
-    }
-    [V(_, tag, _, children) as first, ..rest] -> {
-      case list.contains(inner.1, tag) {
-        True -> {
-          let #(z, q) = edit_first_t_descendant(rest, inner)
-          #(z, [first, ..q])
-        }
-        False -> {
-          case edit_first_t_descendant(children, inner) {
-            #(True, stuff) -> #(True, [V(..first, children: stuff), ..rest])
-            #(False, _) -> {
-              let #(z, q) = edit_first_t_descendant(rest, inner)
-              #(z, [first, ..q])
-            }
-          }
-        }
-      }
-    }
   }
 }
 
@@ -179,16 +126,19 @@ fn assertive_tests_data() -> List(testing.AssertiveTestDataWithOutside(Param)) {
       param: "../path/to/content/",
       outside: ["TOC"],
       source: "
-                <> ArticleTitle
+                <> OuterP
                   <>
                     'some text'
                     'more text'
                   <> i
                     <>
                       'more text'
+                  <> TOC
+                    <>
+                      'excluded'
                 ",
       expected: "
-                <> ArticleTitle
+                <> OuterP
                   <> span
                     class=t-3003-c
                     <>
@@ -200,8 +150,14 @@ fn assertive_tests_data() -> List(testing.AssertiveTestDataWithOutside(Param)) {
                   <>
                     ''
                     ''
-                  <>
-                    'more text'
+                  <> span
+                    class=t-3003-c
+                    <>
+                      'more text'
+                    <> span
+                      class=t-3003
+                      <>
+                        '../path/to/content/tst.source:4:5'
                   <> i
                     <> span
                       class=t-3003-c
@@ -211,6 +167,9 @@ fn assertive_tests_data() -> List(testing.AssertiveTestDataWithOutside(Param)) {
                         class=t-3003
                         <>
                           '../path/to/content/tst.source:7:7'
+                  <> TOC
+                    <>
+                      'excluded'
                 ",
     ),
   ]

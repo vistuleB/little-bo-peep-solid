@@ -4,7 +4,7 @@ set -eu
 
 cd "$(dirname "$0")"
 
-for source in public/tmp-images/*; do
+for source in reader/public/tmp-images/*; do
   [ -e "$source" ] || continue
 
   destination="images/${source##*/}"
@@ -14,10 +14,10 @@ for source in public/tmp-images/*; do
   fi
 done
 
-find src/content -type f -name '*.wly' \
+find content -type f -name '*.wly' \
   -exec perl -pi -e 's/src=tmp-images/src=images/g' {} +
 
-for source in public/tmp-images/*; do
+for source in reader/public/tmp-images/*; do
   [ -e "$source" ] || continue
   mv "$source" images/
 done

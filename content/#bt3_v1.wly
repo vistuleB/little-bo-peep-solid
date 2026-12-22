@@ -1,0 +1,1782 @@
+|> Section
+    handle=_bt3_start_
+
+    *Right triangles.*
+    A
+
+    __right triangle__
+
+    is a triangle in which one of the angles is
+    $90^\circ$. These are right triangles:
+
+    |> Image
+        src=tmp-images/ABC_right_triangle.svg
+
+    There is also the question of 
+    whether a completely flattened triangle is
+    a right triangle, or not:
+
+    |> Image
+        src=tmp-images/ABC_flattened.svg
+
+    The answer is that this is
+
+    _|NOT|_
+
+    a right triangle(nor the “point triangle” 
+    with $\A = \B = \C$, for that matter) because angles at $\A = \B$ are not 
+    defined. In fact, as the right angle
+    of a right triangle, or any other
+    angle, needs two sides of length $>0$ 
+    on either side to be well-defined, like so...
+    |> Image
+        src=tmp-images/ABC_flattened.svg
+    ...one can deduce that
+
+    __all three sides__
+
+    of a right triangle have nonzero length,
+    and that
+
+    __all three angles__
+
+    of a right triangle are (well-defined, and)
+    nonzero, as well. This also implies that there is
+
+    _|ONLY ONE|_
+
+    right angle in any right triangle, 
+    with the other two angles being $<90°$,
+    or at least Euclideanly. (If we depart from the 
+    Euclidean
+    realm, e.g., do geometry on a sphere, it is
+    easy to come up with triangles
+    that have more than one $90^\circ$ angle,
+    such as this one
+    here:
+
+    |> Image
+        src=tmp-images/spherical_3_90.svg
+
+    But non-Euclidean geometry is 
+    off-topic at the moment.)
+    !! not our topic here.)
+
+    The second point to know about right triangles
+    is that the “two other” angles 
+    (that are not the right angle) sum to $90^\circ$,
+    because all three angles must sum to $180^\circ$
+    together. 
+    
+    !! For example, 
+    !! if one of these angles is $70^\circ$,
+    !! the other is $20^\circ = 90^\circ - 70^\circ$:
+    !! the angles could be $90^\circ$, $70^\circ$
+    !! and $20^\circ = 90^\circ - 70^\circ$:
+
+    !! |> Image
+    !!     src=tmp-images/spherical_3_90.svg
+
+    !! Or $90^\circ$, $71^\circ$, and $19^\circ = 90^\circ - 71^\circ$:
+    !! Or if it's $71^\circ$, the third is $19^\circ = 90^\circ - 71^\circ$:
+    !! Or $71^\circ$ pairs with $19^\circ = 90^\circ - 71^\circ$:
+
+    !! |> Image
+    !!     src=tmp-images/spherical_3_90.svg
+
+    !! (Etc.)
+
+    |> Pause
+    _Vocabulary #1._ The “non-right angles” of a right
+    triangle are called the _acute angles_ of the
+    triangle, because “acute” means “less than $90^\circ$”.
+    (Which they are.)
+
+    !! |> Pause
+    !! _Vocabulary #1._ Two angles that sum to $90^\circ$
+    !! are called _complementary_. The two non-right angles
+    !! of a right triangle are therefore complementary!
+
+    |> Pause
+    _Vocabulary #2._ Two angles that sum to $90^\circ$
+    are called _complementary_. The two acute angles of 
+    a right triangle are therefore _complementary_!!
+
+    !! |> Pause
+    !! _Vocabulary #3._ Two angles that sum to $180^\circ$
+    !! are called _supplementary_. 
+
+    !! |> Section
+    !! |> Pause
+
+    !! (Nb: If you have to choose between
+    !! remembering  
+
+    !! __complementary__
+
+    !! and
+
+    !! __supplementary__
+
+    !! then remember
+    
+    !! __complementary__
+    
+    !! and the associated
+    !! fact about the non-right angles of a right triangle.)
+
+    !! |> Example
+
+    !!     If one acute angle of a right triangle is $70^\circ$,
+    !!     then the other is $20^\circ = 90^\circ - 70^\circ$: 
+    !!     !! by the complementarity:
+
+    |> Example
+        handle=_theta_triangle_
+
+        !! If one non-right angle of a right triangle is $\theta$,
+        !! the other non-right angle is $90^\circ - \theta$, by complementarity:
+        If an acute angle (i.e., non-right angle) of a
+        right triangle is $\theta$,
+        the other one is $90^\circ - \theta$, by complementarity:
+
+    |> Example
+
+        If we drop a height from the right angle 
+        of the triangle of Example >>_theta_triangle_
+        to the opposite side, one more copy of 
+        “$\theta$” and one more copy of “$90^\circ - \theta$”
+        emerge in the drawing, by complementarity inside 
+        the two sub-right-triangles:
+
+        |> Pause
+
+        (In particular, the two sub-triangles are
+        similar to the original triangle, just at a
+        smaller scale: but this, we already know from
+        the fact that the height lands at $90^\circ$,
+        at which point two equal angles—and therefore,
+        the third—are locked into place.)
+
+    !! |> StarDivider
+
+|> Section
+
+    *“Hypotenuse” and “legs”.*
+    The side opposite the right angle of a
+    right triangle is called the _hypotenuse_.
+    It is the longest one. We refer to the
+    two other sides as _legs_:
+
+
+|> Section
+    *The insight.* Label the two legs of a 
+    right triangle as $a$ and $b$, the 
+    hypotenuse as $c$:
+
+    |> Pause
+
+    Obviously, at the back of our minds, we
+    sense that $c$ is uniquely determined (no
+    choice!) once $a$ and $b$ are determined.
+    But what is the formula? (Or is there any
+    “nice” formula at all? Maybe there isn't.)
+
+    The key insight is contained in this diagram:
+
+    |> Pause
+
+    The reason this diagram is a key insight is
+    that $c^2$, the area of this square...
+
+    |> Pause
+
+    ...is determined by these two other areas,
+    given here...
+
+    |> Pause
+
+    ...that are “$a$, $b$-stuff”: the area of the  
+    full square on the left, call it $\A_1$, is $(a+b)^2$...
+
+    |> Pause
+
+    ...while the area of the four triangles on
+    the right, that we may collectively call $\A_2$,
+    is $4\cdot{1\over 2}ab$...
+
+    |> Pause
+
+    ...so altogether,
+
+    $$
+    c^2 = \A_1 - \A_2 = (a+b)^2 - 4\cdot{1\over 2}ab
+    $$
+
+    or 
+
+    $$
+    c = \sqrt{(a+b)^2 - 4\cdot{1\over 2}ab}
+    $$
+
+    by taking a square root! Though, in reality,
+
+    $$
+    - 4\cdot{1\over 2}ab = -2ab
+    $$
+
+    and
+
+    $$
+    (a+b)^2 = a^2 + b^2 + 2ab
+    $$
+
+    leading to the amazingly simple...
+
+    |> Boxed
+        $$
+        c = \sqrt{a^2 + b^2}
+        $$
+
+    ...or..
+
+    |> Boxed
+        $$
+        \,\,c^2 = a^2 + b^2\,\,\up{1.1}\dn{0.3}
+        $$
+
+    ...after squaring again!!! The latter equation
+    is known as the _Pythagorean theorem_.
+
+    |> Pause
+
+    _Note on dimensions._
+    Note that in
+
+    $$
+    \te{“}c^2 = a^2 + b^2\te{”}
+    $$
+
+    we equate a length squared with a sum of lengths
+    squared—apples to apples, as should be—whereas in
+
+    $$
+    \te{“}c = \sqrt{a^2 + b^2}\te{”}
+    $$
+
+    we equate a length to a square root of sums of
+    lengths squared, which is also “apples to apples”.
+    (The square root of an apple squared is an apple.)
+
+|> Section
+
+    *The flat case.*
+    We spent some energy above
+    ranting against flat triangles being not right
+    triangles. Nonetheless—and as some might say,
+    “by continuity”—they respect the Pythagorean
+    theorem:
+
+    |> Pause
+
+    (If the mark of a right triangle is that it
+    respects the Pythagorean identity, then maybe
+    flat triangles are right triangles after all.)
+    (Actually, a triangle with $\A = \B$ is an
+    !! flat triangle is an
+
+    __orthogonal triangle__
+
+    !! which is an inside joke you needn't worry about.)
+    !! (It's hilarious, though, trust us.)
+    which is a small inside joke of kinds.)
+
+    |> Example
+
+        The hypotenuse of a right triangle with two
+        legs of length $1$ is $\sqrt{2}$:
+        !! If the two legs of a right triangle
+        !! are $1$, the third side 
+
+    !! |> Example
+
+    !!     The hypotenuse of a right triangle with two
+    !!     legs of length $3$ is $3\sqrt{2}$:
+
+    !! |> Example
+
+    !!     The hypotenuse of a right triangle with two
+    !!     legs of length $100$ is $100\sqrt{2}$:
+
+    |> Example
+
+        The hypotenuse of a right triangle with a
+        leg of length $1$ and a leg of length $2$
+        is $\sqrt{1^2 + 2^2} = \sqrt{5}$:
+
+|> Section
+
+    *Solving for a leg.*
+    The fundamental equation 
+
+    $$
+    !! c^2 = a^2 + b^2
+    a^2 + b^2 = c^2
+    $$
+
+    implies:
+
+    |> Boxed
+        $$
+        a^2 = c^2 - b^2
+        $$
+
+    |> Boxed
+        style=margin-top:0em
+        $$
+        b^2 = c^2 - a^2
+        $$
+    
+    !! can be rearranged to solve for either $a$ or
+    !! $b$, for example $a$:
+    Or:
+
+    |> Boxed
+        $$
+        a = \sqrt{c^2 - b^2}
+        $$
+
+    |> Boxed
+        style=margin-top:0em
+        $$
+        b = \sqrt{c^2 - a^2}
+        $$
+
+    Or:
+
+    |> Boxed
+        $$
+        \te{LEG1} = \sqrt{\te{HYPOTENUSE}^2 - \te{LEG2}^2}
+        $$
+
+    !! Or:
+
+    |> Boxed
+        style=margin-top:0em
+        $$
+        \te{LEG2} = \sqrt{\te{HYPOTENUSE}^2 - \te{LEG1}^2}
+        $$
+
+    !! It doesn't matter which is “leg1”, which is “leg2”.
+    !! ...while rearranging.
+    ...that are symmetric equations, it doesn't matter
+    which is “leg1”, which is “leg2”.
+
+    !! Thus, the Pythagorean theorem can also be used to 
+    !! compute a leg, knowing the hypotenuse and the other
+    !! leg.
+    !! other two sides.
+    !! one of the legs in terms of the hypotenuse 
+    !! and the other leg.
+
+    |> Example
+        handle=_ladder_example_
+
+        If a $6$m ladder is leaning against a wall with
+        its base $1$m from the edge of the wall, the ladder
+        reaches a height of
+
+        $$
+        \sqrt{(6\m)^2 - (1\m)^2} = \sqrt{36\m^2 - 1\m^2} = \sqrt{35\m^2} \approx 5.92\m
+        $$
+
+        by using the “$a = \sqrt{c^2-b^2}$” equation, with
+        $b = 1\m$, $c = 6\m$:
+
+        |> Pause
+
+        _Note on units in Example >>_ladder_example_##._
+        Please do pay attention to the fact that
+
+        $$
+        \sqrt{\m^2} = \m
+        $$
+
+        [“square root of meters squared equals meters”] in
+        this example. The answer should be a number of meters,
+        so this checks out.
+        !! , so that “units work out”.
+
+|> Section
+
+    *Distance formula in the plane.*
+    Take arbitrary points $P = (x_1,y_1)$, $Q = (x_2,y_2)$ in
+    the plane:
+    !! draw an orthogonal triangle with $P$ and $Q$ as corners:
+    !! Imagine a right triangle whose corners are
+    !! given by coordinates $(x_1, y_1)$, $(x_2, y_2)$,
+    !! and, say, $(x_1, y_2)$:
+
+    |> Pause
+
+    Use 
+    !! $(x_1, y_1)$, $(x_2, y_2)$ 
+    $P$, $Q$ 
+    as the two corners
+    of an axis-aligned 
+    |> del
+        right
+    \ orthogonal
+    triangle:
+
+    |> Pause
+
+    Then, a few observations: 
+
+    |> Pause
+
+    1. $c = \overline{PQ}$, 
+    were “$\overline{PQ}$” means the distance from
+    $P$ to $Q$
+    !! the hypotenuse of the triangle, is the 
+    !! distance from $(x_1, y_1)$ to $(x_2, y_2)$; we 
+    !! will “$\overline{PQ}$” for this distance, below
+
+    |> Pause
+
+    2. $a^2 = (x_2 - x_1)^2$, regardless of whether
+    $x_1 < x_2$ or not (a minus sign in “$x_2 - x_1$” is washed away
+    by the square)
+
+    |> Pause
+
+    3. $b^2 = (y_2 - y_1)^2$, regardless of whether
+    $y_1 < y_2$ or not (a minus sign in “$y_2 - y_1$” is washed away
+    by the square)
+
+    |> Pause
+
+    Thus
+
+    $$
+    c = \sqrt{a^2 + b^2}
+    $$ 
+
+    becomes 
+
+    $$
+    \overline{PQ} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+    $$ 
+
+    after taking these observations into
+    account, or “the distance from $P$ to $Q$ is 
+    $\sqrt{\textit{...}}$”. We refer to the  square 
+    root
+
+    |> Boxed
+
+        $$
+        \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+        $$
+
+    as the _distance formula_ 
+    for the distance 
+    from a point
+    $(x_1, y_1)$ to a point $(x_2, y_2)$ in the
+    plane. This is also
+
+    __Pythagorean distance__
+
+    or
+
+    __Euclidean distance__
+
+    dependingly.
+        
+|> Section
+
+    *The distance formula in 3 dimensions.*
+    There are two 
+    |> del
+        right
+    \ 
+    |> del
+        orthogonal
+    \ 
+    |> del
+        right
+    \ orthogonal triangles in this drawing:
+    \ 
+    |> Image
+
+    On the one hand,
+
+    $$
+    c^2 = a^2 + b^2
+    $$
+
+    by the red triangle,
+    whose hypotenuse is $c$.
+    On the other hand,
+
+    $$
+    e^2 = c^2 + d^2
+    $$
+
+    by the blue triangle,
+    whose hypotenuse is $e$.
+    !! since $e$ is the hypotenuse of that triangle,
+    !! and $c$ and $d$ are its legs.
+
+    Orrrrrrrr...
+
+    |> Boxed
+        $$
+        e^2 = a^2+b^2+d^2
+        $$
+
+    ...by using $c^2 = a^2+b^2$. (Take “$c^2$” in
+    “$e^2 = c^2 + d^2$” and replace by “$a^2 + b^2$”.)
+  
+    Renaming symbols,
+    
+    |> Boxed
+        $$
+        \overline{PQ}^2 = (x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2
+        $$
+    
+    because $a^2 = (x_2 - x_1)^2$, $\ov{PQ} = e$, etc,
+    or...
+    
+    |> Boxed
+        $$
+        \overline{PQ} = \sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
+        $$
+    
+    ...which is a distance formula for 3 dimensions,
+    a straight analogue of the 2-dimensional
+    formula.
+    
+|> Section
+    
+    !! *The distance formula in $n$ dimensions.*
+    !! *Higher dimensions.*
+
+    !! This time let $P$, $Q$ be points 
+    !! with four coordinates, i.e., points
+    !! in 4D: put
+    
+    !! $$
+    !! \, P = (\Px_1,\, \Px_2,\, \Px_3,\, \Px_4),
+    !! $$
+    
+    !! for some values $\Px_1$, $\Px_2$, $\Px_3$,
+    !! $\Px_4 \in \rr$, and
+    
+    !! $$
+    !! \, Q = (\Qx_1,\,\rt{0.1} \Qx_2,\,\rt{0.1} \Qx_3,\,\rt{0.1} \Qx_4)\,
+    !! $$
+    
+    !! for some other values $\Qx_1$, $\Qx_2$, $\Qx_3$,
+    !! $\Qx_4 \in \rr$. (Well, “other” or not: maybe $\Px_1 = \Qx_1$
+    !! or not, maybe $\Px_2 = \Qx_2$ or not, etc.) (Why did
+    !! we even start talking about this “other” thing?)
+    
+    !! Then, extrapolating from our lower-dimensional
+    !! formulas, 
+    !! !! and without further self-doubt,
+    !! !! appeal to “geometry”,
+    !! we _define_
+
+    !! |> Boxed
+    !!     $$
+    !!     \sqrt{(\Px_1 - \Qx_1)^2 + (\Px_2 - \Qx_2)^2 + (\Px_3 - \Qx_3)^2 + (\Px_4 - \Qx_4)^2}
+    !!     $$
+
+    !! as the distance from $P$ to $Q$, 
+    !! !! in four dimensions,
+    !! without further
+    !! self-doubt or appeal to “geometry”, in
+    !! this case.
+
+    !! !! Well, 
+    !! !! for _some_ appeal to geometry,
+    !! !! take a burgeoning spiral of three right
+    !! !! triangles in the plane, whose outside
+    !! !! legs are $\sqrt{(\Px_1-\Qx_1)^2}$ (also known
+    !! !! as the absolute value of $\Px_1 - \Qx_1$),
+    !! !! $\sqrt{(\Px_2-\Qx_2)^2}$, $\sqrt{(\Px_3-\Qx_3)^2}$, and $\sqrt{(\Px_4-\Qx_4)^2}$:
+    !! !! !! remember that 
+    !! !! !! drawing with the red and
+    !! !! !! blue triangles?
+    !! !! !! Relabel the coordinates as 
+    !! !! !! “$\Qx_1$, $\Qx_2$, $\Qx_3$”, “$\Px_1$, $\Px_2$, $\Px_3$”,
+    !! !! !! and flatten it out so that the
+    !! !! !! two triangles sit in the plane:
+
+    !! !! |> Image
+
+    !! !! !! Relabel the coordinates as
+    !! !! !! “$\Qx_1$, $\Qx_2$, $\Qx_3$”, “$\Px_1$, $\Px_2$, $\Px_3$”,
+    !! !! !! and extend the 
+    !! !! !! stack with a green triangle:
+    !! !! !! (as when computing $\sqrt{a^2+b^2}$)
+    !! !! !! Then, by squaring-and-square-rooting-again,
+    !! !! !! the Pythagorean theorem gives us these sidelengths:
+    !! !! Then, if you square-and-square-root-again,
+    !! !! the Pythagorean theorem gives
+    !! !! $\sqrt{(\Px_1-\Qx_1)^2 + (\Px_2-\Qx_2)^2}$,
+    !! !! $\sqrt{(\Px_1-\Qx_1)^2 + (\Px_2-\Qx_2)^2 + (\Px_3-\Qx_3)^2}$,
+    !! !! and finally
+    !! !! $\sqrt{(\Px_1-\Qx_1)^2 + (\Px_2-\Qx_2)^2 + (\Px_3-\Qx_3)^2 + (\Px_4-\Qx_4)^2}$
+    !! !! for the hypotenuses:
+
+    !! !! |> Image
+
+    !! !! Fold the blue triangle back up into
+    !! !! 3D, the green triangle can stay with it for now:
+    !! !! !! and forget about the green triangle for
+    !! !! !! a second:
+
+    !! !! |> Image
+
+    !! !! Now imagine that just as every
+    !! !! line going parallel to the 3rd axis of 3D is
+    !! !! perpendicular to every line inside the 2D plane,
+    !! !! a phenomenon pictured here...
+
+    !! !! |> Image
+
+    !! !! ...so is a line parallel to the 4th axis of 4D
+    !! !! perpendicular to _any_ direction of 3D—in
+    !! !! particular, if we take the leg of length
+
+    !! !! $$
+    !! !! \sqrt{(\Qx_4-\Px_4)^2}
+    !! !! $$
+
+    !! !! of the green triangle and twist if vertically
+    !! !! straight up into 4D, parallel to the 4th
+    !! !! axis of 4D, that direction is actually
+
+    !! !! __perpendicular__
+
+    !! !! to the hypotenuse of the blue triangle (whether 
+    !! !! your brain likes it or not), 
+    !! !! !! as requisite for
+    !! !! !! for the green triangle to have a right angle 
+    !! !! and keeps the green triangle a right triangle
+    !! !! (again, whether your brain likes it or not), as
+    !! !! required for the lengths of its hypotenuse to be
+    !! !! correctly given by the Pythagorean theorem.
+
+    !! !! !! Imagine that the blue triangle is folded
+    !! !! !! back up into 3D, and that the green
+    !! !! !! triangle is folded into 4D (we cannot see
+    !! !! !! it anymore, except for its left-behind base):
+
+    !! !! !! |> Image
+
+    !! !! !! One has to understand that just as every
+    !! !! !! line going parallel to the 3rd axis of 3D is
+    !! !! !! perpendicular to every line inside the 2D plane,
+    !! !! !! a phenomenon pictured here...
+    !! !! !! !! vertical line ($z$-axis) of 3D is perpendicular
+    !! !! !! !! to every 
+
+    !! !! !! |> Image
+
+    !! !! !! ...so is a line parallel to the 4th axis of 4D
+    !! !! !! perpendicular to _any_ direction of 3D,
+    !! !! !! including, in our case, the hypotenuse of the
+    !! !! !! blue triangle.
+
+    !! !! !! (The point is: if you travel “straight up into
+    !! !! !! 4D” from the tip of the blue triangle, that “straight up” 
+    !! !! !! direction is perpendicular to everything we see
+    !! !! !! in 3D, including that blue hypotenuse.)
+
+    *The distance formula in higher dimensions.*
+    For the $n$-dimensional case, we have
+
+    $$
+    P = (x_1, \ldots, x_n)
+    $$
+
+    for some values $x_1$, ..., $x_n \in \rr$,
+    and
+
+    $$
+    Q = (y_1, \ldots, y_n)
+    $$
+
+    for some other (“other”) values $y_1$, ...,
+    $y_n \in \rr$, and we define
+
+    |> Boxed
+        $$
+        \ov{PQ} = \sqrt{(x_1 - y_1)^2 + \ldots + (x_n - y_n)^2}
+        $$
+
+    as a generalization of the above distance
+    formulas. 
+    !! |> Section
+    !!     *$\Sigma$-notation.*
+    Notation-wise, the last formula is equivalent to
+    !! (The truth is that our proofs for 2D and 3D—the
+    !! Pythagorean Theorem itself—were on shaky grounds,
+    !! by relying )
+    !! We can also write
+
+    !! $$
+    !! \ov{PQ}^2 = \sum_{i=1}^n (x_i - y_i)^2
+    !! $$
+
+    !! and
+
+    $$
+    \te{“}\,\,\ov{PQ} = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}\,\,\,\te{”}
+    $$
+
+    where 
+    
+    $$
+    \te{“}\,\,\sum_{i=1}^n \,\,\,\ldots\,\,\te{”}
+    $$
+    
+    means “the sum from $i = 1$ up to $n$ of ...”.
+
+    |> Pause
+    !! _Vocabulary #4._ 
+    _Terminology._
+    The Greek letter
+
+    $$
+    \Huge \Sigma
+    $$
+
+    and the Greek letter
+
+    $$
+    \Huge \sigma
+    $$
+
+    are both _sigma_, uppercase and lowercase.
+
+    !! (You could say that one is _Sigma_ and the other is
+    !! _sigma_, haha.)
+
+    !! The afore-mentioned notation is known as
+    !! _sigma-notation_.
+    
+    |> Example 
+
+        The 
+        !! $6$-dimensional
+        distance between
+
+        $$
+        P = (0, 0, 0, 1, 1, 0)
+        $$
+
+        and
+
+        $$
+        Q = (0, 1, 1, 1, 1, 1)
+        $$
+
+        in $\rr^6$ is $\sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}$,
+        because three coordinates differ by $\pm 1$ (and $(\pm 1)^2 = 1$),
+        while the remaining three coincide. In full detail:
+
+        $$
+        \ov{PQ} = \sqrt{(0-0)^2 + (0-1)^2 + (0-1)^2 + (1 - 1)^2 + (1 - 1)^2 + (0 - 1)^2} = \sqrt{0^2 + (-1)^2 + (-1)^2 + 0^2 + 0^2 + (-1)^2} = \sqrt{3}.
+        $$
+
+        (This is a _six-dimensional_ distance.)
+
+    !! for $x_1, y_1 \in \rr$; or, since the subscripts “1”
+    !! serve no 
+    
+!! |> Section
+!!     *The squares.* Observe this computation ofthe
+!!     area of a certain square:
+
+!!     |> Image
+!!         src=tmp-images/bt3_tapestry.svg
+
+!!     !! Because the area of the square is $2$, its
+!!     !! sidelength is $\sqrt{2}$.
+!!     !! If we tilt the square at a different angle
+!!     !! we can carry it out again, for a less trivial
+!!     !! instance:
+
+!!     !! The interest of doing the computation this 
+!!     !! roundabout way (as opposed to directly cutting
+!!     !! the square into 4 triangles 
+!!     !! |> InlineImage
+!!     !!     width=1.7em
+!!     !!     style=margin-block:-1em;vertical-align:middle
+!!     !!     src=tmp-images/bt3_tapestry_square_divided.svg
+!!     !! )
+!!     !! is that we can replicate the same subtract-the-corner-triangles
+!!     !! approach for a differently tilted square:
+
+!!     We could have cut up the square directly 
+!!     into four triangles of area $1/2$ 
+!!     |> NoBreak
+!!         (
+!!         |> InlineImage
+!!             width=1.7em
+!!             style=margin-block:-1em;vertical-align:middle
+!!             src=tmp-images/bt3_tapestry_square_divided.svg
+!!         )
+!!     \ but the interest of the above 
+!!     !! subtract-the-corner-triangles 
+!!     approach is that it
+!!     generalizes to a tilted square:
+
+!!     |> Image
+!!         src=tmp-images/bt3_tapestry2.svg
+
+!!     (Different square, different area—naturally!)
+!!     Or keeping the triangle legs as arbitrary variables
+!!     $a$ and $b$, which gives us a “general formula” for the
+!!     area:
+
+|> Section
+    *The distance formula in 1 dimension.*
+    !! The case $n = 1$ of the $n$-dimensional distance
+    !! formula corresponds to measuring distance on a
+    !! line. To keep the same notation
+    !! as in the general case let $P = x_1$, $Q = y_1$:
+    The case $n = 1$ of the $n$-dimensional
+    distance formula can be double-checked. 
+    In this
+    case, $P = x_1$, $Q = y_1$ are just two points on the real line:
+
+    !! The case $n = 1$ of the $n$-dimensional distance
+    !! formula deserves mention. In this case we are 
+    !! corresponds to
+    !! measuring the distance
+    !! between two points on a line—to keep the same notation
+    !! as above, let $P = x_1$, $Q = y_1$:
+
+    |> Image
+
+    The formula for the distance between the
+    two single-coordinate points is
+
+    $$
+    \ov{PQ} = \sqrt{(x_1 - y_1)^2}
+    $$
+
+
+    !! which is actually a complicated way of writing
+    but note that
+    !! (or, more generally
+    
+    !! |> Boxed
+    !!     $$
+    !!     \sqrt{a^2} = |a|
+    !!     $$
+
+    !! for any $a \in \rr$),
+
+    $$
+    \sqrt{(x_1 - y_1)^2} = |x_1 - y_1|
+    !! \ov{PQ} = |x_1 - y_1|
+    !! \sqrt{z^2} = |z|
+    $$
+
+    because when you square something and take the
+    square root of that, what comes out is the
+    absolute value of that something, 
+    so the distance formula is actually
+    saying that
+
+    $$
+    \ov{PQ} = |x_1 - y_1|
+    $$
+
+    i.e., that the distance between two points on a
+    line is the absolute value of their difference.
+    (This matches our existing
+    notion of “distance” on the real line from before 
+    Pythagoras, and we can therefore declare that the
+    $n$-dimensional distance formula “didn't screw up”
+    for $n = 1$.)
+
+|> Section
+    *Circle equations.*
+    In human terms, 
+    the points $(x, y) \in \rr^2$ such that
+    
+    $$
+    \sqrt{(x-16)^2 + (y-4)^2} = 11
+    $$
+    
+    form a circle of radius $11$ centered
+    at $(16, 4)$: if you draw a red dot for each
+    such point, you get...
+    
+    |> Image
+        
+    ...this figure. The reason is that the
+    square root
+    
+    $$
+    \sqrt{(x-16)^2 + (y-4)^2}
+    $$
+    
+    is
+    
+    __the distance from $(x,y)$ to $(16,4)$__
+    
+    and those points at distance $11$ form
+    a circle.
+        
+    Equivalently—⚠️⚠️⚠️—the 
+    the same circle can be written...
+    
+    $$
+    (x-16)^2 + (y-4)^2 = 121
+    $$
+    
+    ...by squaring both sides!! (And this time 
+    it should be read
+    “the distance _squared_ from $(x,y)$
+    to $(16,4)$ is $121$” not “the distance
+    from $(x,y)$ to $(16,4)$ is $11$”.)
+    
+|> Section
+    *Symmetry of the circle equation.*
+    If you look again at the circle
+    equation, you'll notice that it
+    doesn't matter if $x$ greater than
+    $16$ by some amount, or less than
+    $16$ by the same amount, because
+    after we square it, the minus
+    sign will disappear:
+    
+    $$
+    !! \underbrace{(x-16)^2}_{x=17\,\,\leftrightarrow\\x=15\,\,\te{🤷‍♀️}} + \,(y-4)^2 = 121
+    \underbrace{(x-16)^2}_{\te{🤷‍♀️}} + \,(y-4)^2 = 121
+    !! (x-16)^2 + (y-4)^2 = 121
+    $$
+    
+    Likewise, it doesn't matter if $y$
+    is above or below $4$ by a given amount.
+    This tells you that the graph of the
+    solution of the equation is
+    
+    __horizontally symmetric about $x = 16$__
+    
+    and
+    
+    __vertically symmetric about $y = 4$__
+    
+    so that for example, if all someone
+    showed us of the graph was this one quadrant,
+    while keeping the others hidden...
+    
+    |> Image
+        
+    ...we would know that the full graph looks like so...
+    
+    |> Image
+        
+    ...by symmetry. Though, in reality, we know the
+    graph is a circle.
+    !! —but that is consistent with this
+    !! knowledge too!
+    
+|> Section
+    
+    *The unit circle.*
+    Since $1^2 = 1$ and $(x-0)^2 = x^2$,
+    $(y-0)^2 = y^2$,
+    
+    $$
+    x^2 + y^2 = 1
+    $$
+    
+    is the equation of a circle of
+    radius $1$ centered at $(0, 0)$
+    in $\rr^2$, also known as the _unit
+    circle_.
+
+    Solving for $y$ in terms of $x$,
+    or for $x$ in terms of $y$, we find
+    
+    $$
+    y = \pm \sqrt{1-x^2}
+    $$
+    and
+    $$
+    x = \pm \sqrt{1-y^2}
+    $$
+        
+    where each sign corresponds to a
+    possible half of the circle.
+    Specifically,
+    
+    $$
+    y = \sqrt{1-x^2}
+    $$
+    
+    is the 
+    equation of the
+    top half of the unit circle,
+    
+    $$
+    y = -\sqrt{1-x^2}
+    $$
+    
+    is the
+    equation of the bottom half of the unit circle,
+    
+    $$
+    x = \sqrt{1-y^2}
+    $$
+    
+    is the
+    equation of the right half of the unit circle, and
+    
+    $$
+    x = -\sqrt{1-y^2}
+    $$
+    
+    is the
+    equation of the left half of the unit circle.
+    
+|> Section
+    *The sphere equation.*
+    The distance in between a point $A=(a_1,a_2,a_3)$ and a point 
+    $B=(b_1,b_2,b_3)$ is: 
+    $$\sqrt{(a_1-b_1)^2 + (a_2-b_2)^2 + (a_3-b_3)^2}.$$
+    
+    Since a sphere is the set of points at some fixed distance (its radius)
+    from one point (its centre) in 3 dimensional space, its equation is:
+    
+    $$(c_1-x)^2 + (c_2-y)^2 + (c_3-z)^2 = r^2.$$
+    
+    Where $C = (c_1,c_2,c_3)$ is the centre, $r$ is the radius and 
+    $P=(x,y,z)$ is a point of the circle.
+    If we try to solve for x we get $(c_1-x)^2 = r^2 - (c_2-y)^2 - (c_3-z)^2$, 
+    which implies $a-x = \pm \sqrt{r^2 - (c_2-y)^2 - (c_3-z)^2}$, thus we get:
+    
+    $$x = a \mp \sqrt{r^2 - (c_2-y)^2 - (c_3-z)^2}.$$
+    
+    It can also similarly be solved for y or for z.
+    As in the case of the circle, the plus sign is one half (the front half) of the 
+    sphere and the minus sign is the other half (the back). Also like in two 
+    dimensions, one interesting case is the unit sphere, where the centre is in  
+    $(0,0,0)$ and the radius is one. It's equation looks quite similar to the unit circle's
+    equation:
+    
+    $$ x^2 + y^2 + z^2 = 1.$$
+    
+|> Section
+    *The n-dimensional circle equation.*
+    For the same reasons as in two or three dimensions, the equation for an 
+    $n$-dimensional circle is:
+    
+    $$(c_1-p_1)^2 + (c_2-p_2)^2 + ... + (c_n-p_n)^2 = \sum_{i=1}^{n}(c_i-p_i)^2 = r^2.$$
+    
+    Where $C = (c_1,c_2,...,c_n)$ is the centre, $r$ is the radius and 
+    $P=(p_1,p_2,...,p_n)$ is a point of the circle.
+    By the same logic as in the case of the sphere, if one solves for $p_k$ one gets:
+    
+    $$p_k = c_k \mp \sqrt{r^2 - \sum_{i=1,\,i\not=k}^{n}(c_i-p_i)^2}.$$
+    
+    Like in two and three dimensions, the most noteworthy case is the $n$-dimensional 
+    unit circle:
+    
+    $$p_1^2 + p_2^2 + ... + p_n^2 = \sum_{i=1}^{n}p_i^2 = 1$$
+    
+|> Section
+    *Vectors.*
+    A vector is an arrow in space, usually written $a$
+    
+    
+    
+!! |> Section
+!!     !! *The equation of a circle.
+!!     *Circle equations.
+!!     In human terms,
+    
+!!     $$
+!!     \sqrt{(x-16)^2 + (y-4)^2} = 11
+!!     $$
+    
+!!     is the equation of a circle of
+!!     radius 11 and center $(16, 4)$.
+!!     More generally,
+    
+!!     $$
+!!     \sqrt{(x-a)^2 + (y-b)^2} = r
+!!     $$
+    
+!!     is the equation of a circle of
+!!     radius $r$ and center $(a,b)$.
+!!     Though some people prefer to write
+!!     it
+    
+!!     $$
+!!     (x-a)^2 + (y-b)^2 = r^2
+!!     $$
+    
+!!     which is equivalent, by squaring,
+!!     because both $r$ and $(x-a)^2 + (y-b)^2$
+!!     are nonnegative. (Well, we said it now:
+!!     $r$ is nonnegative.)
+!!     |> Example
+        
+!!         A point $(x, y)$ satisfies
+        
+!!         $$
+!!         (x-1.1)^2 + (y+1.3)^2 = 0.0001
+!!         $$
+        
+!!         if and only if $(x, y)$ lies
+!!         on the circle of radius $0.01$
+!!         centered at $(1.1, -1.3)$, because:
+!!         $0.0001 = 0.01^2$, and: $y+1.3 = y-(-1.3)$!
+        
+
+        
+!!     !! |> Example
+        
+!!     !!     Most famous among famous circles,
+        
+!!     !!     $$
+!!     !!     x^2 + y^2 = 1
+!!     !!     $$
+        
+!!     !!     is the equation of the circle radius
+!!     !!     $1$ centered at $(0, 0)$,
+!!     !!     the _unit circle_.
+        
+!!     !! |> Example
+        
+!!     !!     The equation
+        
+!!     !!     $$
+        
+!!     !!     $$
+
+|> Section
+    |> CodexSuggestion
+
+        *Distance.*
+
+        First of three passes through the same sequence: two dimensions, three dimensions, $n$ dimensions, then one dimension. Start with the Pythagorean theorem itself and a right-triangle picture. Use a three-four-five example before deriving the distance formula between $(a,b)$ and $(x,y)$:
+
+        $$
+        \sqrt{(x-a)^2+(y-b)^2}.
+        $$
+
+        Make the coordinate differences visible as the triangle's legs. Work in coordinates throughout; do not assume vector notation or vector fluency.
+
+    |> CodexSuggestion
+
+        *Distance in three dimensions.* Apply the Pythagorean theorem twice: first in the horizontal plane, then with the vertical difference. Show how this gives the distance between $(a,b,c)$ and $(x,y,z)$:
+
+        $$
+        \sqrt{(x-a)^2+(y-b)^2+(z-c)^2}.
+        $$
+
+        A box-diagonal picture and a small numerical example should carry the explanation. Keep the connection to the two-dimensional calculation explicit.
+
+    |> CodexSuggestion
+
+        *Distance in $n$ dimensions.* Introduce points as lists of $n$ coordinates. Extend the pattern, writing out the terms rather than requiring summation notation:
+
+        $$
+        \sqrt{(x_1-a_1)^2+(x_2-a_2)^2+\cdots+(x_n-a_n)^2}.
+        $$
+
+        Explain what the subscripts label. The numerical calculation should remain familiar even when the points cannot be pictured.
+
+    |> CodexSuggestion
+
+        *Distance in one dimension.* End this first pass by reducing the formula to
+
+        $$
+        \sqrt{(x-a)^2}=|x-a|.
+        $$
+
+        Return to the number line and distinguish distance from the signed coordinate difference. The one-dimensional case belongs last: absolute value emerges as the familiar version of the same distance formula.
+
+|> Section
+
+    |> CodexSuggestion
+
+        *Circles and spheres.*
+
+        Second pass through $2,3,n,1$. Reuse distance to describe all points at a fixed distance $r$ from a center. Take $r>0$ throughout this pass.
+
+        In two dimensions, turn the distance formula into the circle equation
+
+        $$
+        (x-a)^2+(y-b)^2=r^2.
+        $$
+
+        Include the origin-centered circle and explicitly identify the unit circle:
+
+        $$
+        x^2+y^2=1.
+        $$
+
+        Emphasize that the equation describes a circumference, not the filled disk.
+
+    |> CodexSuggestion
+
+        *A sphere in three dimensions.* Repeat the same fixed-distance question to obtain
+
+        $$
+        (x-a)^2+(y-b)^2+(z-c)^2=r^2.
+        $$
+
+        Include the unit sphere $x^2+y^2+z^2=1$. Again distinguish the surface from the solid interior, without turning terminology into a detour.
+
+    |> CodexSuggestion
+
+        *A sphere in $n$ dimensions.* Continue the coordinate pattern:
+
+        $$
+        (x_1-a_1)^2+(x_2-a_2)^2+\cdots+(x_n-a_n)^2=r^2.
+        $$
+
+        Include the origin-centered unit case. Say “a sphere in $n$ dimensions” to avoid the competing convention under which an “$n$-sphere” lies in $n+1$ dimensions.
+
+    |> CodexSuggestion
+
+        *A sphere in one dimension.* Ask what the same equation becomes on the number line:
+
+        $$
+        (x-a)^2=r^2.
+        $$
+
+        Its two solutions are $a-r$ and $a+r$: exactly the points at distance $r$ from $a$. The origin-centered unit case is $x^2=1$, giving $-1$ and $1$. Let this be the small surprise that closes the second pass; formal “zero-sphere” terminology is unnecessary here.
+
+|> Section
+
+    |> CodexSuggestion
+
+        *Vector lengths.*
+
+        Third pass through $2,3,n,1$. Introduce a vector concretely as an arrow with coordinate components, and explain those components before introducing the norm bars. Relate its length to the distance from the origin to its endpoint.
+
+        In two dimensions, for $u=(u_1,u_2)$,
+
+        $$
+        \|u\|=\sqrt{u_1^2+u_2^2}.
+        $$
+
+        Introduce “norm” as the name for this length. Use a coordinate example so that the new notation does not obscure an already familiar calculation.
+
+    |> CodexSuggestion
+
+        *Vector length in three dimensions.* For $u=(u_1,u_2,u_3)$,
+
+        $$
+        \|u\|=\sqrt{u_1^2+u_2^2+u_3^2}.
+        $$
+
+        Connect this directly to the three-dimensional distance formula, with one endpoint at the origin. The reader is reusing that result, not learning another independent formula.
+
+    |> CodexSuggestion
+
+        *Vector length in $n$ dimensions.* For $u=(u_1,\ldots,u_n)$,
+
+        $$
+        \|u\|=\sqrt{u_1^2+u_2^2+\cdots+u_n^2}.
+        $$
+
+        Keep the coordinate expansion visible.
+        Do not jump here to identities involving $\|u-v\|$ or assume fluency with vector algebra.
+
+    |> CodexSuggestion
+
+        *Vector length in one dimension.* A single coordinate $x$ gives
+
+        $$
+        \|x\|=\sqrt{x^2}=|x|.
+        $$
+
+        Close by recognizing absolute value as one-dimensional length. The three stories have returned to the same familiar object from different directions: distance between points, points at a prescribed distance, and length of a vector.
+
+|> Section
+
+    |> CodexSuggestion
+
+        *Exercise possibilities.*
+
+        Keep exercises at the end of the bootcamp. Choose a small selection that revisits all three stories: compute a three-dimensional distance; recognize a circle or sphere's center and radius; describe the one-dimensional fixed-distance set; compute a vector's length, including one with negative components. Include a case where changing signs leaves the length unchanged.
+
+    |> CodexSuggestion
+
+        Reserve, if still wanted: a coordinate-based pair of questions on the distance between two vector endpoints and whether two three-dimensional vectors are orthogonal. First expand the endpoint differences explicitly; only then identify that distance as $\|u-v\|$. A right-angle test can use the three lengths and the Pythagorean theorem. This is not part of the three-pass core, and should not require an unexplained norm identity or introduce the dot product in passing.
+
+|> Section
+    *Vectors.*
+    A _vector_, roughly, encodes
+    a displacement in space 
+    ($\rr$, $\rr^2$, $\rr^3$ or $\rr^n$),
+    drawn as
+    an arrow.
+    Truly, the vector has no opinion of the starting
+    point: it only encodes the amount of change in each
+    coordinate direction.
+    
+    For example, “the vector $(1, 3)$” is
+    a $2$-dimensional vector indicating a
+    change of $+1$ in $x$
+    !! the first coordinate direction,
+    !! and $+3$ in the second coordinate direction;
+    and of $+3$ in $y$. It is
+    illustrated by an arrow going $1$
+    to the right, $3$ up, anywhere in the
+    plane:
+    !! Each of the three arrows
+    !! below shows this particular vector:
+    
+    !! For example, here are three different
+    !! drawings of the vector
+    !! $(1,3)$ in $\rr^2$, 
+    !! where “$1$” means a displacement
+    !! of $1$ in $x$, and “$3$” means a
+    !! displacement of $3$ in $y$: 
+    !! !! (this is $\rr^2$):
+    !! !! meaning a displacement of $1$
+    !! !! in $x$ and $3$ in $y$:
+    
+    |> Image
+        
+    \*\*_Nb._\*\* To emphasize again: these three arrows are each
+    _one and the same vector_: the vector specifying
+    a change of $+1$ in and $x$, and of $+3$ in $y$! (Same
+    changes, same vector.) (They are all just: “the vector $(1, 3)$”.)
+    !! !! These are three different drawings of the 
+    !! !! _same vector_—
+    !! Note that the vector doesn't have a
+    !! particular starting point: it only specifies
+    !! a _certain amount of change in $x$_ and a
+    !! _certain amount of change in $y$_. So the three
+    !! arrows above are the _same_ vector: same changes!
+    
+    !! |> Pause
+        
+    !! _Note._ If you want, think of “the vector $(1,3)$”
+    !! as “the displacement $(1,3)$”.
+    
+|> Section
+    *Length of vectors.*
+    The _length_ of a vector—also known
+    as its _norm_—is the length of
+    its arrow. The length of the vector $(1,3)$
+    is therefore
+    
+    $$
+    \sqrt{1^2+3^2} = \sqrt{10} = 3.162\ldots
+    $$
+    
+    by Pythagoras. More generally, the length of
+    
+    $$
+    (x_1, \ldots, x_n)
+    $$
+    
+    in $\rr^n$ (meaning: the vectors whose change is
+    $x_1$ along the first coordinate axis, $x_2$ along
+    the second coordinate axis, etc) is
+    
+    $$
+    \sqrt{x_1^2 + \ldots + x_n^2}
+    $$
+    
+    by the $n$-dimensional distance formula.
+    
+    |> Example
+        The length of
+        
+        $$
+        (1, 1, 4)
+        $$
+        
+        in $\rr^3$ (displacement of $+1$ in $x$,
+        $+1$ in $y$, and $+4$ in $z$) is
+        
+        $$
+        \sqrt{1^2+1^2+4^2} = \sqrt{18} = 3\sqrt{2}
+        $$
+        
+        by the miracles of algebra. (See: the fact that $18 = 9 \times 2$.)
+        
+    !! _Vocabulary._ The length of a vector is also
+    !! known as its _norm_.
+        
+|> Section
+    *Arrow notation.*
+    A vector is often denoted
+    by a letter with an arrow on
+    top, such as “$\vec{x}$”.
+    
+    For example,
+    $$
+    \vec{x} = (1, 3)
+    $$
+    $$
+    \vec{u} = (-1, -1, 6)
+    $$
+    $$
+    \vec{t} = (t_0, t_1)
+    $$
+    or, say,
+    $$
+    \vec{z} = (z_1, \ldots, z_n)
+    $$
+    for an $n$-dimensional vector.
+
+    But note that above we wrote
+    
+    $$
+    P = (0, 1, 0, 1, 1, 0)
+    $$
+    
+    without an arrow,
+    for exactly the same kind of 
+    object—different strokes for
+    different folks!
+    
+|> Section
+    *Norm notation.*
+    We write $\Vert \vec{x}\Vert$
+    for the length—but also known
+    technically as the _norm_—of
+    a vector $\vec{x}$.
+    !! Thus
+    !! $$
+    !! \Vert(1,3)\Vert = \sqrt{1^2+3^2} = \sqrt{10}.
+    !! $$
+    Thus
+    
+    $$
+    \Vert \vec{x} \Vert = \sqrt{x_1^2 + \ldots + x_n^2}
+    $$
+    
+    for a general vector $\vec{x} = (x_1, \ldots, x_n)$.
+    !! by the length (a.k.a., norm) formula.
+        
+|> Section
+    *Orthogonality criterion.*
+    !! When are two vectors
+    !! $$
+    !! \vec{x} = (x_1, \ldots, x_n)
+    !! $$
+    !! and
+    !! $$
+    !! \vec{y} = (y_1, \ldots, y_n)
+    !! $$
+    !! at a right angle in space?
+    !! For example, we could be quite
+    !! concrete, and 
+    !! ask you your opinion if 
+    We would like to start this section
+    by asking your opinion, if you think
+    $\vec{u} = (1, 1, 1)$, $\vec{v} = (-1, -1, 1)$
+    are orthogonal:
+    
+    |> Image
+        
+    Well, we've changed our mind—this is
+    too easy, because if we slice through 3D
+    with this orange plane here containing
+    the two vectors... 
+    
+    |> Image
+        
+    ...we find a cross section in which the
+    angle of each vector to vertical is clearly
+    greater than $45°$, and therefore, the total
+    angle between the two vectors is greater
+    than $90°$:
+    
+    |> Image
+        
+    (Too easy.) For an updated challenge,
+    we can ask if $\vec{u} = (5, 5, 4)$
+    and $\vec{v} = (5, -4, -1)$ are at a
+    right angle, or not:
+    
+    |> Image
+
+    The idea for answering this question
+    is to use the Tripartite Classification™
+    on the dotted triangle depicted here:
+
+    |> Image
+
+    Hello.
+
+    !! The idea for answering this question is to
+    !! use the converse of the Pythagorean theorem on
+    !! a triangle side lengths
+    !! $a = \norm{\pvu}$, $b = \norm{\pvv}$, and
+    $c = \norm{\pvw}$, where $\pvw$ is a new
+    vector going from the tip of $\pvu$ to the tip
+    of $\pvv$—the triangle is an orthogonal triangle
+    if and only if $c^2 = a^2 + b^2$:
+
+    |> Image
+
+    Moving running straight with this
+    idea to the general $n$-dimensional case
+    that we started with, we have...
+
+    |> Image
+
+    ...this general picture, per grabbing
+    some slice of $\rr^n$, with
+
+    $$
+    \pvw = (y_1 - x_1, \ldots, y_n - x_n)
+    $$ 
+
+    and
+
+    $$
+    a^2 = \norm{\pvx}^2 = \sum_{i=1}^n x_i^2
+    $$
+    $$
+    b^2 = \norm{\pvy}^2 = \sum_{i=1}^n y_i^2
+    $$
+    $$
+    c^2 = \norm{\pvw}^2 = \sum_{i=1}^n (x_i - y_i)^2
+    $$
+
+    (or “$y_i - x_i$”, it doesn't matter we're squaring),
+    and so the triangle is orthogonal if and only if
+
+    $$
+    \sum_{i=1}^n x_i^2 + \sum_{i=1}^n y_i^2 = \sum_{i=1}^n (x_i - y_i)^2
+    $$
+
+    but this is where 
+    Those-Who-Trust-Their-Algebra-And-Are-Not-Afraid-To-Do-A-Bit-Of-It
+    !! those who trust their algebra 
+    inherit the Earth, for
+
+    $$
+    (x_i - y_i)^2 = x_i^2 - 2x_iy_i + y_i^2
+    $$
+
+    by the general identity
+
+    $$
+    (a - b)^2 = a^2 - 2ab + b^2
+    $$
+
+    of junior high fame, and therefore, the above
+    equality can be written
+
+    $$
+    \sum_{i=1}^n x_i^2 + \sum_{i=1}^n y_i^2 = \sum_{i=1}^n (x_i^2 - 2x_iy_i + y_i^2)
+    $$
+
+    or
+
+    $$
+    \sum_{i=1}^n x_i^2 + \sum_{i=1}^n y_i^2 = \sum_{i=1}^n x_i^2 - 2\sum_{i=1}^n x_iy_i + \sum_{i=1}^n y_i^2
+    $$
+
+    or
+
+    $$
+    0 = - 2\sum_{i=1}^n x_iy_i
+    $$
+
+    by cancelling out the $\sum_{i=1}^n x_i^2$,
+    $\sum_{i=1}^n y_i^2$ that appear on both sides
+    of the equation, or, finally
+
+    $$
+    0 = \sum_{i=1}^n x_iy_i
+    $$
+
+    dividing both sides by $-2$. But you have to
+    remember where we came from:
+
+    $$
+    a^2 + b^2 = c^2
+    $$
+
+    _if and only if_
+
+    |> Boxed
+        $$
+        0 = \sum_{i=1}^n x_iy_i
+        $$
+
+    after all this algebra, i.e., the two vectors
+    are orthogonal if and only if the boxed
+    condition is met: this is our condition for 
+    telling if two vectors are orthogonal or not.
+
+
+    !! We can answer this question by using
+    !! lengths, specifically by measuring the
+    !! length—or even more specifically, the _length
+    !! squared_—of this orange vector
+    !! (our new favorite color!)
+    !! that goes from the tip of $\vec{u}$
+    !! to the tip of $\vec{v}$:
+
+    !! !! The idea to answer this question is to
+    !! !! use a counterpart to the Pythagorean theorem:
+    !! !! a triangle is 
+    !! !! form a right angle—or
+    !! !! __are orthogonal__
+    !! !! to use the exact terminology—if
+    !! !! the l
+    
+    !! |> Image
+        
+    !! Writing $\pvw$ for this vector as in
+    !! drawing, we have
+    
+    !! $$
+    !! \pvw = (5 - 5, 5 - (-4), 4 - (-1)) = (0, 9, 5)
+    !! $$
+
+    !! or, otherwise put, 
+
+    !! $$
+    !! \norm{\pvu}
+    !! $$
+    
+|> Section
+    *Vectors.*
+    A vector is a point in $\rr^n$, for our purposes,
+    but we draw the vector as an arrow from
+    the origin to the point, or as any
+    translate thereof.
+    
+    For example, either of these two arrows
+    is the vector $(1, 3)$:
+    
+    |> Image
+        
+    !! In $\rr^3$, either of these two arrows is
+    !! the vectors $(-1, -1, 6)$:
+    
+    !! |> Image
+    
+    !! ...etc.
+    
+
+
+!! |> Section
+!!     *Length of vectors.*
+!!     A _vector_ is a _point_.
+!!     The only difference between
+!!     vectors and points is that
+!!     vectors are drawn as arrows,
+!!     whereby the 
+!!     the displacement of the
+!!     arrow in the $i$-th coordinate direction
+!!     is the $i$-th coordinate of the point.
+!!     Translating the arrow anywhere doesn't
+!!     change the head-to-tail displacement,
+!!     so one vector can be drawn infinitely
+!!     many ways.
+!!     For example,
+!!     all of these arrows are the
+!!     vector $(1,3)$:
+    
+!!     $$
+!!     a+b
+!!     $$
+    
+!!     The only difference between
+!!     “the point $(1,3)$” and “the
+!!     vector $(1,3)$”, for our
+!!     purposes, 
+    
+!!     —that are really
+!!     the same mathematical object—is
+!!     that vectors are 
+
+!! |> Section
+!!     *Length of vectors.*
+!!     A _vector_ is an arrow in space that
+!!     cares for nought but its length and
+!!     direction. These, for example, are all
+!!     the same two-dimensional vector (same 
+!!     length + same direction = same vector):
+    
+!!     |> Image
+    
+!!     A _vector_ is a term of art
+!!     for a _point_. 
+!!     We draw vectors as arrows,
+!!     whereby the 
+!!     the displacement of the
+!!     arrow in the $i$-th coordinate direction
+!!     is the $i$-th coordinate of the point.
+!!     For example,
+!!     this vector is the vector $(1,3)$:
+
+!!     !! A _vector_ is a point drawn
+!!     !! as an arrow,
+!!     !! whereby the displacement of the
+!!     !! arrow in the $i$-th coordinate direction
+!!     !! is the $i$-th coordinate of the point.
+!!     !! For example, this vector
+!!     !! is the point $(1, 3)$:
+    
+!!     !! |> Image
+        
+!!     !! Both of these arrows are the point 
+!!     !! $(-4, 1)$:
+        
+!!     !! |> Image
+        
+!!     !! ...etc.
+    
+!!     |> Image
+    
+!!     The _length_ of a vector is
+!!     the length of its arrow,
+!!     which is also the distance from the
+!!     point in question to the origin. 
+    
+!!     For
+!!     example, the
+    
+!!     __length of $(1,3)$__
+    
+!!     (as a vector) is
+    
+!!     $$
+!!     \sqrt{1^2+3^2} = \sqrt{10} \approx 3.16
+!!     $$
+    
+!!     as we see
+    
+!!     different name for a point.
+!!     We draw it as an arrow:
+
+!!     |> Image
+        
+!!     (Well, you get the idea.) The _length_
+!!     of a vector is the length of its arrow,
+     
+    
+!!     A _vector_ is a point in $\rr^2$ or $\rr^3$ or above (or below: $\rr = \rr^1$),
+!!     that we draw as an arrow. 
+!!     For example, the vector 
+    
+!!     The _length_ of a vector is the length of the arrow.

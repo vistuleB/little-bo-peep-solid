@@ -52,39 +52,12 @@ fn nodemap(vxml: VXML, inner: InnerParam) -> List(VXML) {
       }
     }
 
-    V(bl.Src(..) as blame, "Image", _, _) -> {
-      case core.v_val_of_first_attr_with_key(vxml, "src") {
-        Some(url) -> {
-          [
-            core.v_set_attr(
-              vxml,
-              blame,
-              "local_url",
-              inner.0 <> normalize_src_path(url),
-            ),
-          ]
-        }
-        None -> [vxml]
-      }
-    }
-
-    V(bl.Src(..) as blame, "ImageRight", _, _) -> {
-      case core.v_val_of_first_attr_with_key(vxml, "src") {
-        Some(url) -> {
-          [
-            core.v_set_attr(
-              vxml,
-              blame,
-              "local_url",
-              inner.0 <> normalize_src_path(url),
-            ),
-          ]
-        }
-        None -> [vxml]
-      }
-    }
-
-    V(bl.Src(..) as blame, "ImageLeft", _, _) -> {
+    V(bl.Src(..) as blame, tag, _, _)
+      if tag == "Image"
+      || tag == "ImageRight"
+      || tag == "ImageLeft"
+      || tag == "InlineImage"
+    -> {
       case core.v_val_of_first_attr_with_key(vxml, "src") {
         Some(url) -> {
           [
@@ -117,7 +90,7 @@ fn normalize_src_path(path: String) -> String {
     _ -> path
   }
   case string.starts_with(path, "tmp-images") {
-    True -> "public/" <> path
+    True -> "reader/public/" <> path
     False -> path
   }
 }

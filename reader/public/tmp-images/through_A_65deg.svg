@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="550" height="200" viewBox="-50 -50 550 200" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg50" sodipodi:docname="through_A_65deg.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="0.34777778" inkscape:cx="241.53355" inkscape:cy="106.38978" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="borrowed-arrows" showguides="true" />
+    <title id="title">Passing through A</title>
+    <desc id="description">C stays to the right of A. As B moves along the dotted line through A, the angle at A goes from 65 degrees to 90 degrees when A and B coincide to 115 degrees.</desc>
+    <defs id="defs1">
+        <marker style="overflow:visible" id="Triangle" refX="0" refY="0" orient="auto-start-reverse" inkscape:stockid="Triangle arrow" markerWidth="0.80000001" markerHeight="0.80000001" viewBox="0 0 1 1" inkscape:isstock="true" inkscape:collect="always" preserveAspectRatio="xMidYMid">
+            <path transform="scale(0.5)" style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt" d="M 5.77,0 -2.88,5 V -5 Z" id="path135" />
+        </marker>
+        <path id="TEX-I-1D436" d="m 50,252 q 0,115 67,221 67,106 169,168 102,62 204,63 90,0 143,-51 9,-10 15,-17 6,-7 8,-10 l 1,-3 q 3,0 27,26 7,6 15,14 8,8 16,16 8,8 10,11 l 15,15 h 6 q 14,0 14,-7 0,-4 -32,-137 -36,-139 -36,-140 -2,-5 -5,-6 -3,-1 -18,-2 h -16 q -6,6 -6,9 0,1 1,7 1,6 2,20 1,14 1,32 0,71 -32,124 -32,53 -109,54 -26,0 -56,-7 -30,-7 -72,-24 -42,-17 -83,-56 -41,-39 -73,-93 -32,-57 -51,-133 -19,-76 -19,-124 0,-114 76,-164 48,-34 118,-34 91,0 162,68 71,68 94,148 4,13 6,15 2,2 16,2 20,0 20,-9 0,-5 -1,-9 Q 618,132 523,55 428,-22 319,-22 206,-22 128,53 50,128 50,252 Z" />
+        <path id="TEX-I-1D434" d="m 208,74 q 0,-24 46,-28 18,0 18,-11 0,-1 -2,-13 Q 267,8 264,4 261,0 251,0 249,0 239,0 229,0 205,1 181,2 141,2 70,2 50,0 h -8 q -7,7 -7,11 2,27 13,35 h 14 q 70,3 102,50 6,6 181,305 175,299 178,303 7,12 24,12 h 8 17 q 6,-9 6,-10 l 28,-323 q 28,-323 30,-326 5,-11 65,-11 25,0 25,-10 0,-2 -3,-14 Q 720,7 718,4 716,1 704,0 701,0 690,0 679,0 651,1 623,2 578,2 484,2 455,0 h -12 q -6,6 -6,9 0,3 2,18 4,13 6,16 l 4,3 h 20 q 54,3 64,17 L 521,213 H 283 L 249,155 Q 208,86 208,74 Z m 308,186 q 0,11 -12,156 -12,145 -14,146 L 463,519 Q 447,492 400,412 l -90,-152 103,-1 q 103,0 103,1 z" />
+        <path id="TEX-I-1D435" d="m 231,637 q -27,0 -32,1 -5,1 -5,11 0,27 11,33 1,1 130,1 259,0 273,-2 63,-10 105,-45 42,-35 43,-92 0,-64 -58,-115 -58,-51 -133,-69 l -10,-3 q 64,-9 105,-46 41,-37 42,-92 Q 702,146 630,78 558,10 453,1 446,0 242,0 42,0 39,2 q -4,3 -4,8 0,7 2,14 5,19 10,21 4,1 15,1 h 6 q 27,0 60,3 14,3 19,12 3,4 72,278 69,274 69,289 0,7 -57,9 z m 418,-93 q 0,30 -15,56 -15,26 -49,34 -7,2 -92,3 -20,0 -42,0 -22,0 -35,-1 h -13 q -15,-1 -19,-10 -2,-4 -32,-120 0,-3 -1,-6 L 320,374 h 81 q 81,0 93,2 60,10 107,58 47,48 48,110 z M 595,229 q 0,44 -23,73 -23,29 -60,34 -6,1 -83,1 -118,0 -119,-1 0,-2 -17,-73 -17,-71 -35,-141 L 240,52 q 0,-4 12,-4 12,0 81,-2 89,0 96,1 62,7 114,58 52,51 52,124 z" />
+        <path id="TEX-N-36" d="m 42,313 q 0,163 81,258 81,95 180,95 69,0 99,-36 30,-36 30,-80 0,-25 -14,-40 -14,-15 -39,-15 -23,0 -38,14 -15,14 -15,39 0,44 47,53 -22,22 -62,25 -71,0 -117,-60 -47,-66 -47,-202 l 1,-4 q 5,6 8,13 41,60 107,60 h 4 q 46,0 81,-19 24,-14 48,-40 24,-26 39,-57 21,-49 21,-107 v -18 q 0,-23 -5,-43 -11,-59 -64,-115 -53,-56 -134,-56 -28,0 -54,8 -26,8 -56,30 -30,22 -51,59 -21,37 -36,97 -15,60 -14,141 z m 215,84 q -30,0 -52,-17 -22,-17 -34,-45 -12,-28 -17,-57 -5,-29 -6,-62 0,-83 12,-119 12,-36 38,-58 24,-18 53,-18 51,0 78,38 13,18 18,45 5,27 5,105 0,80 -5,107 -5,27 -18,45 -27,36 -72,36 z" />
+        <path id="TEX-N-35" d="m 164,157 q 0,-24 -16,-40 -16,-16 -39,-16 h -7 q 46,-79 122,-79 70,0 102,60 19,33 19,128 0,103 -27,139 -26,33 -58,33 h -6 q -78,0 -118,-68 -4,-7 -7,-8 -3,-1 -15,-2 -17,0 -19,6 -2,4 -2,175 v 129 q 0,50 5,50 2,2 4,2 1,0 21,-8 20,-8 55,-16 35,-8 75,-8 71,0 136,28 8,4 13,4 8,0 8,-18 v -13 q -82,-97 -205,-97 -31,0 -56,6 l -10,2 V 374 q 19,14 30,22 11,8 36,16 25,8 51,8 81,0 137,-65 56,-65 56,-154 0,-92 -64,-157 -64,-65 -156,-66 -81,0 -130,54 -49,54 -49,122 0,24 11,38 11,14 23,18 12,4 23,4 25,0 41,-17 16,-17 16,-40 z" />
+        <path id="TEX-N-2218" d="m 55,251 q 0,77 57,135 57,58 137,58 80,0 137,-56 57,-56 58,-139 0,-78 -56,-136 Q 332,55 250,55 170,55 113,112 56,169 55,251 Z m 190,152 q -57,0 -103,-42 -46,-42 -46,-111 0,-67 45,-110 45,-43 109,-44 34,0 63,13 29,13 41,26 12,13 21,25 28,37 28,90 0,63 -43,108 -43,45 -115,45 z" />
+        <path id="TEX-N-3D" d="m 56,347 q 0,13 14,20 h 637 q 15,-8 15,-20 0,-11 -14,-19 L 390,327 H 72 q -16,5 -16,20 z m 0,-194 q 0,15 16,20 h 636 q 14,-10 14,-20 0,-13 -15,-20 H 70 q -14,7 -14,20 z" />
+        <path id="TEX-N-39" d="m 352,287 q -48,-76 -120,-76 -78,0 -128,59 -50,59 -60,126 -2,16 -2,40 v 8 q 0,93 69,162 60,60 132,60 2,0 6,0 4,0 8,-1 h 4 q 12,0 25,-2 13,-2 37,-12 24,-10 47,-32 23,-22 43,-59 43,-88 43,-226 Q 456,194 396,97 361,41 312,10 263,-21 208,-22 147,-22 108,7 69,36 68,93 q -1,57 53,56 22,0 37,-14 15,-14 15,-39 0,-18 -9,-31 -9,-13 -16,-16 -7,-3 -13,-5 l -4,-1 q 0,-2 7,-6 7,-4 26,-10 19,-6 42,-5 h 6 q 60,0 101,64 39,56 39,194 z M 244,248 q 48,0 77,49 29,49 30,133 0,78 -8,112 -2,10 -6,20 -4,10 -14,26 -10,16 -30,27 -20,11 -47,10 -38,0 -65,-27 -21,-22 -27,-52 -6,-30 -7,-105 0,-83 5,-112 5,-29 20,-47 25,-34 72,-34 z" />
+        <path id="TEX-N-30" d="m 96,585 q 56,81 153,81 48,0 96,-26 48,-26 78,-92 37,-83 37,-228 0,-155 -43,-237 -20,-42 -55,-67 -35,-25 -61,-31 -26,-6 -51,-7 -26,0 -52,6 -26,6 -61,32 -35,26 -55,67 -43,82 -43,237 0,174 57,265 z m 225,12 q -30,32 -71,32 -42,0 -72,-32 -25,-26 -33,-72 -8,-46 -8,-192 0,-158 8,-208 8,-50 36,-79 28,-30 69,-30 40,0 68,30 29,30 36,84 7,54 8,203 0,145 -8,191 -8,46 -33,73 z" />
+        <path id="TEX-N-31" d="m 213,578 -13,-5 q -14,-5 -40,-10 -26,-5 -58,-7 H 83 v 46 h 19 q 47,2 87,15 40,13 56,24 16,11 28,22 2,3 12,3 9,0 17,-6 V 361 l 1,-300 q 7,-7 12,-9 5,-2 24,-4 19,-2 62,-2 h 26 V 0 H 416 Q 395,3 257,3 121,3 100,0 H 88 v 46 h 26 q 22,0 38,0 16,0 25,1 9,1 16,3 7,2 8,2 1,0 6,5 5,5 6,4 z" />
+        <path id="TEX-N-2B" d="m 56,237 q 0,0 0,13 0,13 14,20 h 299 v 150 l 1,150 q 10,13 19,13 13,0 20,-15 V 270 h 298 q 15,-8 15,-20 0,-12 -15,-20 H 409 V -68 q -8,-14 -18,-14 h -2 -2 q -12,0 -18,14 V 230 H 70 q -14,7 -14,20 z" />
+        <path id="TEX-N-32" d="m 109,429 q -27,0 -43,18 -16,18 -16,44 0,71 53,123 53,52 132,52 91,0 152,-56 61,-56 62,-145 0,-43 -20,-82 -20,-39 -48,-68 -28,-29 -80,-74 -36,-31 -100,-92 l -59,-56 76,-1 q 157,0 167,5 7,2 24,89 v 3 h 40 v -3 Q 448,183 436,95 424,7 421,3 V 0 H 50 v 19 12 q 0,7 6,15 6,8 30,35 29,32 50,56 9,10 34,37 25,27 34,37 9,10 29,33 20,23 28,34 8,11 23,30 15,19 21,32 6,13 15,29 9,16 13,32 4,16 7,30 3,14 3,33 0,63 -34,109 -34,46 -97,46 -33,0 -58,-17 -25,-17 -35,-33 -10,-16 -10,-19 0,-1 5,-1 18,0 37,-14 19,-14 19,-46 0,-25 -16,-42 -16,-17 -45,-18 z" />
+        <path id="TEX-N-28" d="m 94,250 q 0,69 10,131 10,62 23,107 13,45 37,88 24,43 38,67 14,24 42,52 28,28 33,34 5,6 25,21 h 13 4 q 14,0 14,-9 0,-3 -17,-21 -17,-18 -41,-53 -24,-35 -49,-86 -25,-51 -42,-138 -17,-87 -17,-193 0,-106 17,-192 17,-86 41,-139 24,-53 49,-86 25,-33 42,-53 17,-20 17,-21 0,-9 -15,-9 h -3 -13 l -28,24 Q 180,-141 137,-14 94,113 94,250 Z" />
+        <path id="TEX-N-29" d="m 60,749 4,1 q 5,0 10,0 h 12 l 28,-24 q 94,-85 137,-212 43,-127 43,-264 0,-68 -10,-131 -10,-63 -23,-107 -13,-44 -37,-88 -24,-44 -38,-67 -14,-23 -41,-51 -27,-28 -32,-33 -5,-5 -23,-19 -3,-3 -4,-4 H 74 q -8,0 -11,0 -3,0 -5,3 -2,3 -3,9 1,1 11,13 155,161 155,475 0,314 -155,475 -10,12 -11,13 0,8 5,11 z" />
+        <path id="TEX-N-2F" d="m 423,750 q 9,0 15,-6 6,-6 6,-14 0,-5 -173,-482 -173,-477 -179,-488 -7,-10 -17,-10 -7,0 -13,5 -6,5 -6,14 0,10 174,488 174,478 177,483 4,10 16,10 z" />
+    </defs>
+    <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
+        <path d="M 7.9104,112.5628 81.7126,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path1" style="stroke:#888add;stroke-opacity:1" />
+        <path d="M 44.811502,33.428115 H 121.8115" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path2" />
+        <circle cx="121.8115" cy="33.428116" r="2.5" fill="#111111" id="circle2" />
+        <path d="M 44.811502,33.428115 76.9305,-35.451285" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path3" />
+        <circle cx="44.811501" cy="33.428116" r="2.5" fill="#111111" id="circle3" />
+        <circle cx="76.930496" cy="-35.451286" r="3" fill="#ef1616" id="circle4" />
+        <path d="m 65.8115,33.428115 a 21,21 0 0 0 -12.125,-19.0325" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path4" />
+        <path d="M 163.0989,112.5628 236.9011,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path5" style="stroke:#888add;stroke-opacity:1" />
+        <path d="m 200,33.428115 h 77" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path6" />
+        <circle cx="277" cy="33.428116" r="2.5" fill="#111111" id="circle6" />
+        <path d="m 200,33.428115 v 0" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path7" />
+        <circle cx="200" cy="33.428116" r="2.5" fill="#111111" id="circle7" />
+        <circle cx="200" cy="33.428116" r="3" fill="#ef1616" id="circle8" />
+        <path d="M 318.2874,112.5628 392.0896,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path8" style="stroke:#888add;stroke-opacity:1" />
+        <path d="m 355.1885,33.428115 h 77" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path9" />
+        <circle cx="432.18851" cy="33.428116" r="2.5" fill="#111111" id="circle9" />
+        <path d="M 355.1885,33.428115 323.0695,102.3075" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path10" />
+        <circle cx="355.18851" cy="33.428116" r="2.5" fill="#111111" id="circle10" />
+        <circle cx="323.06949" cy="102.3075" r="3" fill="#ef1616" id="circle11" />
+        <path d="m 376.1885,33.428115 a 21,21 0 0 1 -29.875,19.032497" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path11" />
+    </g>
+    <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
+        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,114.5915,55.918112)" id="g13">
+            <g data-mml-node="math" id="g12">
+                <g data-mml-node="mi" id="g11">
+                    <use data-c="1D436" xlink:href="#TEX-I-1D436" id="use11" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="A" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,20.691502,30.228115)" id="g16">
+            <g data-mml-node="math" id="g15">
+                <g data-mml-node="mi" id="g14">
+                    <use data-c="1D434" xlink:href="#TEX-I-1D434" id="use13" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="B" fill="#ef1616" stroke="none" transform="matrix(0.018,0,0,-0.018,85.1005,-29.301285)" id="g19">
+            <g data-mml-node="math" id="g18">
+                <g data-mml-node="mi" id="g17">
+                    <use data-c="1D435" xlink:href="#TEX-I-1D435" id="use16" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="65^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,69.901933,19.071517)" id="g24">
+            <g data-mml-node="math" id="g23">
+                <g data-mml-node="msup" id="g22">
+                    <g data-mml-node="mn" id="g20">
+                        <use data-c="36" xlink:href="#TEX-N-36" id="use19" />
+                        <use data-c="35" xlink:href="#TEX-N-35" transform="translate(500)" id="use20" />
+                    </g>
+                    <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1033,413)" id="g21">
+                        <use data-c="2218" xlink:href="#TEX-N-2218" id="use21" />
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,269.78,55.918112)" id="g27">
+            <g data-mml-node="math" id="g26">
+                <g data-mml-node="mi" id="g25">
+                    <use data-c="1D436" xlink:href="#TEX-I-1D436" id="use24" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="A=B" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,142.9361,22.917763)" id="g32">
+            <g data-mml-node="math" id="g31">
+                <g data-mml-node="mi" id="g28">
+                    <use data-c="1D434" xlink:href="#TEX-I-1D434" id="use27" />
+                </g>
+                <g data-mml-node="mo" transform="translate(1027.8)" id="g29">
+                    <use data-c="3D" xlink:href="#TEX-N-3D" id="use28" />
+                </g>
+                <g data-mml-node="mi" transform="translate(2083.6)" id="g30">
+                    <use data-c="1D435" xlink:href="#TEX-I-1D435" id="use29" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="90^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,204.5,64.386589)" id="angle90-g24">
+            <g data-mml-node="math" id="angle90-g23" transform="translate(31.768976,-127.0759)">
+                <g data-mml-node="msup" id="angle90-g22">
+                    <g data-mml-node="mn" id="angle90-g20">
+                        <use data-c="39" xlink:href="#TEX-N-39" id="angle90-use19" />
+                        <use data-c="30" xlink:href="#TEX-N-30" transform="translate(500)" id="angle90-use20" />
+                    </g>
+                    <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1033,413)" id="angle90-g21">
+                        <use data-c="2218" xlink:href="#TEX-N-2218" id="angle90-use21" />
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,424.9685,55.918112)" id="g38">
+            <g data-mml-node="math" id="g37">
+                <g data-mml-node="mi" id="g36">
+                    <use data-c="1D436" xlink:href="#TEX-I-1D436" id="use35" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="A" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,331.0685,30.228115)" id="g41">
+            <g data-mml-node="math" id="g40">
+                <g data-mml-node="mi" id="g39">
+                    <use data-c="1D434" xlink:href="#TEX-I-1D434" id="use38" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="B" fill="#ef1616" stroke="none" transform="matrix(0.018,0,0,-0.018,331.2395,108.4575)" id="g44">
+            <g data-mml-node="math" id="g43">
+                <g data-mml-node="mi" id="g42">
+                    <use data-c="1D435" xlink:href="#TEX-I-1D435" id="use41" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="115^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,370.47544,70.145069)" id="g50">
+            <g data-mml-node="math" id="g49">
+                <g data-mml-node="msup" id="g48">
+                    <g data-mml-node="mn" id="g46">
+                        <use data-c="31" xlink:href="#TEX-N-31" id="use44" />
+                        <use data-c="31" xlink:href="#TEX-N-31" transform="translate(500)" id="use45" />
+                        <use data-c="35" xlink:href="#TEX-N-35" transform="translate(1000)" id="use46" />
+                    </g>
+                    <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1533,413)" id="g47">
+                        <use data-c="2218" xlink:href="#TEX-N-2218" id="use47" />
+                    </g>
+                </g>
+            </g>
+        </g>
+        <path style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-miterlimit:10;stroke-dasharray:none;marker-end:url(#Triangle)" d="M 206.69331,52.709822 203.1352,43.306205" id="path12" sodipodi:nodetypes="cc" />
+    </g>
+    <g id="borrowed-arrows" inkscape:groupmode="layer" inkscape:label="Arrows">
+        <path id="borrowed-middle" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 215.90068,116.85066 -0.018,-36.138064 5.74,-0.01 -8.209,-8.179997 -8.18,8.209997 5.74,-0.01 0.02,36.128064 z" sodipodi:nodetypes="cccccccc" />
+        <path id="path13" inkscape:label="Arrow left" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 380.05636,80.324706 0.02,46.945714 -92.82503,0.018 -0.01,-5.74 -8.18,8.209 8.21,8.18 -0.01,-5.74 97.72303,-0.02 -0.02,-51.852714 z" sodipodi:nodetypes="cccccccccc" />
+        <path id="path51" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 89.635742,1.3885751 3.47824,3.46413 23.198608,-23.2268901 -120.6651595,-0.019 -0.02,150.570605 151.6878595,0.02 -0.01,5.74 8.21,-8.18 -8.18,-8.209 -0.01,5.74 -146.78985955,-0.018 0.02,-140.755605 103.91911955,0.0095 z" sodipodi:nodetypes="cccccccccccccc" />
+    </g>
+    <g id="angle-average" inkscape:label="(65° + 115°)/2" aria-label="(65° + 115°)/2" transform="matrix(0.018,0,0,-0.018,159.18152,134.34666)" fill="#111111" stroke="none">
+        <g data-mml-node="math" id="g51">
+            <g data-mml-node="mo" id="g1">
+                <use data-c="28" xlink:href="#TEX-N-28" id="use1" transform="translate(155.31498)" />
+            </g>
+            <g data-mml-node="msup" transform="translate(389)" id="g5">
+                <g data-mml-node="mn" id="g3">
+                    <use data-c="36" xlink:href="#TEX-N-36" id="use2" transform="translate(155.31498)" />
+                    <use data-c="35" xlink:href="#TEX-N-35" transform="translate(655.31498)" id="use3" />
+                </g>
+                <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1033,393.1)" id="g4">
+                    <use data-c="2218" xlink:href="#TEX-N-2218" id="use4" transform="translate(219.68174)" />
+                </g>
+            </g>
+            <g data-mml-node="mo" transform="translate(2047.8)" id="g6">
+                <use data-c="2B" xlink:href="#TEX-N-2B" id="use5" transform="translate(28.239088)" />
+            </g>
+            <g data-mml-node="msup" transform="translate(3048)" id="g10">
+                <g data-mml-node="mn" id="g8">
+                    <use data-c="31" xlink:href="#TEX-N-31" id="use6" />
+                    <use data-c="31" xlink:href="#TEX-N-31" transform="translate(500)" id="use7" />
+                    <use data-c="35" xlink:href="#TEX-N-35" transform="translate(1000)" id="use8" />
+                </g>
+                <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1533,393.1)" id="g9">
+                    <use data-c="2218" xlink:href="#TEX-N-2218" id="use9" />
+                </g>
+            </g>
+            <g data-mml-node="mo" transform="translate(4984.6)" id="g33">
+                <use data-c="29" xlink:href="#TEX-N-29" id="use10" />
+            </g>
+            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(5373.6)" id="g35">
+                <g data-mml-node="mo" id="g34">
+                    <use data-c="2F" xlink:href="#TEX-N-2F" id="use33" />
+                </g>
+            </g>
+            <g data-mml-node="mn" transform="translate(5873.6)" id="g45">
+                <use data-c="32" xlink:href="#TEX-N-32" id="use36" />
+            </g>
+        </g>
+    </g>
+    <metadata id="metadata53">
+        <rdf:RDF>
+            <cc:Work rdf:about="">
+                <dc:title>Passing through A</dc:title>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
+</svg>

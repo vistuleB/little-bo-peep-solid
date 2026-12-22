@@ -1,0 +1,2269 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg id="svg1" sodipodi:docname="c6_flowers_here_two_more_v3.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" version="1.1" viewBox="0 0 700 310" height="310" width="700" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" role="img">
+  <title>Table 1.2. Negation and reciprocation</title>
+  <desc>
+    For f from A to B, negation changes f(x) to −f(x) and keeps the signature. Reciprocation changes f(x) to 1/f(x) and gives a function from A to 1/B.
+  </desc>
+  <sodipodi:namedview id="namedview1" showguides="true" inkscape:current-layer="layer3" inkscape:deskcolor="#d1d1d1" inkscape:pagecheckerboard="0" inkscape:pageopacity="0.0" inkscape:showpageshadow="2" borderopacity="0.25" bordercolor="#000000" pagecolor="#ffffff">
+    <sodipodi:guide position="295.89316,95.452543" orientation="0,-1" id="guide345" inkscape:locked="false"/>
+    <sodipodi:guide position="308.74147,153.70517" orientation="0,-1" id="guide346" inkscape:locked="false"/>
+    <sodipodi:guide position="135.50694,235.59313" orientation="0,-1" id="guide983" inkscape:locked="false"/>
+    <sodipodi:guide position="105.74768,264.16786" orientation="0,-1" id="guide984" inkscape:locked="false"/>
+  </sodipodi:namedview>
+  <defs>
+    <g id="flower1">
+      <path id="path26" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -5.84979 3.62448 L -8.18079 8.96958 L -10.12119 13.70628 L -9.55599 17.05608 L -6.32319 15.41178 L -3.32979 11.78478 L -0.22569 6.60348 Z"/>
+      <path id="path27" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M -3.30459 11.25738 C -4.19829 13.01328 -5.70669 14.97798 -7.29159 16.24518 C -7.79919 16.65198 -8.35089 17.04888 -8.97909 17.20818 C -9.55239 17.35398 -9.88269 16.83468 -9.99339 16.30818 C -10.23369 15.16158 -10.08249 13.62618 -9.60369 12.26268 C -9.08169 10.72818 -8.19339 8.87688 -7.15119 7.52958"/>
+      <path id="path28" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -5.92899 -1.92852 L -13.60869 -1.12482 L -19.64229 1.02708 L -19.66209 2.94768 L -11.85099 4.13928 L -5.75529 3.99078 Z"/>
+      <path id="path29" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M -12.31179 -1.29942 C -14.91369 -1.00062 -17.68209 -0.36702 -19.65579 1.13958 C -20.11299 1.48878 -20.51979 2.26728 -19.97079 2.69568 C -19.26609 3.24468 -17.89899 3.62448 -16.81809 3.75768 C -14.78679 4.00608 -12.74739 4.07898 -10.71969 3.88908"/>
+      <path id="path30" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -6.57159 1.63998 L -13.45479 5.02848 L -17.08179 8.34228 L -16.62369 10.24218 L -10.21389 9.57258 L -3.96789 5.70978 Z"/>
+      <path id="path31" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 0.31431 6.47388 L 3.50661 13.94658 L 7.29381 17.55468 L 9.12351 16.55568 L 8.21271 12.79098 L 3.57681 4.51098 Z"/>
+      <path id="path32" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 1.59051 11.07918 C 2.76051 13.29048 4.40031 15.65028 6.50991 16.87608 C 7.05891 17.23608 8.07231 17.87058 8.63481 17.16318 C 8.87781 16.80768 8.90661 16.28478 8.88141 15.76368 C 8.77341 13.58748 7.53861 10.57968 6.13011 8.30358"/>
+      <path id="path33" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 2.30061 5.64588 L 7.51341 10.40958 L 13.87371 12.83148 L 14.64141 10.65708 L 11.19081 6.62418 L 4.54701 2.73078 Z"/>
+      <path id="path34" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 2.89101 6.26778 C 4.03401 7.38558 5.86911 9.12798 6.98781 9.91278 C 8.81121 11.19528 10.66881 12.41028 12.91881 12.69198 C 13.83411 12.80628 14.46051 12.55518 14.65311 11.99538 C 14.92941 11.19168 14.26071 9.79488 13.34091 8.66988 C 11.07111 5.88888 7.69701 3.98358 4.31751 2.51118"/>
+      <path id="path35" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -2.67189 5.25888 L -3.28929 11.16378 L -2.09319 18.95418 L 0.03081 19.11618 L 1.65891 11.91618 L 1.58781 5.76378 Z"/>
+      <path id="path36" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 1.54911 7.15968 C 1.87311 9.58068 1.81911 12.19968 1.56261 14.62428 C 1.41411 16.02738 1.04151 17.50248 0.24681 18.67698 C -0.12219 19.22058 -0.86649 19.62378 -1.47939 19.25568 C -2.30829 18.75888 -2.61519 17.67798 -2.83749 16.79148 C -3.29829 14.95368 -3.37929 12.30498 -3.26049 10.42668 C -3.17859 9.10998 -2.95449 7.87158 -2.70789 6.58368"/>
+      <path id="path37" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 15.29661 -10.54512 L 9.68241 -8.75772 L 2.65791 -3.66642 L 4.83951 0.90378 L 11.93511 -3.65022 L 16.52601 -8.40222 Z"/>
+      <path id="path38" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 5.58291 -0.35892 C 7.11831 -0.81972 7.79781 -1.05282 9.19101 -1.88352 C 11.38071 -3.18762 13.21581 -4.59792 15.00681 -6.40782 C 15.70881 -7.11612 16.87251 -8.32752 16.58091 -9.33732 C 15.93651 -11.57022 13.12401 -10.15902 11.69211 -9.61002 C 8.44401 -8.36262 6.41091 -6.64722 3.93681 -4.21632"/>
+      <path id="path39" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -11.65029 -15.64992 L -10.08789 -8.93592 L -6.40869 -2.15442 L -2.10849 -5.45562 L -5.17659 -11.37582 L -9.58119 -16.64622 Z"/>
+      <path id="path40" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M -1.37679 -3.91392 C -2.46939 -6.45462 -3.40179 -8.74692 -4.78239 -11.15622 C -5.83089 -12.98412 -8.25819 -15.95502 -9.87279 -16.51482 C -10.17879 -16.64352 -10.54599 -16.66332 -10.82499 -16.49412 C -11.52069 -16.02072 -11.54769 -14.90112 -11.51799 -14.16222 C -11.45499 -12.62682 -10.86999 -10.51632 -10.26069 -8.94222 C -9.23919 -6.30522 -7.78659 -4.06422 -6.65529 -2.41002"/>
+      <path id="path41" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -17.35719 -8.03592 L -19.50369 -7.67862 L -18.19239 -5.16132 L -10.44429 -0.53352 L -6.63729 0.46638 L -5.12619 -3.45312 L -12.64209 -7.62822 L -17.35809 -8.03592 Z"/>
+      <path id="path42" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M -5.48079 -3.82662 C -7.38519 -5.30712 -9.58209 -6.69402 -11.93919 -7.28442 C -14.51769 -7.93062 -16.58769 -8.51742 -19.26879 -8.07642 C -20.82219 -6.88392 -18.35349 -5.15142 -17.19339 -4.19022 C -14.34489 -1.83402 -10.56939 -0.29232 -6.91809 0.21348"/>
+      <path id="path43" class="flower2_petal_fill" style="fill:#e0f8ff;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M -3.28659 -19.35792 L -4.43139 -18.25452 L -4.79949 -13.14522 L -2.96349 -5.13432 L 1.73631 -4.39272 L -0.12219 -14.27022 L -2.06619 -18.36522 Z"/>
+      <path id="path44" class="flower2_contour_line" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 1.26921 -7.68942 C 0.84981 -11.31012 0.13791 -14.13792 -1.24809 -17.09802 A 6.7878 6.7878 0 0 0 -2.84559 -19.21932 C -3.33519 -19.64682 -4.11819 -19.24992 -4.29279 -18.61632 C -4.60509 -17.48412 -4.67259 -16.41672 -4.69959 -15.24312 C -4.79049 -11.24802 -4.09659 -8.08272 -2.96349 -5.06052"/>
+      <path id="path45" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 7.92111 -16.20342 L 5.26251 -15.38442 L -0.53709 -4.79682 L 3.98811 -2.51172 L 8.58351 -13.39542 Z"/>
+      <path id="path46" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 3.92781 -4.18122 C 5.02581 -4.99572 5.57841 -6.02352 6.26601 -7.08822 C 7.33161 -8.73972 8.40621 -11.49822 8.66271 -13.77882 C 8.76711 -14.70942 8.51961 -15.90552 7.62861 -16.31322 C 7.01931 -16.59222 6.24531 -16.20972 5.72151 -15.83082 C 4.36161 -14.84802 3.44361 -13.34682 2.71641 -11.92302 C 1.71561 -9.96282 1.19181 -8.35542 0.47721 -6.12522"/>
+      <path id="path47" class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 3.96471 3.72168 L 11.72001 4.20408 L 17.30631 2.81898 L 20.14131 1.43028 L 18.89931 -0.14202 L 11.81361 -1.24002 L 4.97811 -0.42102 Z"/>
+      <path id="path48" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 4.72791 3.75588 C 7.07151 4.33728 8.84631 4.44708 11.00361 4.35168 C 15.55851 4.25538 19.31961 3.22848 20.23491 1.08288 C 19.99911 0.34668 19.22961 -0.04482 18.58431 -0.27072 C 16.35861 -1.05192 13.97001 -1.21212 11.62461 -1.19772 C 9.38001 -1.18332 7.65741 -0.86562 5.55681 -0.43632"/>
+      <ellipse id="ellipse48" class="flower2_center_fill" transform="translate(-168.85181 -37.02011)rotate(-147.0791)" style="fill:#f0f0f0;fill-opacity:1;stroke-width:0.9" cx="-161.76598" cy="60.034698" rx="6.3845997" ry="5.6052003"/>
+      <path id="path49" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M -6.86049 2.04048 C -8.88009 2.58948 -10.33449 3.16008 -12.38019 4.27248 C -14.06319 5.18778 -15.76239 6.34608 -16.80099 7.99938 C -17.24379 8.70588 -17.47059 9.80028 -16.66419 10.25568 C -15.65259 10.82718 -14.27919 10.59588 -13.06149 10.33578 C -9.61719 9.59688 -7.14399 7.97688 -4.45659 5.72148"/>
+      <path id="path50" class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 5.52081 2.93328 C 5.55411 3.27168 5.25081 3.93138 4.89441 4.42008 C 4.02681 5.65578 2.49861 6.55218 1.15851 6.68808 C -2.69169 7.12098 -6.01449 5.06268 -6.54639 1.34478 C -6.98199 -2.38122 -4.77699 -5.28642 -1.53879 -5.36652 C -0.86919 -5.31882 -0.31389 -5.09112 -0.04929 -4.78152"/>
+    </g>
+    <g id="flower-draft" inkscape:label="Draft flower">
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 163.00202 40.64459 L 160.67102 45.98969 L 158.73062 50.72639 L 159.29582 54.07619 L 162.52862 52.43189 L 165.52202 48.80489 L 168.62612 43.62359 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 165.54722 48.27749 C 164.65352 50.03339 163.14512 51.99809 161.56022 53.26529 C 161.05262 53.67209 160.50092 54.06899 159.87272 54.22829 C 159.29942 54.37409 158.96912 53.85479 158.85842 53.32829 C 158.61812 52.18169 158.76932 50.64629 159.24812 49.28279 C 159.77012 47.74829 160.65842 45.89699 161.70062 44.54969"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 162.92282 35.09159 L 155.24312 35.89529 L 149.20952 38.04719 L 149.18972 39.96779 L 157.00082 41.15939 L 163.09652 41.01089 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 156.54002 35.72069 C 153.93812 36.01949 151.16972 36.65309 149.19602 38.15969 C 148.73882 38.50889 148.33202 39.28739 148.88102 39.71579 C 149.58572 40.26479 150.95282 40.64459 152.03372 40.77779 C 154.06502 41.02619 156.10442 41.09909 158.13212 40.90919"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 162.28022 38.66009 L 155.39702 42.04859 L 151.77002 45.36239 L 152.22812 47.26229 L 158.63792 46.59269 L 164.88392 42.72989 Z"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 169.16612 43.49399 L 172.35842 50.96669 L 176.14562 54.57479 L 177.97532 53.57579 L 177.06452 49.81109 L 172.42862 41.53109 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 170.44232 48.09929 C 171.61232 50.31059 173.25212 52.67039 175.36172 53.89619 C 175.91072 54.25619 176.92412 54.89069 177.48662 54.18329 C 177.72962 53.82779 177.75842 53.30489 177.73322 52.78379 C 177.62522 50.60759 176.39042 47.59979 174.98192 45.32369"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 171.15242 42.66599 L 176.36522 47.42969 L 182.72552 49.85159 L 183.49322 47.67719 L 180.04262 43.64429 L 173.39882 39.75089 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 171.74282 43.28789 C 172.88582 44.40569 174.72092 46.14809 175.83962 46.93289 C 177.66302 48.21539 179.52062 49.43039 181.77062 49.71209 C 182.68592 49.82639 183.31232 49.57529 183.50492 49.01549 C 183.78122 48.21179 183.11252 46.81499 182.19272 45.68999 C 179.92292 42.90899 176.54882 41.00369 173.16932 39.53129"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 166.17992 42.27899 L 165.56252 48.18389 L 166.75862 55.97429 L 168.88262 56.13629 L 170.51072 48.93629 L 170.43962 42.78389 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 170.40092 44.17979 C 170.72492 46.60079 170.67092 49.21979 170.41442 51.64439 C 170.26592 53.04749 169.89332 54.52259 169.09862 55.69709 C 168.72962 56.24069 167.98532 56.64389 167.37242 56.27579 C 166.54352 55.77899 166.23662 54.69809 166.01432 53.81159 C 165.55352 51.97379 165.47252 49.32509 165.59132 47.44679 C 165.67322 46.13009 165.89732 44.89169 166.14392 43.60379"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 184.14842 26.47499 L 178.53422 28.26239 L 171.50972 33.35369 L 173.69132 37.92389 L 180.78692 33.36989 L 185.37782 28.61789 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 174.43472 36.66119 C 175.97012 36.20039 176.64962 35.96729 178.04282 35.13659 C 180.23252 33.83249 182.06762 32.42219 183.85862 30.61229 C 184.56062 29.90399 185.72432 28.69259 185.43272 27.68279 C 184.78832 25.44989 181.97582 26.86109 180.54392 27.41009 C 177.29582 28.65749 175.26272 30.37289 172.78862 32.80379"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 157.20152 21.37019 L 158.76392 28.08419 L 162.44312 34.86569 L 166.74332 31.56449 L 163.67522 25.64429 L 159.27062 20.37389 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 167.47502 33.10619 C 166.38242 30.56549 165.45002 28.27319 164.06942 25.86389 C 163.02092 24.03599 160.59362 21.06509 158.97902 20.50529 C 158.67302 20.37659 158.30582 20.35679 158.02682 20.52599 C 157.33112 20.99939 157.30412 22.11899 157.33382 22.85789 C 157.39682 24.39329 157.98182 26.50379 158.59112 28.07789 C 159.61262 30.71489 161.06522 32.95589 162.19652 34.61009"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 151.49462 28.98419 L 149.34812 29.34149 L 150.65942 31.85879 L 158.40752 36.48659 L 162.21452 37.48649 L 163.72562 33.56699 L 156.20972 29.39189 L 151.49372 28.98419 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 163.37102 33.19349 C 161.46662 31.71299 159.26972 30.32609 156.91262 29.73569 C 154.33412 29.08949 152.26412 28.50269 149.58302 28.94369 C 148.02962 30.13619 150.49832 31.86869 151.65842 32.82989 C 154.50692 35.18609 158.28242 36.72779 161.93372 37.23359"/>
+      <path class="flower2_petal_fill" style="fill:#e0f8ff;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 165.56522 17.66219 L 164.42042 18.76559 L 164.05232 23.87489 L 165.88832 31.88579 L 170.58812 32.62739 L 168.72962 22.74989 L 166.78562 18.65489 Z"/>
+      <path class="flower2_contour_line" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 170.12102 29.33069 C 169.70162 25.70999 168.98972 22.88219 167.60372 19.92209 A 6.7878 6.7878 0 0 0 166.00622 17.80079 C 165.51662 17.37329 164.73362 17.77019 164.55902 18.40379 C 164.24672 19.53599 164.17922 20.60339 164.15222 21.77699 C 164.06132 25.77209 164.75522 28.93739 165.88832 31.95959"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 176.77292 20.81669 L 174.11432 21.63569 L 168.31472 32.22329 L 172.83992 34.50839 L 177.43532 23.62469 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 172.77962 32.83889 C 173.87762 32.02439 174.43022 30.99659 175.11782 29.93189 C 176.18342 28.28039 177.25802 25.52189 177.51452 23.24129 C 177.61892 22.31069 177.37142 21.11459 176.48042 20.70689 C 175.87112 20.42789 175.09712 20.81039 174.57332 21.18929 C 173.21342 22.17209 172.29542 23.67329 171.56822 25.09709 C 170.56742 27.05729 170.04362 28.66469 169.32902 30.89489"/>
+      <path class="flower2_petal_fill" style="fill:#ffe0e1;fill-opacity:1;stroke:#000000;stroke-width:0.9;stroke-opacity:0" d="M 172.81652 40.74179 L 180.57182 41.22419 L 186.15812 39.83909 L 188.99312 38.45039 L 187.75112 36.87809 L 180.66542 35.78009 L 173.82992 36.59909 Z"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 173.57972 40.77599 C 175.92332 41.35739 177.69812 41.46719 179.85542 41.37179 C 184.41032 41.27549 188.17142 40.24859 189.08672 38.10299 C 188.85092 37.36679 188.08142 36.97529 187.43612 36.74939 C 185.21042 35.96819 182.82182 35.80799 180.47642 35.82239 C 178.23182 35.83679 176.50922 36.15449 174.40862 36.58379"/>
+      <ellipse class="flower2_center_fill" style="fill:#f0f0f0;fill-opacity:1;stroke-width:0.9" transform="rotate(-147.0791)" cx="-161.76598" cy="60.034698" rx="6.3845997" ry="5.6052003"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 161.99132 39.06059 C 159.97172 39.60959 158.51732 40.18019 156.47162 41.29259 C 154.78862 42.20789 153.08942 43.36619 152.05082 45.01949 C 151.60802 45.72599 151.38122 46.82039 152.18762 47.27579 C 153.19922 47.84729 154.57262 47.61599 155.79032 47.35589 C 159.23462 46.61699 161.70782 44.99699 164.39522 42.74159"/>
+      <path class="flower2_contour_line" style="fill:none;stroke:#000000;stroke-width:1.26;stroke-miterlimit:6.25" d="M 174.37262 39.95339 C 174.40592 40.29179 174.10262 40.95149 173.74622 41.44019 C 172.87862 42.67589 171.35042 43.57229 170.01032 43.70819 C 166.16012 44.14109 162.83732 42.08279 162.30542 38.36489 C 161.86982 34.63889 164.07482 31.73369 167.31302 31.65359 C 167.98262 31.70129 168.53792 31.92899 168.80252 32.23859"/>
+    </g>
+    <path id="MJMATHI-66" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z"/>
+    <path id="MJMAIN-3A" d="M78 370Q78 394 95 412T138 430Q162 430 180 414T199 371Q199 346 182 328T139 310T96 327T78 370ZM78 60Q78 84 95 102T138 120Q162 120 180 104T199 61Q199 36 182 18T139 0T96 17T78 60Z"/>
+    <path id="MJMAIN-5B" d="M118 -250V750H255V710H158V-210H255V-250H118Z"/>
+    <path id="MJMAIN-5D" d="M22 710V750H159V-250H22V-210H119V710H22Z"/>
+    <path id="MJMAIN-2192" d="M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z"/>
+    <path id="MJMAIN-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/>
+    <path id="MJMAIN-2215" d="M423 750Q432 750 438 744T444 730Q444 725 271 248T92 -240Q85 -250 75 -250Q68 -250 62 -245T56 -231Q56 -221 230 257T407 740Q411 750 423 750Z"/>
+    <path id="MJMAIN-2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z"/>
+    <path id="MJMAIN-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+    <path id="MJMAIN-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+    <path id="MJMATHI-78" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+    <path id="MJMAIN-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"/>
+    <path id="outline-1" d="M 164.83374,76.512709 H 144.7029 V 46.586861 h 87.75139 v 29.925848 h -52.17148"/>
+    <path id="MJMAIN-2B" d="M56 237T56 250T70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250T707 230H409V-68Q401 -82 391 -82H389H387Q375 -82 369 -68V230H70Q56 237 56 250Z"/>
+    <path id="MJMATHI-67" d="M311 43Q296 30 267 15T206 0Q143 0 105 45T66 160Q66 265 143 353T314 442Q361 442 401 394L404 398Q406 401 409 404T418 412T431 419T447 422Q461 422 470 413T480 394Q480 379 423 152T363 -80Q345 -134 286 -169T151 -205Q10 -205 10 -137Q10 -111 28 -91T74 -71Q89 -71 102 -80T116 -111Q116 -121 114 -130T107 -144T99 -154T92 -162L90 -164H91Q101 -167 151 -167Q189 -167 211 -155Q234 -144 254 -122T282 -75Q288 -56 298 -13Q311 35 311 43ZM384 328L380 339Q377 350 375 354T369 368T359 382T346 393T328 402T306 405Q262 405 221 352Q191 313 171 233T151 117Q151 38 213 38Q269 38 323 108L331 118L384 328Z"/>
+    <path id="MJMAIN-2032" d="M79 43Q73 43 52 49T30 61Q30 68 85 293T146 528Q161 560 198 560Q218 560 240 545T262 501Q262 496 260 486Q259 479 173 263T84 45T79 43Z"/>
+    <path id="outline-2" d="M701-940q0-3-6-9h-31q-2 2-28 27t-45 43-54 61-62 81-63 101-62 125-55 149-45 176-29 203-12 234q0 711 364 1110 23 25 43 44t33 32 15 13h31q6-6 6-9 0-5-20-26t-52-59-72-95-81-143-76-191-60-252-32-316q-2-38-2-109 0-389 94-680t290-494q11-12 11-16"/>
+    <path id="outline-3" d="M34 1438q0 8 3 10t13 2h21q2-2 28-27t45-43 54-61 62-81 63-101 62-124 55-149 45-176 29-203 12-234q0-117-7-198-47-572-357-913-23-25-43-44t-33-32-15-13H56q-13 0-17 2t-5 10q54 54 106 124Q428-430 428 251q0 202-26 377t-64 294-93 224-100 163-99 116q-2 2-4 4t-3 4-3 3z"/>
+    <path id="MJMAIN-2218" d="M55 251Q55 328 112 386T249 444T386 388T444 249Q444 171 388 113T250 55Q170 55 113 112T55 251ZM245 403Q188 403 142 361T96 250Q96 183 141 140T250 96Q284 96 313 109T354 135T375 160Q403 197 403 250Q403 313 360 358T245 403Z"/>
+    <path id="outline-4" d="m 32.83899,-85.06554 h 409.36814 v -77.01072 H 237.52306 32.83899 Z"/>
+    <path id="outline-5" d="m 1285.6947,77.24898 h 80.4371 l -3.8381,21.51689 h -40.2186 -40.2186 l 1.9191,-10.75845 z"/>
+    <path id="outline-6" d="M 1226.4624,149.57016 H 1425.25 l -3.8381,21.51689 h -198.7876 l 1.9191,-10.75845 z"/>
+  </defs>
+  <g id="use-flowers" inkscape:groupmode="layer" inkscape:label="Flower border" sodipodi:insensitive="true">
+    <use xlink:href="#flower1" href="#flower1" x="29.948885" y="45.224239"/>
+    <use xlink:href="#flower1" href="#flower1" x="51.612015" y="45.409393"/>
+    <use xlink:href="#flower1" href="#flower1" x="74.941544" y="44.48362"/>
+    <use xlink:href="#flower1" href="#flower1" x="95.678894" y="45.409393"/>
+    <use xlink:href="#flower1" href="#flower1" x="115.49048" y="43.187534"/>
+    <use xlink:href="#flower1" href="#flower1" x="140.8567" y="45.224239"/>
+    <use xlink:href="#flower1" href="#flower1" x="159.37221" y="46.705479"/>
+    <use xlink:href="#flower1" href="#flower1" x="183.44235" y="47.075787"/>
+    <use xlink:href="#flower1" href="#flower1" x="204.92033" y="45.964859"/>
+    <use xlink:href="#flower1" href="#flower1" x="226.028" y="48.927338"/>
+    <use xlink:href="#flower1" href="#flower1" x="247.50597" y="47.075787"/>
+    <use xlink:href="#flower1" href="#flower1" x="270.09488" y="45.964859"/>
+    <use xlink:href="#flower1" href="#flower1" x="292.31348" y="45.964859"/>
+    <use xlink:href="#flower1" href="#flower1" x="313.05084" y="46.245316"/>
+    <use xlink:href="#flower1" href="#flower1" x="337.12097" y="48.186718"/>
+    <use xlink:href="#flower1" href="#flower1" x="360.4505" y="46.335167"/>
+    <use xlink:href="#flower1" href="#flower1" x="380.05063" y="46.308853"/>
+    <use xlink:href="#flower1" href="#flower1" x="403.03616" y="45.287773"/>
+    <use xlink:href="#flower1" href="#flower1" x="423.40323" y="44.48362"/>
+    <use xlink:href="#flower1" href="#flower1" x="439.32654" y="46.335167"/>
+    <use xlink:href="#flower1" href="#flower1" x="463.3967" y="45.594547"/>
+    <use xlink:href="#flower1" href="#flower1" x="484.87466" y="47.81641"/>
+    <use xlink:href="#flower1" href="#flower1" x="507.09326" y="47.446098"/>
+    <use xlink:href="#flower1" href="#flower1" x="530.05249" y="45.964859"/>
+    <use xlink:href="#flower1" href="#flower1" x="554.49298" y="47.075787"/>
+    <use xlink:href="#flower1" href="#flower1" x="578.19281" y="45.261459"/>
+    <use xlink:href="#flower1" href="#flower1" x="605.59576" y="45.134388"/>
+    <use xlink:href="#flower1" href="#flower1" x="629.29559" y="43.039597"/>
+    <use xlink:href="#flower1" href="#flower1" x="647.07043" y="45.224239"/>
+    <use xlink:href="#flower1" href="#flower1" x="670.39996" y="46.705479"/>
+    <use xlink:href="#flower1" href="#flower1" x="667.25238" y="70.188393"/>
+    <use xlink:href="#flower1" href="#flower1" x="670.58514" y="92.40699"/>
+    <use xlink:href="#flower1" href="#flower1" x="666.88208" y="111.66311"/>
+    <use xlink:href="#flower1" href="#flower1" x="669.10394" y="134.62231"/>
+    <use xlink:href="#flower1" href="#flower1" x="668.36328" y="156.03674"/>
+    <use xlink:href="#flower1" href="#flower1" x="667.47424" y="173.81161"/>
+    <use xlink:href="#flower1" href="#flower1" x="668.21484" y="193.43805"/>
+    <use xlink:href="#flower1" href="#flower1" x="671.17731" y="213.47972"/>
+    <use xlink:href="#flower1" href="#flower1" x="671.91797" y="231.73337"/>
+    <use xlink:href="#flower1" href="#flower1" x="668.58514" y="247.26778"/>
+    <use xlink:href="#flower1" href="#flower1" x="670.43671" y="267.63483"/>
+    <use xlink:href="#flower1" href="#flower1" x="30.324205" y="68.654533"/>
+    <use xlink:href="#flower1" href="#flower1" x="32.948135" y="94.44371"/>
+    <use xlink:href="#flower1" href="#flower1" x="351.04086" y="71.015846"/>
+    <use xlink:href="#flower1" href="#flower1" x="351.96664" y="89.901649"/>
+    <use xlink:href="#flower1" href="#flower1" x="348.819" y="109.52808"/>
+    <use xlink:href="#flower1" href="#flower1" x="350.48538" y="131.37636"/>
+    <use xlink:href="#flower1" href="#flower1" x="348.4487" y="152.79079"/>
+    <use xlink:href="#flower1" href="#flower1" x="351.59631" y="172.78754"/>
+    <use xlink:href="#flower1" href="#flower1" x="352.8924" y="190.00694"/>
+    <use xlink:href="#flower1" href="#flower1" x="350.67053" y="207.78181"/>
+    <use xlink:href="#flower1" href="#flower1" x="349.37445" y="229.63011"/>
+    <use xlink:href="#flower1" href="#flower1" x="348.63385" y="247.21983"/>
+    <use xlink:href="#flower1" href="#flower1" x="351.78146" y="264.25409"/>
+    <use xlink:href="#flower1" href="#flower1" x="34.337955" y="113.05708"/>
+    <use xlink:href="#flower1" href="#flower1" x="32.856716" y="131.57259"/>
+    <use xlink:href="#flower1" href="#flower1" x="30.634855" y="147.06204"/>
+    <use xlink:href="#flower1" href="#flower1" x="30.079395" y="167.61424"/>
+    <use xlink:href="#flower1" href="#flower1" x="29.894245" y="190.57347"/>
+    <use xlink:href="#flower1" href="#flower1" x="32.116104" y="212.6069"/>
+    <use xlink:href="#flower1" href="#flower1" x="29.894245" y="225.56776"/>
+    <use xlink:href="#flower1" href="#flower1" x="32.486416" y="244.08325"/>
+    <use xlink:href="#flower1" href="#flower1" x="31.375484" y="262.0433"/>
+    <use xlink:href="#flower1" href="#flower1" x="30.449715" y="282.46841"/>
+    <use xlink:href="#flower1" href="#flower1" x="51.557384" y="283.02386"/>
+    <use xlink:href="#flower1" href="#flower1" x="73.590828" y="283.02386"/>
+    <use xlink:href="#flower1" href="#flower1" x="94.328178" y="281.72778"/>
+    <use xlink:href="#flower1" href="#flower1" x="119.13895" y="282.28323"/>
+    <use xlink:href="#flower1" href="#flower1" x="139.8763" y="280.24655"/>
+    <use xlink:href="#flower1" href="#flower1" x="160.61366" y="282.65356"/>
+    <use xlink:href="#flower1" href="#flower1" x="182.64709" y="285.43088"/>
+    <use xlink:href="#flower1" href="#flower1" x="206.9024" y="281.1723"/>
+    <use xlink:href="#flower1" href="#flower1" x="234.67564" y="283.94962"/>
+    <use xlink:href="#flower1" href="#flower1" x="257.44971" y="282.46838"/>
+    <use xlink:href="#flower1" href="#flower1" x="285.40811" y="284.31995"/>
+    <use xlink:href="#flower1" href="#flower1" x="304.47906" y="283.94962"/>
+    <use xlink:href="#flower1" href="#flower1" x="326.51251" y="283.76447"/>
+    <use xlink:href="#flower1" href="#flower1" x="354.10059" y="283.94962"/>
+    <use xlink:href="#flower1" href="#flower1" x="372.98642" y="283.39417"/>
+    <use xlink:href="#flower1" href="#flower1" x="396.31595" y="284.8754"/>
+    <use xlink:href="#flower1" href="#flower1" x="417.05328" y="283.57932"/>
+    <use xlink:href="#flower1" href="#flower1" x="435.19849" y="283.57932"/>
+    <use xlink:href="#flower1" href="#flower1" x="457.97253" y="284.31995"/>
+    <use xlink:href="#flower1" href="#flower1" x="479.63568" y="283.7645"/>
+    <use xlink:href="#flower1" href="#flower1" x="502.59491" y="284.87543"/>
+    <use xlink:href="#flower1" href="#flower1" x="525.18378" y="285.43088"/>
+    <use xlink:href="#flower1" href="#flower1" x="547.21722" y="285.61603"/>
+    <use xlink:href="#flower1" href="#flower1" x="569.99133" y="283.94965"/>
+    <use xlink:href="#flower1" href="#flower1" x="592.02472" y="284.69025"/>
+    <use xlink:href="#flower1" href="#flower1" x="616.86182" y="286.72696"/>
+    <use xlink:href="#flower1" href="#flower1" x="642.06921" y="286.54181"/>
+    <use xlink:href="#flower1" href="#flower1" x="668.36127" y="284.69025"/>
+  </g>
+  <g id="layer1" inkscape:groupmode="layer" inkscape:label="Table 1.2. Negation and reciprocation">
+    <g style="stroke-width:1.28986" transform="matrix(0.0212606,0,0,-0.02125203,77.358603,190.50075)">
+      <g style="stroke-width:1.28986" transform="translate(2587.2)">
+        <g style="stroke-width:1.28986" inkscape:label="f">
+          <use style="stroke-width:1.28986" xlink:href="#MJMATHI-66"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(827.8)" inkscape:label=":">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-3A"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(1383.6)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(1661.6)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">A</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(2416.9)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(2972.7)" inkscape:label="→">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2192"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(4250.5)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(4528.5)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">B</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(5208.1)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+      </g>
+    </g>
+    <g style="stroke-width:1.28986" transform="matrix(0.0212606,0,0,-0.02125203,400.15945,190.50075)">
+      <g style="stroke-width:1.28986" transform="translate(2587.2)">
+        <g style="stroke-width:1.28986" inkscape:label="f">
+          <use style="stroke-width:1.28986" xlink:href="#MJMATHI-66"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(827.8)" inkscape:label=":">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-3A"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(1383.6)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(1661.6)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">A</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(2416.9)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(2972.7)" inkscape:label="→">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2192"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(4250.5)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(4528.5)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">B</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(5208.1)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+      </g>
+    </g>
+    <g style="stroke-width:1.28986" transform="matrix(0.0212606,0,0,-0.02125203,399.61364,249.72289)">
+      <g style="stroke-width:1.28986" transform="translate(1587.2)">
+        <g style="stroke-width:1.28986" inkscape:label="1">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-31"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(500)" inkscape:label="∕">
+          <g style="stroke-width:1.28986">
+            <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2215"/>
+          </g>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(1000)" inkscape:label="f">
+          <use style="stroke-width:1.28986" xlink:href="#MJMATHI-66"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(1827.8)" inkscape:label=":">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-3A"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(2383.6)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(2661.6)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">A</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(3416.9)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(3972.7)" inkscape:label="→">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2192"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(5250.5)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(5528.5)" inkscape:label="1">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-31"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(6028.5)" inkscape:label="∕">
+          <g style="stroke-width:1.28986">
+            <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2215"/>
+          </g>
+        </g>
+        <g transform="translate(6528.5)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">B</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(7208.1)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+      </g>
+    </g>
+    <g style="stroke-width:1.28986" transform="matrix(0.0212606,0,0,-0.02125203,76.985763,249.72289)">
+      <g style="stroke-width:1.28986" transform="translate(2198.2)">
+        <g style="stroke-width:1.28986" inkscape:label="−">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2212"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(778)" inkscape:label="f">
+          <use style="stroke-width:1.28986" xlink:href="#MJMATHI-66"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(1605.8)" inkscape:label=":">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-3A"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(2161.6)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(2439.6)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">A</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(3194.9)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(3750.7)" inkscape:label="→">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-2192"/>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(5028.5)" inkscape:label="[">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5B"/>
+        </g>
+        <g transform="translate(5306.5)" style="font-family:Baskerville;stroke-width:1.28986">
+          <text style="stroke-width:1.28986" font-size="1105px" transform="scale(1,-1)">B</text>
+        </g>
+        <g style="stroke-width:1.28986" transform="translate(5986.1)" inkscape:label="]">
+          <use style="stroke-width:1.28986" xlink:href="#MJMAIN-5D"/>
+        </g>
+      </g>
+    </g>
+    <path aria-label="Table 1.2" style="line-height:1.2;opacity:1;fill:#000000;stroke-width:3.00001;stroke-miterlimit:2;stroke-opacity:0.765861" d="M 310.74479 6.3585 H 310.20249 L 310.28509 2.51671 H 325.79991 L 325.88251 6.3585 H 325.37557 Q 325.10442 4.77936 324.63283 4.08407 Q 324.16126 3.37699 323.61895 3.22379 Q 323.07662 3.0588 321.76801 3.0588 H 319.19792 V 14.33672 Q 319.19792 16.21048 319.28052 16.79971 Q 319.37482 17.38894 319.7639 17.67177 Q 320.15294 17.9546 321.22578 17.9546 H 322.00387 V 18.4967 H 314.03423 V 17.9546 H 314.85951 Q 315.88518 17.9546 316.27422 17.69534 Q 316.67507 17.43608 316.78118 16.89399 Q 316.89906 16.34011 316.89906 14.33672 V 3.0588 H 314.52951 Q 312.98511 3.0588 312.45457 3.212 Q 311.92406 3.35342 311.45249 4.09585 Q 310.99269 4.83828 310.74512 6.3585 Z M 335.15775 16.729 H 335.59395 Q 335.48787 18.74418 333.61334 18.74418 Q 332.81164 18.74418 332.34005 18.31993 Q 331.88028 17.89568 331.73884 17.05897 Q 330.55987 17.89568 329.58135 18.31993 Q 328.61462 18.74418 327.8483 18.74418 Q 326.8698 18.74418 326.16242 18.17851 Q 325.45508 17.61285 325.45508 16.68186 Q 325.45508 15.46804 326.634 14.56062 Q 327.82473 13.65321 329.91146 12.79293 L 331.73884 12.05049 V 11.57911 Q 331.73884 10.57741 331.60914 10.1296 Q 331.47945 9.68178 330.93713 9.32824 Q 330.39483 8.9747 329.51062 8.9747 Q 327.7422 8.9747 327.54178 10.15316 Q 327.35316 11.3552 326.55149 11.3552 Q 325.83232 11.3552 325.83232 10.67169 Q 325.83232 9.99996 326.78727 9.23396 Q 327.7422 8.45617 329.75819 8.45617 Q 331.25544 8.45617 332.08072 8.92756 Q 332.90595 9.39894 333.16533 9.99996 Q 333.43649 10.60098 333.43649 11.83837 V 15.73909 Q 333.43649 17.10611 333.57795 17.495 Q 333.71942 17.8839 334.19102 17.8839 Q 334.96912 17.8839 335.15775 16.729 Z M 331.73884 12.60437 L 330.45377 13.1229 Q 327.41209 14.36028 327.41209 16.23404 Q 327.41209 16.97648 327.80115 17.43608 Q 328.19019 17.8839 328.81504 17.8839 Q 329.36914 17.8839 330.10007 17.51857 Q 330.83105 17.15325 331.73884 16.4226 Z M 338.27903 18.88559 H 337.81923 V 5.96961 Q 337.81923 4.55545 337.73653 4.14299 Q 337.66583 3.73053 337.34749 3.53019 Q 337.04095 3.32985 336.26285 3.32985 V 2.78775 Q 336.95844 2.78775 337.93696 2.62277 Q 338.91545 2.45778 339.26916 2.2928 H 339.51674 V 9.92926 Q 340.34198 9.18682 341.19085 8.8215 Q 342.03967 8.45617 342.91207 8.45617 Q 344.99882 8.45617 346.33102 9.90568 Q 347.66322 11.3552 347.66322 13.60607 Q 347.66322 15.86872 346.29564 17.37716 Q 344.92807 18.88559 342.74703 18.88559 Q 341.67418 18.88559 340.86073 18.43778 Q 340.05905 17.98996 339.51674 17.10611 Q 338.75042 17.87211 338.27886 18.88559 Z M 339.5169 10.62455 V 14.40742 Q 339.5169 15.86872 339.70554 16.51688 Q 339.90594 17.15325 340.64869 17.74248 Q 341.39141 18.33171 342.38173 18.33171 Q 343.90256 18.33171 344.79857 17.08254 Q 345.70634 15.83337 345.70634 13.48822 Q 345.70634 11.33163 344.8575 10.21209 Q 344.02047 9.08076 342.6175 9.08076 Q 341.81584 9.08076 341.03774 9.46965 Q 340.27143 9.84676 339.5169 10.62455 Z M 352.11686 2.2928 V 15.18521 Q 352.11686 16.729 352.15206 17.12968 Q 352.19926 17.53036 352.49395 17.74248 Q 352.78869 17.9546 353.54322 17.9546 H 353.82617 V 18.4967 H 348.66242 V 17.9546 H 348.99252 Q 349.69988 17.9546 349.99462 17.76605 Q 350.30115 17.56571 350.36008 17.21217 Q 350.41908 16.85863 350.41908 15.18521 V 5.63964 Q 350.41908 4.11942 350.14792 3.73053 Q 349.87678 3.32985 348.82751 3.32985 V 2.78775 Q 349.54667 2.78775 350.51339 2.62277 Q 351.49193 2.45778 351.85739 2.2928 Z M 363.96231 12.10942 H 357.23054 Q 357.18354 12.80471 357.18354 13.14647 Q 357.18354 15.69195 357.97343 16.97648 Q 358.77509 18.24922 360.35488 18.24922 Q 362.50056 18.24922 363.39655 16.32832 H 363.96244 Q 363.58518 17.53036 362.46518 18.21387 Q 361.34518 18.88559 360.02479 18.88559 Q 358.79867 18.88559 357.70226 18.27279 Q 356.61764 17.6482 355.92207 16.51688 Q 355.22648 15.38555 355.22648 13.77105 Q 355.22648 11.48483 356.57048 9.97639 Q 357.91447 8.45617 359.93045 8.45617 Q 361.82855 8.45617 362.86603 9.61107 Q 363.90349 10.76596 363.96244 12.10942 Z M 361.89915 11.63803 Q 361.93455 11.36698 361.93455 11.15486 Q 361.93455 10.11781 361.32149 9.55215 Q 360.72023 8.9747 359.83603 8.9747 Q 357.69035 8.9747 357.27773 11.63803 Z M 377.6204 2.66991 H 378.13913 V 15.18521 Q 378.13913 16.729 378.17453 17.12968 Q 378.22163 17.53036 378.51643 17.74248 Q 378.81115 17.9546 379.56568 17.9546 H 380.02548 V 18.4967 H 374.72022 V 17.9546 H 375.10929 Q 375.95811 17.9546 376.20569 17.71891 Q 376.46506 17.47143 376.50043 17.14146 Q 376.54753 16.79971 376.54753 15.18521 V 6.79454 Q 376.54753 5.20361 376.51233 4.87364 Q 376.47693 4.53188 376.2058 4.2844 Q 375.94645 4.02514 375.1094 4.02514 H 374.60244 V 3.48305 Q 376.64201 3.4477 377.62053 2.66991 Z M 385.06839 17.61285 Q 385.06839 17.09433 385.43384 16.729 Q 385.81111 16.35189 386.32984 16.35189 Q 386.86036 16.35189 387.22585 16.729 Q 387.6031 17.09432 387.6031 17.61285 Q 387.6031 18.14316 387.22585 18.50848 Q 386.84859 18.88559 386.32984 18.88559 Q 385.79931 18.88559 385.43384 18.4967 Q 385.06839 18.11959 385.06839 17.61285 Z M 390.86586 18.4967 V 17.76605 Q 392.20986 16.71722 394.26121 14.45456 Q 396.32434 12.18012 397.23214 10.53027 Q 398.13993 8.88042 398.13993 7.19522 Q 398.13993 5.18004 397.22035 4.23727 Q 396.30078 3.28271 394.93318 3.28271 Q 393.58919 3.28271 392.84648 4.15477 Q 392.11554 5.02684 392.11554 6.01675 Q 392.11554 7.14807 393.07048 7.80802 Q 393.42416 8.05549 393.42416 8.18513 Q 393.42416 8.39725 393.0233 8.76257 Q 392.62247 9.1279 392.3631 9.1279 Q 392.00942 9.1279 391.50247 8.42082 Q 391.00732 7.70196 391.00732 6.58241 Q 391.00732 4.77936 392.41027 3.73053 Q 393.81321 2.66991 395.48731 2.66991 Q 397.25571 2.66991 398.67044 3.76588 Q 400.09695 4.86185 400.09695 7.01844 Q 400.09695 8.37368 399.46033 9.59929 Q 398.8237 10.8131 396.35974 13.32324 Q 393.90751 15.82158 392.41027 17.08254 H 399.90832 L 399.23634 19.7223 H 398.68222 Q 398.68222 19.51018 398.75292 19.29805 Q 398.78812 19.18022 398.78812 18.97987 Q 398.78812 18.62633 398.63486 18.55562 Q 398.48159 18.49671 397.80958 18.49671 Z" inkscape:label="Table 1.2"/>
+    <g transform="translate(-10.473947,-5.8075419)">
+      <g style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" transform="matrix(0.02130965,0,0,-0.02130965,119.06347,136.21657)">
+        <use xlink:href="#MJMAIN-28"/>
+        <use xlink:href="#MJMAIN-2212" x="388.99982"/>
+        <use xlink:href="#MJMATHI-66" x="1166.99993"/>
+        <use xlink:href="#MJMAIN-29" x="1717.00004"/>
+        <use xlink:href="#MJMAIN-28" x="2105.99986"/>
+        <use xlink:href="#MJMATHI-78" x="2495.00015"/>
+        <use xlink:href="#MJMAIN-29" x="3067.00016"/>
+        <use xlink:href="#MJMAIN-3D" x="3733.79995"/>
+        <use xlink:href="#MJMAIN-2212" x="4789.60002"/>
+        <use xlink:href="#MJMATHI-66" x="5567.60012"/>
+        <use xlink:href="#MJMAIN-28" x="6117.59977"/>
+        <use xlink:href="#MJMATHI-78" x="6506.60006"/>
+        <use xlink:href="#MJMAIN-29" x="7078.60007"/>
+      </g>
+    </g>
+    <g transform="translate(106.83425,-5.8075419)">
+      <g transform="matrix(0.02130965,0,0,-0.02130965,320.81471,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-28"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,329.10417,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-31"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,339.75899,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <g style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+          <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-2215"/>
+        </g>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,350.41382,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMATHI-66"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,362.13412,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-29"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,370.42358,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-28"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,378.71303,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMATHI-78"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,390.90215,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-29"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,405.10929,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-3D"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,427.60802,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-31"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,438.26285,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <g style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+          <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-2215"/>
+        </g>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,448.91767,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMATHI-66"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,460.63798,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-28"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,468.92743,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMATHI-78"/>
+      </g>
+      <g transform="matrix(0.02130965,0,0,-0.02130965,481.11655,136.21657)" style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none">
+        <use style="fill:#000000;stroke:#000000;stroke-width:1.26703;stroke-dasharray:none" xlink:href="#MJMAIN-29"/>
+      </g>
+    </g>
+  </g>
+  <g id="layer9" inkscape:label="Column labels" inkscape:groupmode="layer">
+    <g transform="matrix(1.14,0,0,1.1525577,-31.986928,-9.4691356)" style="stroke-width:0.872401">
+      <path d="m 165.11298,82.995 h 62.37389 l -2.97624,16.67825 H 193.3237 162.13675 l 1.48811,-8.33913 z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path aria-label="formula" d="m 170.44455,95.83308 1.0489,-5.937 h -0.70801 l 0.15734,-0.91742 h 0.708 l 0.31468,-1.7562 1.25866,-1.04847 h 1.83558 l -0.17044,0.95674 h -1.14069 l -0.73423,0.64219 -0.20977,1.20574 h 1.46846 l -0.15733,0.91742 h -1.46847 l -1.04889,5.937 z m 8.59786,0 h -3.27782 l -1.21933,-1.48098 0.72111,-4.11526 1.46847,-1.25818 h 3.26469 l 1.23246,1.49409 -0.73423,4.11526 z m -2.72713,-0.91742 h 2.25513 l 0.85223,-0.72082 0.62933,-3.57793 -0.59,-0.72083 h -2.26824 l -0.83912,0.72083 -0.62933,3.57793 z m 6.02804,0.91742 1.20623,-6.85442 h 1.15378 l -0.20978,1.21886 1.31112,-1.21886 h 1.84869 l -0.20977,1.15333 h -1.69135 l -1.48158,1.28438 -0.77355,4.41671 z m 5.38559,0 1.20624,-6.85442 h 1.15378 l -0.20978,1.21886 1.29802,-1.21886 h 2.50424 l 1.06202,1.25818 1.36356,-1.25818 h 2.50424 l 1.23246,1.46787 -0.944,5.38655 h -1.15379 l 0.91778,-5.18996 -0.5769,-0.74704 h -1.7438 l -1.56022,1.33681 -0.8129,4.60019 h -1.15379 l 0.91779,-5.18996 -0.56378,-0.74704 h -1.7438 l -1.77001,1.52029 -0.77358,4.41671 z m 14.55035,0 -1.12757,-1.37613 0.97024,-5.47829 h 1.15378 l -0.91779,5.20307 0.56379,0.73393 h 1.71757 l 1.6389,-1.41545 0.79979,-4.52155 h 1.15378 l -1.20623,6.85441 h -1.15378 l 0.19667,-1.1271 -1.29803,1.1271 z m 6.95895,0 1.70446,-9.65909 h 1.15378 l -1.70444,9.65909 z m 4.11379,0 -1.12755,-1.37613 0.28845,-1.69067 1.46845,-1.24506 h 3.6056 l 0.15733,-0.85189 -0.59,-0.72082 h -3.2516 l 0.17045,-0.96985 h 3.57938 l 1.27178,1.54651 -0.94401,5.30791 h -1.15379 l 0.18356,-1.04848 -1.23246,1.04848 z m 0.65557,-0.91742 h 1.6389 l 1.58647,-1.33681 0.19667,-1.15332 -2.98936,0.0131 -0.83914,0.70772 -0.18354,1.04848 z" style="line-height:1.2;stroke-width:0.741542;stroke-miterlimit:2;stroke-opacity:0.78" inkscape:label="formula"/>
+      <path d="M 163.62486,91.33412 H 136.83885" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 252.78479,91.33412 H 225.99876" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+    </g>
+    <g transform="matrix(1.14,0,0,1.1525577,-32.020941,-13.58292)" style="stroke-width:0.872401">
+      <path d="m 119.46928,139.05285 h 154.1472 l -2.97624,16.67827 H 116.49306 l 1.48811,-8.33915 z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path aria-label="component signatures" d="m 124.82497,151.89102 -1.25868,-1.5334 0.72111,-4.06286 1.45535,-1.25816 h 3.05492 l 1.1669,1.42855 -0.14422,0.85189 h -1.1538 l 0.11801,-0.70772 -0.52444,-0.6553 h -2.04536 l -0.85224,0.72082 -0.61621,3.53861 0.58999,0.72083 h 3.78915 l -0.17044,0.95674 z m 10.60386,0 h -3.27781 l -1.21935,-1.48098 0.72112,-4.11528 1.46846,-1.25816 h 3.26469 l 1.23246,1.49409 -0.73423,4.11525 z m -2.72714,-0.91743 h 2.25513 l 0.85224,-0.72082 0.62933,-3.57793 -0.59,-0.72082 h -2.26825 l -0.83912,0.72082 -0.62934,3.57793 z m 6.02803,0.91743 1.20623,-6.85442 h 1.1538 l -0.20977,1.21885 1.298,-1.21885 h 2.50425 l 1.06201,1.25816 1.36357,-1.25816 h 2.50424 l 1.23245,1.46786 -0.944,5.38656 h -1.15379 l 0.91779,-5.18996 -0.5769,-0.74704 h -1.74379 l -1.56023,1.33681 -0.8129,4.60019 h -1.15379 l 0.91778,-5.18996 -0.56377,-0.74704 h -1.7438 l -1.77002,1.52028 -0.77356,4.41672 z m 12.88524,2.4508 1.6389,-9.30522 h 1.15378 l -0.18355,1.04847 1.12756,-1.04847 h 2.62225 l 1.14068,1.38924 -0.72112,4.10216 -1.59958,1.36302 h -2.43868 l -0.97024,-1.10091 -0.61622,3.55171 z m 3.08113,-3.36823 h 1.74379 l 0.83912,-0.72082 0.62934,-3.57793 -0.5769,-0.72082 h -1.73067 l -1.59958,1.37613 -0.40644,2.29352 z m 10.0401,0.91743 h -3.27781 l -1.21934,-1.48098 0.72112,-4.11528 1.46846,-1.25816 h 3.26469 l 1.23246,1.49409 -0.73424,4.11525 z m -2.72714,-0.91743 h 2.25514 l 0.85223,-0.72082 0.62933,-3.57793 -0.59,-0.72082 h -2.26825 l -0.8391,0.72082 -0.62935,3.57793 z m 6.02806,0.91743 1.20623,-6.85442 h 1.15378 l -0.20979,1.21885 1.29802,-1.21885 h 2.50425 l 1.24558,1.46786 -0.95714,5.38656 h -1.15377 l 0.91778,-5.18996 -0.56378,-0.74704 h -1.7438 l -1.77002,1.52028 -0.77357,4.41672 z m 9.71229,0 -1.21933,-1.49408 0.7211,-4.10218 1.46847,-1.25816 h 3.06803 l 1.23244,1.49409 -0.41954,2.35907 h -4.65449 l -0.22289,1.32369 0.5769,0.72083 h 3.82847 l -0.17044,0.95674 z m 0.35401,-3.91869 h 3.5007 l 0.236,-1.29749 -0.59001,-0.72082 h -2.07157 l -0.83913,0.72082 z m 6.02805,3.91869 1.20623,-6.85442 h 1.15378 l -0.20976,1.21885 1.298,-1.21885 h 2.50423 l 1.24559,1.46786 -0.95713,5.38656 h -1.15379 l 0.9178,-5.18996 -0.56379,-0.74704 h -1.7438 l -1.77,1.52028 -0.77359,4.41672 z m 9.72542,0 -1.03579,-1.24508 0.826,-4.69192 h -0.72111 l 0.15733,-0.91742 h 0.74733 l 0.59,-1.75618 h 0.85225 l -0.31467,1.75618 h 1.46847 l -0.17046,0.91742 h -1.45535 l -0.76044,4.33807 0.49823,0.64219 h 1.14067 l -0.17046,0.95674 z m 6.09047,0 0.17045,-0.95674 h 3.6318 l 0.72112,-0.62909 0.14423,-0.82568 -0.53757,-0.65528 h -2.50424 l -1.1669,-1.41545 0.20977,-1.19263 1.3767,-1.17955 h 3.90714 l -0.17045,0.96985 h -3.31716 l -0.70799,0.58977 -0.11799,0.66838 0.52444,0.62909 h 2.50425 l 1.18,1.45477 -0.236,1.34992 -1.38978,1.19264 z m 8.61096,-7.60145 0.27534,-1.54651 h 1.15379 l -0.27534,1.54651 z m -1.33734,7.60145 1.20623,-6.85442 h 1.15379 l -1.20623,6.85442 z m 3.31401,2.4508 0.17044,-0.95672 3.69737,-0.0131 0.85224,-0.70771 0.31467,-1.84794 -1.12758,1.07469 h -2.53046 l -1.20624,-1.46788 0.72112,-4.11527 1.48157,-1.27127 h 2.5567 l 0.93088,1.0878 0.19668,-1.0878 h 1.15379 l -1.4029,7.9422 -1.59958,1.36302 z m 3.67115,-3.36823 1.57334,-1.36302 0.40645,-2.29353 -1.10134,-1.36302 h -1.73068 l -0.83913,0.72082 -0.62933,3.57793 0.59,0.72082 z m 4.53337,0.91743 1.20624,-6.85442 h 1.15379 l -0.20979,1.21885 1.29802,-1.21885 h 2.50426 l 1.24554,1.46786 -0.95711,5.38656 h -1.15379 l 0.91779,-5.18996 -0.56378,-0.74704 h -1.74379 l -1.77002,1.52028 -0.77357,4.41672 z m 9.14852,0 -1.12756,-1.37613 0.28844,-1.69066 1.46846,-1.24507 h 3.60559 l 0.15735,-0.8519 -0.59002,-0.72081 h -3.25159 l 0.17045,-0.96985 h 3.57938 l 1.27178,1.5465 -0.944,5.30792 h -1.15381 l 0.18356,-1.04848 -1.23244,1.04848 z m 0.65556,-0.91743 h 1.6389 l 1.58647,-1.33681 0.19667,-1.15332 -2.98937,0.013 -0.83912,0.70773 -0.18356,1.04847 z m 7.45718,0.91743 -1.03579,-1.24508 0.826,-4.69192 h -0.7211 l 0.15733,-0.91742 h 0.74733 l 0.59001,-1.75618 h 0.85222 l -0.31466,1.75618 h 1.46846 l -0.17045,0.91742 h -1.45535 l -0.76044,4.33807 0.49821,0.64219 h 1.14069 l -0.17045,0.95674 z m 4.34979,0 -1.12756,-1.37613 0.97023,-5.47829 h 1.15378 l -0.91778,5.20306 0.56377,0.73393 h 1.71758 l 1.6389,-1.41543 0.79979,-4.52156 h 1.15379 l -1.20623,6.85442 h -1.15379 l 0.19667,-1.12711 -1.29801,1.12711 z m 6.95896,0 1.20623,-6.85442 h 1.15379 l -0.20979,1.21885 1.31113,-1.21885 h 1.84868 l -0.20977,1.15333 h -1.69134 l -1.48158,1.28437 -0.77356,4.41672 z m 6.56562,0 -1.21935,-1.49408 0.72111,-4.10218 1.46846,-1.25816 h 3.06803 l 1.23246,1.49409 -0.41957,2.35907 h -4.65448 l -0.22288,1.32369 0.57688,0.72083 h 3.82848 l -0.17044,0.95674 z m 0.35399,-3.91869 h 3.5007 l 0.236,-1.29749 -0.58999,-0.72082 h -2.07158 l -0.83912,0.72082 z m 6.02806,3.91869 0.17044,-0.95674 h 3.63182 l 0.72111,-0.62909 0.14422,-0.82568 -0.53755,-0.65528 h -2.50425 l -1.1669,-1.41545 0.20978,-1.19263 1.37668,-1.17955 h 3.90715 l -0.17044,0.96985 h -3.31715 l -0.708,0.58977 -0.118,0.66838 0.52445,0.62909 h 2.50423 l 1.18001,1.45477 -0.23599,1.34992 -1.3898,1.19264 z" style="line-height:1.2;stroke-width:0.741542;stroke-miterlimit:2;stroke-opacity:0.78" inkscape:label="component signatures"/>
+      <path d="M 117.98117,147.39197 H 91.19515" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 298.9144,147.39197 H 272.12837" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+    </g>
+    <g transform="matrix(1.14,0,0,1.1525577,-32.015338,-33.230884)" style="stroke-width:0.872401">
+      <path d="m 130.66461,206.64216 h 131.67652 l -2.97624,16.67825 H 127.68838 l 1.48812,-8.33912 z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path aria-label="resultant signature" d="m 135.30962,219.48026 1.20622,-6.85441 h 1.15379 l -0.20978,1.21885 1.31113,-1.21885 h 1.84869 l -0.20979,1.15332 h -1.69133 l -1.48159,1.28439 -0.77356,4.4167 z m 6.56562,0 -1.21936,-1.49408 0.72112,-4.10215 1.46845,-1.25818 h 3.06804 l 1.23245,1.49408 -0.41956,2.35907 h -4.65449 l -0.22287,1.32369 0.57687,0.72084 h 3.82849 l -0.17045,0.95673 z m 0.35399,-3.91869 h 3.5007 l 0.236,-1.29748 -0.59,-0.72082 h -2.07158 l -0.83911,0.72082 z m 6.02805,3.91869 0.17043,-0.95673 h 3.63183 l 0.72111,-0.62909 0.14422,-0.82568 -0.53754,-0.6553 h -2.50426 l -1.1669,-1.41544 0.20979,-1.19263 1.37668,-1.17954 h 3.90714 l -0.17045,0.96983 h -3.31714 l -0.708,0.58976 -0.11801,0.66842 0.52446,0.6291 h 2.50423 l 1.18001,1.45474 -0.23598,1.34991 -1.3898,1.19265 z m 8.51919,0 -1.12757,-1.37612 0.97024,-5.47829 h 1.15378 l -0.91778,5.20307 0.56377,0.73392 h 1.71759 l 1.6389,-1.41544 0.79978,-4.52155 h 1.15379 l -1.20622,6.85441 h -1.1538 l 0.19667,-1.12712 -1.29801,1.12712 z m 6.95894,0 1.70448,-9.65908 h 1.15377 l -1.70444,9.65908 z m 4.6907,0 -1.03578,-1.24506 0.82601,-4.69193 h -0.72113 l 0.15735,-0.91742 h 0.74733 l 0.59002,-1.75621 h 0.85222 l -0.31467,1.75621 h 1.46846 l -0.17044,0.91742 h -1.45536 l -0.76044,4.33806 0.49822,0.6422 h 1.14068 l -0.17043,0.95673 z m 3.8778,0 -1.12756,-1.37612 0.28845,-1.69068 1.46843,-1.24506 h 3.60561 l 0.15734,-0.85188 -0.59001,-0.72084 h -3.25159 l 0.17044,-0.96983 h 3.57938 l 1.27179,1.5465 -0.94402,5.30791 h -1.15379 l 0.18357,-1.04848 -1.23247,1.04848 z m 0.65557,-0.91742 h 1.63891 l 1.58645,-1.3368 0.19666,-1.15333 -2.98935,0.0131 -0.83912,0.70772 -0.18356,1.04848 z m 6.11981,0.91742 1.20623,-6.85441 h 1.1538 l -0.20978,1.21885 1.29801,-1.21885 h 2.50424 l 1.24557,1.46788 -0.95712,5.38653 h -1.15379 l 0.91779,-5.18996 -0.56378,-0.74703 h -1.7438 l -1.77001,1.52029 -0.77356,4.4167 z m 9.72541,0 -1.03578,-1.24506 0.82602,-4.69193 h -0.72113 l 0.15733,-0.91742 h 0.74734 l 0.59002,-1.75621 h 0.85222 l -0.31466,1.75621 h 1.46845 l -0.17045,0.91742 h -1.45534 l -0.76046,4.33806 0.49824,0.6422 h 1.14067 l -0.17044,0.95673 z m 6.09048,0 0.17046,-0.95673 h 3.63181 l 0.72111,-0.62909 0.14423,-0.82568 -0.53757,-0.6553 h -2.50425 l -1.1669,-1.41544 0.20979,-1.19263 1.37668,-1.17954 h 3.90715 l -0.17045,0.96983 h -3.31714 l -0.70801,0.58976 -0.118,0.66842 0.52445,0.6291 h 2.50425 l 1.18001,1.45474 -0.23601,1.34991 -1.38979,1.19265 z m 8.61097,-7.60145 0.27534,-1.54651 h 1.15378 l -0.27533,1.54651 z m -1.33735,7.60145 1.20624,-6.85441 h 1.1538 l -1.20623,6.85441 z m 3.31402,2.45081 0.17043,-0.95674 3.69738,-0.013 0.85223,-0.70773 0.31467,-1.84793 -1.12756,1.07469 h -2.53047 l -1.20625,-1.46787 0.72113,-4.11527 1.48158,-1.27127 h 2.55669 l 0.93089,1.08779 0.19667,-1.08779 h 1.15378 l -1.40288,7.94219 -1.59959,1.36303 z m 3.67114,-3.36823 1.57335,-1.36301 0.40646,-2.29354 -1.10135,-1.36302 h -1.73068 l -0.83913,0.72082 -0.62934,3.57793 0.59001,0.72082 z m 4.53337,0.91742 1.20623,-6.85441 h 1.1538 l -0.20977,1.21885 1.298,-1.21885 h 2.50424 l 1.24558,1.46788 -0.95713,5.38653 h -1.15379 l 0.9178,-5.18996 -0.56379,-0.74703 h -1.7438 l -1.77001,1.52029 -0.77357,4.4167 z m 9.14854,0 -1.12758,-1.37612 0.28846,-1.69068 1.46846,-1.24506 h 3.60558 l 0.15734,-0.85188 -0.59001,-0.72084 h -3.25158 l 0.17044,-0.96983 h 3.57937 l 1.27178,1.5465 -0.944,5.30791 h -1.15379 l 0.18356,-1.04848 -1.23245,1.04848 z m 0.65557,-0.91742 h 1.6389 l 1.58645,-1.3368 0.19668,-1.15333 -2.98937,0.0131 -0.83912,0.70772 -0.18356,1.04848 z m 7.45714,0.91742 -1.03577,-1.24506 0.826,-4.69193 h -0.72112 l 0.15734,-0.91742 h 0.74734 l 0.59,-1.75621 h 0.85224 l -0.31467,1.75621 h 1.46846 l -0.17046,0.91742 h -1.45533 l -0.76045,4.33806 0.49821,0.6422 h 1.14069 l -0.17045,0.95673 z m 4.3498,0 -1.12756,-1.37612 0.97023,-5.47829 h 1.1538 l -0.9178,5.20307 0.56379,0.73392 h 1.71758 l 1.6389,-1.41544 0.79977,-4.52155 h 1.1538 l -1.20623,6.85441 h -1.1538 l 0.19668,-1.12712 -1.29802,1.12712 z m 6.95897,0 1.20623,-6.85441 h 1.15378 l -0.20977,1.21885 1.31113,-1.21885 h 1.84868 l -0.20978,1.15332 h -1.69136 l -1.48157,1.28439 -0.77356,4.4167 z m 6.5656,0 -1.21934,-1.49408 0.72113,-4.10215 1.46845,-1.25818 h 3.06802 l 1.23246,1.49408 -0.41955,2.35907 h -4.65449 l -0.2229,1.32369 0.5769,0.72084 h 3.82848 l -0.17044,0.95673 z m 0.35401,-3.91869 h 3.5007 l 0.23601,-1.29748 -0.59001,-0.72082 h -2.07158 l -0.83913,0.72082 z" style="line-height:1.2;stroke-width:0.741542;stroke-miterlimit:2;stroke-opacity:0.78" inkscape:label="resultant signature"/>
+      <path d="M 129.1765,214.98129 H 102.39047" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 287.63903,214.98129 H 260.85301" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+    </g>
+    <g transform="matrix(1.14,0,0,1.1525577,-71.1285,-9.4691356)" style="stroke-width:0.872401">
+      <path d="m 482.10254,82.995 h 62.37389 l -2.97623,16.67825 h -31.18693 -31.18695 l 1.48812,-8.33913 z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path aria-label="formula" d="m 487.4341,95.83308 1.04891,-5.937 h -0.70802 l 0.15733,-0.91742 h 0.70801 l 0.31467,-1.7562 1.25869,-1.04847 h 1.83557 l -0.17045,0.95674 h -1.14067 l -0.73424,0.64219 -0.20977,1.20574 h 1.46845 l -0.15733,0.91742 h -1.46846 l -1.04891,5.937 z m 8.59786,0 h -3.27781 l -1.21934,-1.48098 0.72112,-4.11526 1.46846,-1.25818 h 3.26469 l 1.23246,1.49409 -0.73422,4.11526 z m -2.72713,-0.91742 h 2.25513 l 0.85224,-0.72082 0.62933,-3.57793 -0.59001,-0.72083 h -2.26823 l -0.83912,0.72083 -0.62934,3.57793 z m 6.02803,0.91742 1.20625,-6.85442 h 1.15378 l -0.20978,1.21886 1.31113,-1.21886 h 1.84868 l -0.20978,1.15333 h -1.69135 l -1.48157,1.28438 -0.77355,4.41671 z m 5.38561,0 1.20624,-6.85442 h 1.15379 l -0.2098,1.21886 1.29802,-1.21886 h 2.50425 l 1.06201,1.25818 1.36356,-1.25818 h 2.50425 l 1.23247,1.46787 -0.94402,5.38655 h -1.15378 l 0.91778,-5.18996 -0.5769,-0.74704 h -1.74379 l -1.56024,1.33681 -0.8129,4.60019 h -1.15378 l 0.91779,-5.18996 -0.56379,-0.74704 h -1.7438 l -1.77001,1.52029 -0.77358,4.41671 z m 14.55034,0 -1.12756,-1.37613 0.97023,-5.47829 h 1.15378 l -0.91778,5.20307 0.56377,0.73393 h 1.71759 l 1.63889,-1.41545 0.79979,-4.52155 h 1.1538 l -1.20624,6.85441 h -1.15379 l 0.19667,-1.1271 -1.29802,1.1271 z m 6.95896,0 1.70446,-9.65909 h 1.15378 l -1.70445,9.65909 z m 4.1138,0 -1.12757,-1.37613 0.28845,-1.69067 1.46846,-1.24506 h 3.60559 l 0.15733,-0.85189 -0.59,-0.72082 h -3.25159 l 0.17045,-0.96985 h 3.57937 l 1.27178,1.54651 -0.944,5.30791 h -1.15379 l 0.18356,-1.04848 -1.23245,1.04848 z m 0.65557,-0.91742 h 1.63889 l 1.58646,-1.33681 0.19668,-1.15332 -2.98936,0.0131 -0.83913,0.70772 -0.18355,1.04848 z" style="line-height:1.2;stroke-width:0.741542;stroke-miterlimit:2;stroke-opacity:0.78" inkscape:label="formula"/>
+      <path d="M 480.61444,91.33412 H 453.82841" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 569.77435,91.33412 H 542.98832" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+    </g>
+    <g transform="matrix(1.14,0,0,1.1525577,-71.122312,-13.58292)" style="stroke-width:0.872401">
+      <path d="m 436.17169,139.05285 h 154.1472 l -2.97623,16.67827 h -154.1472 l 1.48813,-8.33915 z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path aria-label="component signatures" d="m 441.52741,151.89102 -1.25866,-1.5334 0.7211,-4.06286 1.45537,-1.25816 h 3.05491 l 1.16689,1.42855 -0.14422,0.85189 h -1.1538 l 0.118,-0.70772 -0.52444,-0.6553 h -2.04535 l -0.85223,0.72082 -0.61623,3.53861 0.59001,0.72083 h 3.78913 l -0.17044,0.95674 z m 10.60387,0 h -3.27781 l -1.21935,-1.48098 0.72112,-4.11528 1.46846,-1.25816 h 3.26469 l 1.23247,1.49409 -0.73423,4.11525 z m -2.72714,-0.91743 h 2.25512 l 0.85224,-0.72082 0.62934,-3.57793 -0.59001,-0.72082 h -2.26823 l -0.83912,0.72082 -0.62935,3.57793 z m 6.02803,0.91743 1.20624,-6.85442 h 1.1538 l -0.20979,1.21885 1.29802,-1.21885 h 2.50424 l 1.06201,1.25816 1.36357,-1.25816 h 2.50425 l 1.23246,1.46786 -0.94402,5.38656 h -1.15378 l 0.91778,-5.18996 -0.5769,-0.74704 h -1.74379 l -1.56023,1.33681 -0.81291,4.60019 h -1.15378 l 0.91779,-5.18996 -0.56379,-0.74704 h -1.74379 l -1.77002,1.52028 -0.77356,4.41672 z m 12.88524,2.4508 1.6389,-9.30522 h 1.15379 l -0.18358,1.04847 1.12759,-1.04847 h 2.62224 l 1.14068,1.38924 -0.72113,4.10216 -1.59956,1.36302 h -2.4387 l -0.97021,-1.10091 -0.61625,3.55171 z m 3.08113,-3.36823 h 1.7438 l 0.83911,-0.72082 0.62935,-3.57793 -0.5769,-0.72082 h -1.73069 l -1.59957,1.37613 -0.40644,2.29352 z m 10.04009,0.91743 h -3.2778 l -1.21935,-1.48098 0.72111,-4.11528 1.46848,-1.25816 h 3.26469 l 1.23246,1.49409 -0.73424,4.11525 z m -2.72713,-0.91743 h 2.25514 l 0.85222,-0.72082 0.62935,-3.57793 -0.59001,-0.72082 h -2.26824 l -0.83913,0.72082 -0.62933,3.57793 z m 6.02805,0.91743 1.20623,-6.85442 h 1.15379 l -0.20979,1.21885 1.29802,-1.21885 h 2.50425 l 1.24556,1.46786 -0.95712,5.38656 h -1.15379 l 0.91779,-5.18996 -0.56379,-0.74704 h -1.74379 l -1.77002,1.52028 -0.77355,4.41672 z m 9.7123,0 -1.21934,-1.49408 0.72113,-4.10218 1.46844,-1.25816 h 3.06803 l 1.23245,1.49409 -0.41955,2.35907 h -4.65449 l -0.22289,1.32369 0.5769,0.72083 h 3.82848 l -0.17045,0.95674 z m 0.354,-3.91869 h 3.50071 l 0.23599,-1.29749 -0.58999,-0.72082 h -2.07159 l -0.83911,0.72082 z m 6.02805,3.91869 1.20624,-6.85442 h 1.15378 l -0.20977,1.21885 1.298,-1.21885 h 2.50425 l 1.24557,1.46786 -0.95712,5.38656 h -1.15379 l 0.9178,-5.18996 -0.56379,-0.74704 h -1.74379 l -1.77003,1.52028 -0.77356,4.41672 z m 9.72542,0 -1.03578,-1.24508 0.82599,-4.69192 h -0.7211 l 0.15733,-0.91742 h 0.74735 l 0.59,-1.75618 h 0.85223 l -0.31468,1.75618 h 1.46846 l -0.17045,0.91742 h -1.45535 l -0.76044,4.33807 0.49823,0.64219 h 1.14067 l -0.17045,0.95674 z m 6.09048,0 0.17044,-0.95674 h 3.63181 l 0.72112,-0.62909 0.14421,-0.82568 -0.53754,-0.65528 h -2.50425 l -1.1669,-1.41545 0.20977,-1.19263 1.37669,-1.17955 h 3.90714 l -0.17044,0.96985 h -3.31714 l -0.70802,0.58977 -0.118,0.66838 0.52446,0.62909 h 2.50423 l 1.18002,1.45477 -0.23599,1.34992 -1.38979,1.19264 z m 8.61096,-7.60145 0.27534,-1.54651 h 1.15378 l -0.27532,1.54651 z m -1.33735,7.60145 1.20623,-6.85442 h 1.1538 l -1.20624,6.85442 z m 3.31402,2.4508 0.17044,-0.95672 3.69738,-0.0131 0.85222,-0.70771 0.31468,-1.84794 -1.12758,1.07469 h -2.53046 l -1.20624,-1.46788 0.72113,-4.11527 1.48156,-1.27127 h 2.55669 l 0.93089,1.0878 0.19668,-1.0878 h 1.1538 l -1.40291,7.9422 -1.59957,1.36302 z m 3.67114,-3.36823 1.57336,-1.36302 0.40644,-2.29353 -1.10135,-1.36302 h -1.73068 l -0.83912,0.72082 -0.62933,3.57793 0.59,0.72082 z m 4.53339,0.91743 1.20623,-6.85442 h 1.15377 l -0.20977,1.21885 1.29802,-1.21885 h 2.50425 l 1.24556,1.46786 -0.95713,5.38656 h -1.15377 l 0.91778,-5.18996 -0.56379,-0.74704 h -1.7438 l -1.77002,1.52028 -0.77355,4.41672 z m 9.1485,0 -1.12755,-1.37613 0.28845,-1.69066 1.46845,-1.24507 h 3.60559 l 0.15733,-0.8519 -0.59,-0.72081 h -3.25159 l 0.17045,-0.96985 h 3.57937 l 1.27179,1.5465 -0.94401,5.30792 h -1.15379 l 0.18355,-1.04848 -1.23246,1.04848 z m 0.65557,-0.91743 h 1.6389 l 1.58646,-1.33681 0.19669,-1.15332 -2.98938,0.013 -0.83912,0.70773 -0.18355,1.04847 z m 7.45717,0.91743 -1.03579,-1.24508 0.82601,-4.69192 h -0.72112 l 0.15734,-0.91742 h 0.74733 l 0.59,-1.75618 h 0.85225 l -0.31468,1.75618 h 1.46847 l -0.17045,0.91742 h -1.45535 l -0.76044,4.33807 0.49822,0.64219 h 1.14068 l -0.17046,0.95674 z m 4.34979,0 -1.12755,-1.37613 0.97022,-5.47829 h 1.15379 l -0.91777,5.20306 0.56378,0.73393 h 1.71756 l 1.63891,-1.41543 0.79978,-4.52156 h 1.15379 l -1.20623,6.85442 h -1.1538 l 0.19669,-1.12711 -1.29803,1.12711 z m 6.95897,0 1.20623,-6.85442 h 1.15379 l -0.20979,1.21885 1.31113,-1.21885 h 1.84868 l -0.20977,1.15333 h -1.69136 l -1.48155,1.28437 -0.77358,4.41672 z m 6.56561,0 -1.21934,-1.49408 0.72111,-4.10218 1.46847,-1.25816 h 3.06803 l 1.23246,1.49409 -0.41958,2.35907 h -4.65447 l -0.2229,1.32369 0.57689,0.72083 h 3.82849 l -0.17045,0.95674 z m 0.354,-3.91869 h 3.50071 l 0.236,-1.29749 -0.59,-0.72082 h -2.07158 l -0.83913,0.72082 z m 6.02807,3.91869 0.17042,-0.95674 h 3.63181 l 0.72113,-0.62909 0.14422,-0.82568 -0.53756,-0.65528 h -2.50425 l -1.16689,-1.41545 0.20977,-1.19263 1.37669,-1.17955 h 3.90715 l -0.17046,0.96985 h -3.31714 l -0.708,0.58977 -0.11799,0.66838 0.52443,0.62909 h 2.50425 l 1.18001,1.45477 -0.236,1.34992 -1.38978,1.19264 z" style="line-height:1.2;stroke-width:0.741542;stroke-miterlimit:2;stroke-opacity:0.78" inkscape:label="component signatures"/>
+      <path d="M 434.68359,147.39197 H 407.89756" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 615.61681,147.39197 H 588.83077" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+    </g>
+    <g transform="matrix(1.14,0,0,1.1525577,-71.097133,-33.230884)" style="stroke-width:0.872401">
+      <path d="m 446.91916,206.64216 h 132.29258 l -2.97622,16.67825 H 443.94294 l 1.4881,-8.33912 z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path aria-label="resultant signature" d="m 452.38562,219.48026 1.20623,-6.85441 h 1.15379 l -0.20979,1.21885 1.31113,-1.21885 h 1.84868 l -0.20977,1.15332 h -1.69135 l -1.48157,1.28439 -0.77357,4.4167 z m 6.5656,0 -1.21934,-1.49408 0.72113,-4.10215 1.46845,-1.25818 h 3.06802 l 1.23246,1.49408 -0.41955,2.35907 h -4.65449 l -0.2229,1.32369 0.5769,0.72084 h 3.82848 l -0.17043,0.95673 z m 0.35401,-3.91869 h 3.5007 l 0.236,-1.29748 -0.58999,-0.72082 h -2.07159 l -0.83912,0.72082 z m 6.02806,3.91869 0.17044,-0.95673 h 3.63181 l 0.72111,-0.62909 0.14423,-0.82568 -0.53756,-0.6553 h -2.50424 l -1.16691,-1.41544 0.20978,-1.19263 1.3767,-1.17954 h 3.90714 l -0.17045,0.96983 h -3.31714 l -0.70801,0.58976 -0.118,0.66842 0.52445,0.6291 h 2.50424 l 1.18002,1.45474 -0.23601,1.34991 -1.38979,1.19265 z m 8.51918,0 -1.12756,-1.37612 0.97023,-5.47829 h 1.15378 l -0.91779,5.20307 0.56379,0.73392 h 1.71758 l 1.6389,-1.41544 0.79978,-4.52155 h 1.15379 l -1.20623,6.85441 h -1.15378 l 0.19665,-1.12712 -1.29801,1.12712 z m 6.95896,0 1.70445,-9.65908 h 1.1538 l -1.70446,9.65908 z m 4.69069,0 -1.03579,-1.24506 0.82601,-4.69193 h -0.72112 l 0.15734,-0.91742 h 0.74735 l 0.59,-1.75621 h 0.85223 l -0.31468,1.75621 h 1.46846 l -0.17045,0.91742 h -1.45535 l -0.76044,4.33806 0.49823,0.6422 h 1.14067 l -0.17045,0.95673 z m 3.87779,0 -1.12756,-1.37612 0.28844,-1.69068 1.46846,-1.24506 h 3.6056 l 0.15733,-0.85188 -0.59,-0.72084 h -3.25159 l 0.17044,-0.96983 h 3.57937 l 1.27179,1.5465 -0.94402,5.30791 h -1.15378 l 0.18356,-1.04848 -1.23246,1.04848 z m 0.65556,-0.91742 h 1.6389 l 1.58647,-1.3368 0.19666,-1.15333 -2.98936,0.0131 -0.83912,0.70772 -0.18355,1.04848 z m 6.11983,0.91742 1.20622,-6.85441 h 1.15381 l -0.2098,1.21885 1.29803,-1.21885 h 2.50424 l 1.24557,1.46788 -0.95712,5.38653 h -1.15379 l 0.91777,-5.18996 -0.56378,-0.74703 h -1.74378 l -1.77002,1.52029 -0.77356,4.4167 z m 9.72542,0 -1.0358,-1.24506 0.82602,-4.69193 h -0.72112 l 0.15733,-0.91742 h 0.74734 l 0.59,-1.75621 h 0.85223 l -0.31466,1.75621 h 1.46846 l -0.17044,0.91742 h -1.45536 l -0.76046,4.33806 0.49823,0.6422 h 1.14068 l -0.17044,0.95673 z m 6.09046,0 0.17045,-0.95673 h 3.63181 l 0.72113,-0.62909 0.14421,-0.82568 -0.53756,-0.6553 h -2.50424 l -1.16689,-1.41544 0.20978,-1.19263 1.37667,-1.17954 h 3.90714 l -0.17043,0.96983 h -3.31715 l -0.70801,0.58976 -0.118,0.66842 0.52444,0.6291 h 2.50425 l 1.18002,1.45474 -0.236,1.34991 -1.3898,1.19265 z m 8.61098,-7.60145 0.27533,-1.54651 h 1.15378 l -0.27534,1.54651 z m -1.33736,7.60145 1.20624,-6.85441 h 1.15379 l -1.20624,6.85441 z m 3.31401,2.45081 0.17046,-0.95674 3.69737,-0.013 0.85221,-0.70773 0.31468,-1.84793 -1.12755,1.07469 h -2.53048 l -1.20623,-1.46787 0.72111,-4.11527 1.48157,-1.27127 h 2.55669 l 0.93091,1.08779 0.19666,-1.08779 H 529.77 l -1.40292,7.94219 -1.59955,1.36303 z m 3.67116,-3.36823 1.57334,-1.36301 0.40645,-2.29354 -1.10134,-1.36302 h -1.73068 l -0.83912,0.72082 -0.62934,3.57793 0.59,0.72082 z m 4.53337,0.91742 1.20624,-6.85441 h 1.15379 l -0.20979,1.21885 1.29802,-1.21885 h 2.50424 l 1.24556,1.46788 -0.95711,5.38653 h -1.15379 l 0.91779,-5.18996 -0.5638,-0.74703 h -1.74378 l -1.77002,1.52029 -0.77356,4.4167 z m 9.14853,0 -1.12757,-1.37612 0.28844,-1.69068 1.46847,-1.24506 h 3.60559 l 0.15732,-0.85188 -0.59,-0.72084 h -3.25158 l 0.17045,-0.96983 h 3.57937 l 1.27178,1.5465 -0.944,5.30791 h -1.15379 l 0.18354,-1.04848 -1.23244,1.04848 z m 0.65556,-0.91742 h 1.6389 l 1.58646,-1.3368 0.19667,-1.15333 -2.98936,0.0131 -0.83912,0.70772 -0.18356,1.04848 z m 7.45716,0.91742 -1.03578,-1.24506 0.82602,-4.69193 h -0.72113 l 0.15733,-0.91742 h 0.74735 l 0.59001,-1.75621 h 0.85221 l -0.31465,1.75621 h 1.46845 l -0.17045,0.91742 h -1.45535 l -0.76045,4.33806 0.49824,0.6422 h 1.14066 l -0.17043,0.95673 z m 4.34981,0 -1.12758,-1.37612 0.97024,-5.47829 h 1.15378 l -0.91779,5.20307 0.56379,0.73392 h 1.71757 l 1.63891,-1.41544 0.79979,-4.52155 h 1.15379 l -1.20623,6.85441 h -1.15379 l 0.19665,-1.12712 -1.298,1.12712 z m 6.95894,0 1.20624,-6.85441 h 1.15379 l -0.20978,1.21885 1.31111,-1.21885 h 1.8487 l -0.20979,1.15332 h -1.69134 l -1.48157,1.28439 -0.77356,4.4167 z m 6.56561,0 -1.21933,-1.49408 0.72112,-4.10215 1.46845,-1.25818 h 3.06803 l 1.23246,1.49408 -0.41956,2.35907 h -4.65449 l -0.22289,1.32369 0.57689,0.72084 h 3.82848 l -0.17044,0.95673 z m 0.35402,-3.91869 h 3.5007 l 0.23599,-1.29748 -0.59001,-0.72082 h -2.07157 l -0.83911,0.72082 z" style="line-height:1.2;stroke-width:0.741542;stroke-miterlimit:2;stroke-opacity:0.78" inkscape:label="resultant signature"/>
+      <path d="M 445.43103,214.98129 H 418.64502" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 604.50966,214.98129 H 577.72362" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.30861;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" id="layer3" inkscape:label="Operation names">
+    <g style="stroke-width:0.930377" transform="matrix(1.0730299,0,0,1.0766399,-51.508493,-15.208361)">
+      <g style="stroke-width:0.930377">
+        <path d="m 172.25833,57.387084 h 102.71365 l -4.43575,25.157232 H 187.15967 167.82259 L 170.04045,69.9657 Z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.39556;stroke-miterlimit:2;stroke-opacity:1"/>
+      </g>
+      <path style="line-height:1.2;stroke-width:0.790821;stroke-miterlimit:2;stroke-opacity:0.78" d="m 180.70617,76.751876 1.79777,-10.339062 h 1.71959 l -0.31265,1.838495 1.93455,-1.838495 h 3.73232 l 1.85637,2.214102 -1.42647,8.12496 h -1.71961 l 1.36787,-7.828429 -0.84026,-1.126819 h -2.59894 l -2.63802,2.293176 -1.15292,6.662072 z m 14.47516,0 -1.8173,-2.253639 1.07475,-6.187622 2.18858,-1.897801 h 4.57257 l 1.83684,2.253639 -0.6253,3.558377 h -6.93702 l -0.3322,1.996645 0.8598,1.087282 h 5.70595 l -0.25404,1.443119 z m 0.5276,-5.910859 h 5.21743 l 0.35174,-1.957108 -0.87935,-1.087281 h -3.08746 l -1.25061,1.087281 z m 8.90601,9.607617 0.25403,-1.443119 5.51054,-0.01977 1.27015,-1.067513 0.46899,-2.787395 -1.68053,1.621038 h -3.77139 l -1.79776,-2.214101 1.07475,-6.207391 2.20812,-1.91757 h 3.81047 l 1.38741,1.640807 0.29311,-1.640807 h 1.7196 l -2.09088,11.979869 -2.38399,2.055951 z m 5.47145,-5.080571 2.34491,-2.055951 0.60577,-3.459533 -1.64144,-2.055951 h -2.5794 l -1.25062,1.087281 -0.93796,5.396872 0.87934,1.087282 z m 7.88988,1.383813 -1.68052,-2.075719 0.4299,-2.550171 2.18858,-1.878032 h 5.37375 l 0.23449,-1.28497 -0.87934,-1.087281 h -4.84614 l 0.25403,-1.462889 h 5.33466 l 1.89547,2.332714 -1.40694,8.006348 h -1.7196 l 0.27357,-1.581501 -1.83684,1.581501 z m 0.97704,-1.383813 h 2.44261 l 2.36446,-2.016414 0.29311,-1.739651 -4.45533,0.01977 -1.25062,1.067513 -0.27357,1.581501 z m 11.11413,1.383813 -1.54374,-1.878032 1.23108,-7.077216 h -1.07474 l 0.23448,-1.383814 h 1.11384 l 0.87933,-2.649014 h 1.27016 l -0.46898,2.649014 h 2.18858 l -0.25403,1.383814 h -2.16904 l -1.13337,6.543459 0.74255,0.96867 h 1.70006 l -0.25403,1.443119 z m 6.61969,-11.465881 0.41035,-2.332713 h 1.7196 l -0.41036,2.332713 z m -1.99318,11.465881 1.79776,-10.339062 h 1.7196 l -1.79775,10.339062 z m 11.8762,0 h -4.88523 l -1.81729,-2.233869 1.07474,-6.207392 2.18858,-1.897801 h 4.86569 l 1.83684,2.253639 -1.09429,6.207391 z m -4.06451,-1.383813 h 3.36104 l 1.27016,-1.087282 0.93795,-5.396872 -0.87933,-1.087281 h -3.38058 l -1.25061,1.087281 -0.93797,5.396872 z m 8.98416,1.383813 1.79777,-10.339062 h 1.71959 l -0.31265,1.838495 1.93455,-1.838495 h 3.73232 l 1.85637,2.214102 -1.42647,8.12496 h -1.71961 l 1.36786,-7.828429 -0.84025,-1.126819 h -2.59895 l -2.63801,2.293176 -1.15292,6.662072 z" aria-label="         name: negation      " inkscape:label="         name: negation      "/>
+    </g>
+    <g style="stroke-width:0.930421" transform="matrix(1.0729273,0,0,1.0766399,-71.647669,-15.208361)">
+      <path d="m 488.00845,57.387084 h 27.29619 86.47588 l -4.43578,25.157232 H 510.00637 483.57269 L 485.79057,69.9657 Z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.39562;stroke-miterlimit:2;stroke-opacity:1"/>
+      <path style="line-height:1.2;stroke-width:0.790859;stroke-miterlimit:2;stroke-opacity:0.78" d="m 496.27482,76.751876 1.79776,-10.339061 h 1.7196 l -0.31265,1.838494 1.95409,-1.838494 h 2.75526 l -0.31265,1.73965 h -2.52078 l -2.20812,1.937339 -1.15291,6.662072 z m 9.78535,0 -1.8173,-2.253639 1.07475,-6.187622 2.18858,-1.8978 h 4.57256 l 1.83686,2.253638 -0.62532,3.558377 h -6.93702 l -0.33219,1.996645 0.8598,1.087282 h 5.70594 l -0.25403,1.443119 z m 0.52761,-5.910859 h 5.21741 l 0.35174,-1.957107 -0.87934,-1.087283 h -3.08746 l -1.25062,1.087283 z m 11.01641,5.910859 -1.87592,-2.312944 1.07475,-6.128317 2.16903,-1.8978 h 4.55303 l 1.73914,2.154795 -0.21495,1.284969 h -1.71959 l 0.17586,-1.067513 -0.78163,-0.988439 h -3.04838 l -1.27017,1.087283 -0.91842,5.337565 0.87935,1.087282 h 5.64732 l -0.25403,1.443119 z m 10.91869,-11.46588 0.41035,-2.332715 h 1.7196 l -0.41036,2.332715 z m -1.99318,11.46588 1.79776,-10.339061 h 1.71961 l -1.79776,10.339061 z m 4.37251,3.696759 2.44261,-14.03582 h 1.71961 l -0.27358,1.581499 1.68052,-1.581499 h 3.90818 l 1.70005,2.095487 -1.07475,6.187623 -2.38399,2.055951 h -3.6346 l -1.44603,-1.660576 -0.91842,5.357335 z m 4.59211,-5.080572 h 2.59894 l 1.25062,-1.087281 0.93797,-5.396872 -0.85981,-1.087283 h -2.5794 l -2.38398,2.075721 -0.60577,3.459532 z m 8.20253,1.383813 1.79777,-10.339061 h 1.71959 l -0.31265,1.838494 1.95409,-1.838494 h 2.75527 l -0.31266,1.73965 h -2.52077 l -2.20812,1.937339 -1.15291,6.662072 z m 14.67057,0 h -4.88521 l -1.81731,-2.233869 1.07475,-6.207392 2.18858,-1.8978 h 4.86568 l 1.83685,2.253638 -1.09429,6.207391 z m -4.0645,-1.383813 h 3.36103 l 1.27017,-1.087281 0.93796,-5.396872 -0.87934,-1.087283 h -3.38058 l -1.25062,1.087283 -0.93795,5.396872 z m 10.91872,1.383813 -1.87593,-2.312944 1.07476,-6.128317 2.16904,-1.8978 h 4.55303 l 1.73914,2.154795 -0.21495,1.284969 h -1.71961 l 0.17587,-1.067513 -0.78164,-0.988439 h -3.04837 l -1.27016,1.087283 -0.91843,5.337565 0.87935,1.087282 h 5.64732 l -0.25404,1.443119 z m 9.60945,0 -1.68051,-2.075719 0.42989,-2.55017 2.18859,-1.878033 h 5.37375 l 0.23449,-1.284969 -0.87934,-1.087283 h -4.84615 l 0.25404,-1.462887 h 5.33466 l 1.89546,2.332713 -1.40694,8.006348 h -1.7196 l 0.27358,-1.581501 -1.83685,1.581501 z m 0.97705,-1.383813 h 2.44261 l 2.36445,-2.016414 0.29311,-1.73965 -4.45532,0.01976 -1.25062,1.067513 -0.27357,1.581501 z m 9.12094,1.383813 2.54031,-14.569575 h 1.7196 l -2.54032,14.569575 z" aria-label="         name: reciprocal      " inkscape:label="         name: reciprocal      "/>
+    </g>
+  </g>
+  <g id="scratchpad" inkscape:groupmode="layer" inkscape:label="Scratchpad" style="display:none">
+    <g id="layer12" inkscape:label="Earlier flower border" inkscape:groupmode="layer">
+      <use transform="translate(-138.90293,8.2041293)" xlink:href="#flower-draft"/>
+      <use transform="translate(-117.2398,8.3892842)" xlink:href="#flower-draft"/>
+      <use transform="translate(-93.910273,7.4635094)" xlink:href="#flower-draft"/>
+      <use transform="translate(-73.172917,8.3892842)" xlink:href="#flower-draft"/>
+      <use transform="translate(-53.361336,6.1674246)" xlink:href="#flower-draft"/>
+      <use transform="translate(-27.995106,8.2041292)" xlink:href="#flower-draft"/>
+      <use transform="translate(-9.4796093,9.6853687)" xlink:href="#flower-draft"/>
+      <use transform="translate(14.590536,10.055679)" xlink:href="#flower-draft"/>
+      <use transform="translate(36.068512,8.944749)" xlink:href="#flower-draft"/>
+      <use transform="translate(57.176178,11.907229)" xlink:href="#flower-draft"/>
+      <use transform="translate(78.654154,10.055679)" xlink:href="#flower-draft"/>
+      <use transform="translate(101.24306,8.944749)" xlink:href="#flower-draft"/>
+      <use transform="translate(123.46166,8.944749)" xlink:href="#flower-draft"/>
+      <use transform="translate(144.19902,9.2252065)" xlink:href="#flower-draft"/>
+      <use transform="translate(168.26917,11.166609)" xlink:href="#flower-draft"/>
+      <use transform="translate(191.5987,9.3150589)" xlink:href="#flower-draft"/>
+      <use transform="translate(211.1988,9.2887434)" xlink:href="#flower-draft"/>
+      <use transform="translate(234.18435,8.2676643)" xlink:href="#flower-draft"/>
+      <use transform="translate(254.5514,7.4635092)" xlink:href="#flower-draft"/>
+      <use transform="translate(270.47473,9.3150589)" xlink:href="#flower-draft"/>
+      <use transform="translate(294.54488,8.574439)" xlink:href="#flower-draft"/>
+      <use transform="translate(316.02286,10.796299)" xlink:href="#flower-draft"/>
+      <use transform="translate(338.24146,10.425989)" xlink:href="#flower-draft"/>
+      <use transform="translate(361.20068,8.944749)" xlink:href="#flower-draft"/>
+      <use transform="translate(385.64114,10.055679)" xlink:href="#flower-draft"/>
+      <use transform="translate(409.34098,8.2413488)" xlink:href="#flower-draft"/>
+      <use transform="translate(436.74392,8.1142768)" xlink:href="#flower-draft"/>
+      <use transform="translate(460.44376,6.0194876)" xlink:href="#flower-draft"/>
+      <use transform="translate(478.21864,8.2041292)" xlink:href="#flower-draft"/>
+      <use transform="translate(501.54817,9.6853687)" xlink:href="#flower-draft"/>
+      <use transform="translate(498.40055,33.168283)" xlink:href="#flower-draft"/>
+      <use transform="translate(501.73334,55.386879)" xlink:href="#flower-draft"/>
+      <use transform="translate(498.03024,74.642996)" xlink:href="#flower-draft"/>
+      <use transform="translate(500.2521,97.602212)" xlink:href="#flower-draft"/>
+      <use transform="translate(499.51148,119.01663)" xlink:href="#flower-draft"/>
+      <use transform="translate(498.62241,136.79151)" xlink:href="#flower-draft"/>
+      <use transform="translate(499.36303,156.41794)" xlink:href="#flower-draft"/>
+      <use transform="translate(502.32551,176.45961)" xlink:href="#flower-draft"/>
+      <use transform="translate(503.06613,194.71326)" xlink:href="#flower-draft"/>
+      <use transform="translate(499.73334,210.24767)" xlink:href="#flower-draft"/>
+      <use transform="translate(501.58489,230.61472)" xlink:href="#flower-draft"/>
+      <use transform="translate(-138.52761,31.634426)" xlink:href="#flower-draft"/>
+      <use transform="translate(-135.90368,57.4236)" xlink:href="#flower-draft"/>
+      <use transform="translate(182.18905,33.995736)" xlink:href="#flower-draft"/>
+      <use transform="translate(183.11482,52.881543)" xlink:href="#flower-draft"/>
+      <use transform="translate(179.96719,72.50797)" xlink:href="#flower-draft"/>
+      <use transform="translate(181.63358,94.356256)" xlink:href="#flower-draft"/>
+      <use transform="translate(179.59688,115.77068)" xlink:href="#flower-draft"/>
+      <use transform="translate(182.74451,135.76742)" xlink:href="#flower-draft"/>
+      <use transform="translate(184.04059,152.98683)" xlink:href="#flower-draft"/>
+      <use transform="translate(181.81873,170.76171)" xlink:href="#flower-draft"/>
+      <use transform="translate(180.52265,192.61)" xlink:href="#flower-draft"/>
+      <use transform="translate(179.78203,210.19972)" xlink:href="#flower-draft"/>
+      <use transform="translate(182.92966,227.23398)" xlink:href="#flower-draft"/>
+      <use transform="translate(-134.51386,76.036977)" xlink:href="#flower-draft"/>
+      <use transform="translate(-135.9951,94.552474)" xlink:href="#flower-draft"/>
+      <use transform="translate(-138.21696,110.04194)" xlink:href="#flower-draft"/>
+      <use transform="translate(-138.77242,130.59414)" xlink:href="#flower-draft"/>
+      <use transform="translate(-138.95757,153.55336)" xlink:href="#flower-draft"/>
+      <use transform="translate(-136.73571,175.5868)" xlink:href="#flower-draft"/>
+      <use transform="translate(-138.95757,188.54765)" xlink:href="#flower-draft"/>
+      <use transform="translate(-136.3654,207.06315)" xlink:href="#flower-draft"/>
+      <use transform="translate(-137.47633,225.02318)" xlink:href="#flower-draft"/>
+      <use transform="translate(-138.4021,245.4483)" xlink:href="#flower-draft"/>
+      <use transform="translate(-117.29443,246.00376)" xlink:href="#flower-draft"/>
+      <use transform="translate(-95.260989,246.00376)" xlink:href="#flower-draft"/>
+      <use transform="translate(-74.523633,244.70767)" xlink:href="#flower-draft"/>
+      <use transform="translate(-49.712867,245.26313)" xlink:href="#flower-draft"/>
+      <use transform="translate(-28.975511,243.22643)" xlink:href="#flower-draft"/>
+      <use transform="translate(-8.2381547,245.63344)" xlink:href="#flower-draft"/>
+      <use transform="translate(13.795286,248.41076)" xlink:href="#flower-draft"/>
+      <use transform="translate(38.050587,244.1522)" xlink:href="#flower-draft"/>
+      <use transform="translate(65.823832,246.92952)" xlink:href="#flower-draft"/>
+      <use transform="translate(88.597893,245.44828)" xlink:href="#flower-draft"/>
+      <use transform="translate(116.55629,247.29983)" xlink:href="#flower-draft"/>
+      <use transform="translate(135.62725,246.92952)" xlink:href="#flower-draft"/>
+      <use transform="translate(157.66069,246.74437)" xlink:href="#flower-draft"/>
+      <use transform="translate(185.24878,246.92952)" xlink:href="#flower-draft"/>
+      <use transform="translate(204.13459,246.37406)" xlink:href="#flower-draft"/>
+      <use transform="translate(227.46412,247.8553)" xlink:href="#flower-draft"/>
+      <use transform="translate(248.20148,246.55922)" xlink:href="#flower-draft"/>
+      <use transform="translate(266.34667,246.55922)" xlink:href="#flower-draft"/>
+      <use transform="translate(289.12073,247.29984)" xlink:href="#flower-draft"/>
+      <use transform="translate(310.78386,246.74438)" xlink:href="#flower-draft"/>
+      <use transform="translate(333.74308,247.85531)" xlink:href="#flower-draft"/>
+      <use transform="translate(356.33199,248.41077)" xlink:href="#flower-draft"/>
+      <use transform="translate(378.36543,248.59592)" xlink:href="#flower-draft"/>
+      <use transform="translate(401.13949,246.92953)" xlink:href="#flower-draft"/>
+      <use transform="translate(423.17293,247.67015)" xlink:href="#flower-draft"/>
+      <use transform="translate(448.01002,249.70685)" xlink:href="#flower-draft"/>
+      <use transform="translate(473.21742,249.5217)" xlink:href="#flower-draft"/>
+      <use transform="translate(499.50943,247.67015)" xlink:href="#flower-draft"/>
+    </g>
+    <g id="layer8" inkscape:label="Earlier operation names" inkscape:groupmode="layer">
+      <g>
+        <g>
+          <path d="M109.938 57.387h165.034l-4.436 25.157H105.503l2.217-12.578Z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.49999;stroke-miterlimit:2;stroke-opacity:1"/>
+          <path d="M 107.72047,69.9657 H 67.798657" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.49999;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+          <path d="M 312.67594,69.9657 H 272.75411" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.49999;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+        </g>
+        <path style="line-height:1.2;stroke-width:0.850001;stroke-miterlimit:2;stroke-opacity:0.78" d="m 116.71811,76.751876 1.79776,-10.339062 h 1.7196 l -0.31266,1.838495 1.93455,-1.838495 h 3.73231 l 1.85639,2.214102 -1.42649,8.12496 h -1.7196 l 1.36787,-7.828429 -0.84027,-1.126819 h -2.59894 l -2.63801,2.293176 -1.15292,6.662072 z m 13.63489,0 -1.68052,-2.075719 0.4299,-2.550171 2.18859,-1.878032 h 5.37374 l 0.23449,-1.28497 -0.87934,-1.087281 h -4.84614 l 0.25403,-1.462889 h 5.33467 l 1.89546,2.332714 -1.40694,8.006348 h -1.7196 l 0.27358,-1.581501 -1.83686,1.581501 z m 0.97704,-1.383813 h 2.44262 l 2.36444,-2.016414 0.29312,-1.739651 -4.45533,0.01977 -1.25061,1.067513 -0.27358,1.581501 z m 9.12095,1.383813 1.79776,-10.339062 h 1.7196 l -0.31265,1.838495 1.93455,-1.838495 h 3.73231 l 1.58281,1.897801 2.03225,-1.897801 h 3.73232 l 1.83684,2.214102 -1.40694,8.12496 h -1.71961 l 1.36787,-7.828429 -0.8598,-1.126819 h -2.59894 l -2.32537,2.016413 -1.21154,6.938835 h -1.71959 l 1.36786,-7.828429 -0.84026,-1.126819 h -2.59894 l -2.63802,2.293176 -1.15291,6.662072 z m 21.82252,0 -1.81729,-2.253639 1.07474,-6.187622 2.18858,-1.897801 h 4.57257 l 1.83684,2.253639 -0.6253,3.558377 h -6.93702 l -0.33219,1.996645 0.85979,1.087282 h 5.70595 l -0.25404,1.443119 z m 0.52761,-5.910859 h 5.21742 l 0.35174,-1.957108 -0.87934,-1.087281 h -3.08747 l -1.25061,1.087281 z m 10.01983,-2.075721 0.39082,-2.352482 h 1.71959 l -0.39081,2.352482 z m -1.40695,7.98658 0.41037,-2.332714 h 1.71959 l -0.41036,2.332714 z m 9.29217,0 1.79777,-10.339062 h 1.71959 l -0.31265,1.838495 1.93455,-1.838495 h 3.73232 l 1.85637,2.214102 -1.42647,8.12496 h -1.71961 l 1.36787,-7.828429 -0.84026,-1.126819 h -2.59894 l -2.63802,2.293176 -1.15292,6.662072 z m 14.47516,0 -1.8173,-2.253639 1.07475,-6.187622 2.18858,-1.897801 h 4.57257 l 1.83684,2.253639 -0.6253,3.558377 h -6.93702 l -0.3322,1.996645 0.8598,1.087282 h 5.70595 l -0.25404,1.443119 z m 0.5276,-5.910859 h 5.21743 l 0.35174,-1.957108 -0.87935,-1.087281 h -3.08746 l -1.25061,1.087281 z m 8.90601,9.607617 0.25403,-1.443119 5.51054,-0.01977 1.27015,-1.067513 0.46899,-2.787395 -1.68053,1.621038 h -3.77139 l -1.79776,-2.214101 1.07475,-6.207391 2.20812,-1.91757 h 3.81047 l 1.38741,1.640807 0.29311,-1.640807 h 1.7196 l -2.09088,11.979869 -2.38399,2.055951 z m 5.47145,-5.080571 2.34491,-2.055951 0.60577,-3.459533 -1.64144,-2.055951 h -2.5794 l -1.25062,1.087281 -0.93796,5.396872 0.87934,1.087282 z m 7.88988,1.383813 -1.68052,-2.075719 0.4299,-2.550171 2.18858,-1.878032 h 5.37375 l 0.23449,-1.28497 -0.87934,-1.087281 h -4.84614 l 0.25403,-1.462889 h 5.33466 l 1.89547,2.332714 -1.40694,8.006348 h -1.7196 l 0.27357,-1.581501 -1.83684,1.581501 z m 0.97704,-1.383813 h 2.44261 l 2.36446,-2.016414 0.29311,-1.739651 -4.45533,0.01977 -1.25062,1.067513 -0.27357,1.581501 z m 11.11413,1.383813 -1.54374,-1.878032 1.23108,-7.077216 h -1.07474 l 0.23448,-1.383814 h 1.11384 l 0.87933,-2.649014 h 1.27016 l -0.46898,2.649014 h 2.18858 l -0.25403,1.383814 h -2.16904 l -1.13337,6.543459 0.74255,0.96867 h 1.70006 l -0.25403,1.443119 z m 6.61969,-11.465881 0.41035,-2.332713 h 1.7196 l -0.41036,2.332713 z m -1.99318,11.465881 1.79776,-10.339062 h 1.7196 l -1.79775,10.339062 z m 11.8762,0 h -4.88523 l -1.81729,-2.233869 1.07474,-6.207392 2.18858,-1.897801 h 4.86569 l 1.83684,2.253639 -1.09429,6.207391 z m -4.06451,-1.383813 h 3.36104 l 1.27016,-1.087282 0.93795,-5.396872 -0.87933,-1.087281 h -3.38058 l -1.25061,1.087281 -0.93797,5.396872 z m 8.98416,1.383813 1.79777,-10.339062 h 1.71959 l -0.31265,1.838495 1.93455,-1.838495 h 3.73232 l 1.85637,2.214102 -1.42647,8.12496 h -1.71961 l 1.36786,-7.828429 -0.84025,-1.126819 h -2.59895 l -2.63801,2.293176 -1.15292,6.662072 z" aria-label="         name: negation      "/>
+      </g>
+      <g>
+        <path d="M427.783 57.387h173.998l-4.436 25.157H423.348l2.217-12.578Z" style="fill:#ffe6d5;fill-opacity:1;stroke:#000000;stroke-width:1.49999;stroke-miterlimit:2;stroke-opacity:1"/>
+        <path style="line-height:1.2;stroke-width:0.850001;stroke-miterlimit:2;stroke-opacity:0.78" d="m 434.38154,76.751876 1.79775,-10.339061 h 1.71961 l -0.31266,1.838494 1.93455,-1.838494 h 3.73231 l 1.85639,2.214101 -1.42649,8.12496 h -1.71959 l 1.36786,-7.828428 -0.84026,-1.126821 h -2.59894 l -2.63802,2.293177 -1.15291,6.662072 z m 13.6349,0 -1.68052,-2.075719 0.4299,-2.55017 2.18858,-1.878033 h 5.37375 l 0.23448,-1.284969 -0.87934,-1.087283 h -4.84614 l 0.25403,-1.462887 h 5.33467 l 1.89547,2.332713 -1.40695,8.006348 h -1.7196 l 0.27357,-1.581501 -1.83684,1.581501 z m 0.97704,-1.383813 h 2.44261 l 2.36445,-2.016414 0.29311,-1.73965 -4.45532,0.01976 -1.25062,1.067513 -0.27357,1.581501 z m 9.12094,1.383813 1.79776,-10.339061 h 1.71961 l -0.31266,1.838494 1.93455,-1.838494 h 3.73231 l 1.58282,1.8978 2.03224,-1.8978 h 3.73232 l 1.83685,2.214101 -1.40695,8.12496 h -1.7196 l 1.36786,-7.828428 -0.8598,-1.126821 h -2.59894 l -2.32536,2.016415 -1.21154,6.938834 h -1.7196 l 1.36786,-7.828428 -0.84025,-1.126821 h -2.59894 l -2.63803,2.293177 -1.15291,6.662072 z m 21.82253,0 -1.81731,-2.253639 1.07476,-6.187622 2.18857,-1.8978 h 4.57258 l 1.83684,2.253638 -0.62531,3.558377 h -6.93702 l -0.33219,1.996645 0.8598,1.087282 h 5.70594 l -0.25404,1.443119 z m 0.5276,-5.910859 h 5.21742 l 0.35174,-1.957107 -0.87934,-1.087283 h -3.08746 l -1.25062,1.087283 z m 10.01983,-2.075719 0.39082,-2.352483 h 1.7196 l -0.39082,2.352483 z m -1.40694,7.986578 0.41035,-2.332714 h 1.71961 l -0.41036,2.332714 z m 9.29217,0 1.79776,-10.339061 h 1.7196 l -0.31265,1.838494 1.95409,-1.838494 h 2.75526 l -0.31265,1.73965 h -2.52078 l -2.20812,1.937339 -1.15291,6.662072 z m 9.78535,0 -1.8173,-2.253639 1.07475,-6.187622 2.18858,-1.8978 h 4.57256 l 1.83686,2.253638 -0.62532,3.558377 h -6.93702 l -0.33219,1.996645 0.8598,1.087282 h 5.70594 l -0.25403,1.443119 z m 0.52761,-5.910859 h 5.21741 l 0.35174,-1.957107 -0.87934,-1.087283 h -3.08746 l -1.25062,1.087283 z m 11.01641,5.910859 -1.87592,-2.312944 1.07475,-6.128317 2.16903,-1.8978 h 4.55303 l 1.73914,2.154795 -0.21495,1.284969 h -1.71959 l 0.17586,-1.067513 -0.78163,-0.988439 h -3.04838 l -1.27017,1.087283 -0.91842,5.337565 0.87935,1.087282 h 5.64732 l -0.25403,1.443119 z m 10.91869,-11.46588 0.41035,-2.332715 h 1.7196 l -0.41036,2.332715 z m -1.99318,11.46588 1.79776,-10.339061 h 1.71961 l -1.79776,10.339061 z m 4.37251,3.696759 2.44261,-14.03582 h 1.71961 l -0.27358,1.581499 1.68052,-1.581499 h 3.90818 l 1.70005,2.095487 -1.07475,6.187623 -2.38399,2.055951 h -3.6346 l -1.44603,-1.660576 -0.91842,5.357335 z m 4.59211,-5.080572 h 2.59894 l 1.25062,-1.087281 0.93797,-5.396872 -0.85981,-1.087283 h -2.5794 l -2.38398,2.075721 -0.60577,3.459532 z m 8.20253,1.383813 1.79777,-10.339061 h 1.71959 l -0.31265,1.838494 1.95409,-1.838494 h 2.75527 l -0.31266,1.73965 h -2.52077 l -2.20812,1.937339 -1.15291,6.662072 z m 14.67057,0 H 555.577 l -1.81731,-2.233869 1.07475,-6.207392 2.18858,-1.8978 h 4.86568 l 1.83685,2.253638 -1.09429,6.207391 z m -4.0645,-1.383813 h 3.36103 l 1.27017,-1.087281 0.93796,-5.396872 -0.87934,-1.087283 h -3.38058 l -1.25062,1.087283 -0.93795,5.396872 z m 10.91872,1.383813 -1.87593,-2.312944 1.07476,-6.128317 2.16904,-1.8978 h 4.55303 l 1.73914,2.154795 -0.21495,1.284969 h -1.71961 l 0.17587,-1.067513 -0.78164,-0.988439 h -3.04837 l -1.27016,1.087283 -0.91843,5.337565 0.87935,1.087282 h 5.64732 l -0.25404,1.443119 z m 9.60945,0 -1.68051,-2.075719 0.42989,-2.55017 2.18859,-1.878033 h 5.37375 l 0.23449,-1.284969 -0.87934,-1.087283 h -4.84615 l 0.25404,-1.462887 h 5.33466 l 1.89546,2.332713 -1.40694,8.006348 h -1.7196 l 0.27358,-1.581501 -1.83685,1.581501 z m 0.97705,-1.383813 h 2.44261 l 2.36445,-2.016414 0.29311,-1.73965 -4.45532,0.01976 -1.25062,1.067513 -0.27357,1.581501 z m 9.12094,1.383813 2.54031,-14.569575 h 1.7196 l -2.54032,14.569575 z" aria-label="         name: reciprocal      "/>
+        <path d="M 425.56538,69.9657 H 385.64355" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.49999;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+        <path d="M 639.48447,69.9657 H 599.56263" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.49999;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      </g>
+    </g>
+    <g inkscape:groupmode="layer" id="layer2" inkscape:label="Alternate lettering">
+      <use style="fill:#ffe680;stroke:#000000;stroke-width:1.3;stroke-miterlimit:2" xlink:href="#outline-1"/>
+      <path style="line-height:1.2;stroke-width:0.9;stroke-miterlimit:2" d="m 161.55604,66.136685 c 0.013,1.073483 0.70784,2.71934 1.99498,2.348588 1.55865,-0.596263 -0.62069,1.584754 -1.51526,1.212165 -1.96134,0.240436 -2.55037,-2.105141 -2.41019,-3.693023 -0.16175,-1.771169 -0.11072,-3.661021 -0.77185,-5.322518 -1.27455,0.02633 -1.5966,1.96175 -2.27292,2.954676 -0.60212,1.377861 -0.80881,2.864304 -0.79393,4.228184 -1.4052,1.779721 -2.2858,0.464838 -1.80751,-1.349265 -0.12961,-2.028851 -0.2946,-4.11647 -0.90911,-6.060868 -2.34332,0.914432 -0.66318,-1.163216 0.53041,-1.641474 1.92875,-0.402527 1.4129,2.929792 1.84354,4.242611 0.68572,-0.907104 1.22403,-1.98831 2.02047,-2.828413 1.03269,-1.358527 3.44475,-1.679134 3.48507,0.55558 0.18443,1.462018 0.46342,2.83297 0.50502,4.318367 0.043,0.34776 -0.004,0.695172 0.10128,1.03539 z m 8.74078,-0.505072 c -1.45673,0.740794 -3.26133,1.823424 -4.87395,0.808111 -1.21451,-0.341095 -1.63004,-1.706377 -1.86882,-2.853651 -0.30256,-1.431845 0.32282,-3.008617 1.28791,-4.141593 1.20231,-0.913007 2.56831,-1.857538 4.19214,-1.91927 1.87803,0.09307 2.3995,2.893363 0.68201,3.661771 -0.98456,0.773151 -2.05634,1.41289 -3.33338,1.287927 -2.01526,-0.811275 -0.27413,3.008228 1.18693,2.853649 1.73024,1.322427 2.60552,-1.238279 3.8891,-1.67937 1.05493,-0.145638 -0.65776,1.649633 -1.16194,1.982426 z m -3.83855,-4.570904 c 1.51812,0.960047 3.4416,-0.722821 1.84352,-2.045548 -1.13423,-0.858309 -3.10134,1.053708 -1.84352,2.045548 z m 12.78136,-5.025469 c 1.49508,0.127664 1.03446,1.532446 1.33854,2.575868 -0.98864,1.517862 -0.0268,3.282502 -0.30299,5.000211 0.0876,2.135958 -0.0847,4.281293 -0.29057,6.433356 -0.26759,1.46927 -0.7006,3.059539 -1.24985,4.400441 -0.72237,1.275771 -1.72215,2.521966 -3.03044,3.282966 -1.38173,1.157452 -3.24674,2.047559 -5.02549,1.287924 -1.51084,-0.369046 -3.08903,-2.061997 -1.9446,-3.434497 1.3081,-0.258251 1.51016,2.472566 3.28309,2.29808 1.30549,0.478056 2.80646,0.02018 3.66177,-1.060646 1.26177,-1.204767 1.90169,-2.927073 2.27285,-4.646664 0.52607,-2.212241 0.59682,-4.415627 0.68186,-6.742715 -0.0736,-1.465295 0.19742,-4.219169 -1.76783,-2.449605 -1.23459,1.011916 -3.78047,0.850485 -3.99016,-1.085921 -0.35643,-1.974024 1.06314,-3.932456 2.75263,-4.873956 1.05798,-0.805295 2.35392,-1.075506 3.61119,-0.984842 z m -1.0354,1.717246 c -1.52528,-1.208476 -3.48822,0.440731 -3.56077,2.096047 -0.67449,1.6373 1.53421,3.275685 2.80314,1.944525 1.16869,-0.973141 1.06795,-2.698999 0.75763,-4.040572 z m 11.94799,1.641485 c -0.25373,1.476194 -0.36716,2.995897 -0.12622,4.520403 0.0252,1.320793 0.58991,3.451542 2.19708,2.045546 -0.10608,0.712226 -2.00331,2.409783 -3.13144,1.439466 -0.8336,-1.20934 -0.76792,-2.823828 -0.85863,-4.267859 -1.14032,1.020416 -2.03456,2.301552 -3.38402,3.131446 -1.74935,0.790822 -2.49139,-1.388557 -1.86873,-2.702139 0.3304,-1.432093 1.20009,-2.275109 2.12132,-3.333477 1.14675,-1.418187 2.97012,-1.400508 4.41938,-0.73235 0.15211,-0.279189 0.42137,-0.158376 0.63126,-0.101036 z m -3.10619,1.111159 c -1.69376,-0.417584 -2.16126,1.821639 -2.50035,3.106187 -0.0529,2.426855 2.03614,0.447347 2.52539,-0.631345 0.35597,-0.935046 1.83195,-1.993812 -0.025,-2.474842 z m 8.28621,-9.192315 c 1.01577,1.161263 0.18498,3.511074 2.4495,2.474852 2.29498,-0.866022 1.31136,1.23672 -0.40409,1.287942 -2.11173,-0.280885 -1.13745,2.008439 -1.38895,3.282969 -0.0483,1.372425 -0.25505,2.701818 -0.27782,4.116334 0.0763,1.476324 -0.2732,3.378919 1.16171,4.394132 1.17502,0.399822 3.46172,-1.564272 1.36366,0.353545 -1.01082,0.822041 -2.83678,1.506655 -3.7123,0.101014 -0.94666,-1.251265 -0.52603,-2.813668 -0.6565,-4.318367 0.46791,-2.408857 0.3139,-4.87364 0.6315,-7.298294 -1.62591,0.274346 -3.6961,-0.118855 -1.5152,-1.414202 2.35218,0.483138 1.20371,-2.360496 -0.3789,-1.363699 0.13342,-1.027187 1.73635,-1.794835 2.72739,-1.616226 z m 5.76086,2.878912 c 0.46811,0.82763 3.03822,1.40398 1.55004,2.288966 -0.92149,1.486983 -4.35018,-1.072854 -2.35821,-1.834396 0.15823,-0.352429 0.59736,-0.224525 0.80817,-0.45457 z m 2.70213,11.970212 c -0.3706,1.02476 -2.43375,1.986617 -3.23246,0.681838 -0.49207,-1.141077 0.18337,-2.597702 -0.10096,-3.813298 0.56671,-1.7182 -0.54885,-2.812276 -1.69203,-2.853655 0.89563,-1.18663 3.85443,-1.767061 3.56077,0.555574 0.47387,1.877766 -0.59987,4.121239 0.60612,5.707317 0.42921,0.222412 0.38423,-0.479275 0.85856,-0.277776 z m 1.84655,-5.884092 c 0.8072,-1.254691 2.16171,-2.248133 3.63656,-2.550603 1.73824,0.105402 3.7228,2.054028 3.00535,3.93957 -0.20913,1.279522 -1.11464,2.20501 -2.09591,2.954667 -1.27574,0.841138 -3.28035,1.756398 -4.44472,0.404057 -1.15621,-1.259466 -0.9444,-3.385936 -0.10128,-4.747691 z m 3.71228,-0.656594 c -1.53764,-0.980138 -2.66189,0.956621 -2.55087,2.348585 -0.0197,1.371047 0.82207,3.010094 2.50022,2.424358 1.30479,-1.129359 1.77827,-3.809077 0.0507,-4.772943 z m 13.63998,6.515432 c 0.0132,1.073463 0.70785,2.719355 1.99508,2.348588 1.55864,-0.596269 -0.62067,1.584761 -1.51524,1.212165 -1.96134,0.240432 -2.55036,-2.105118 -2.41001,-3.693018 -0.1616,-1.77125 -0.11063,-3.660981 -0.77169,-5.322523 -1.27462,0.02629 -1.59636,1.961783 -2.27275,2.954676 -0.6022,1.377848 -0.80869,2.864301 -0.79373,4.228184 -1.40515,1.779731 -2.28584,0.464825 -1.80741,-1.349265 -0.12976,-2.028897 -0.2947,-4.116475 -0.90919,-6.060868 -2.34338,0.914427 -0.66321,-1.163202 0.5304,-1.641474 1.92865,-0.402529 1.41307,2.929709 1.84373,4.242611 0.68571,-0.90712 1.22402,-1.988316 2.02046,-2.828413 1.03268,-1.358533 3.44475,-1.67913 3.48506,0.55558 0.18421,1.462041 0.46338,2.832967 0.50492,4.318367 0.0428,0.34768 -0.004,0.695069 0.10037,1.03539 z" aria-label="negation"/>
+      <text xml:space="preserve" style="font-size:25.8597px;line-height:1.2;font-family:Baskerville;-inkscape-font-specification:Baskerville;letter-spacing:0.129299px;fill:#000000;stroke-width:0.9;stroke-miterlimit:2" x="219.48784" y="-25.607433"><tspan sodipodi:role="line" id="tspan296" x="219.48784" y="-25.607433" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Princess Sofia';-inkscape-font-specification:'Princess Sofia';stroke-width:0.9">r</tspan></text>
+      <path style="fill:#ffe680;stroke:#000000;stroke-width:1.3;stroke-miterlimit:2" d="M491.538 76.513h-34.532V46.587H557.85v29.926h-52.172"/>
+      <path style="line-height:1.2;stroke-width:0.9;stroke-miterlimit:2" d="m 468.74166,67.711672 c 0.56827,1.453697 0.0752,3.702829 -1.66665,3.282972 -0.16563,-2.342697 -0.41138,-4.736555 -0.58073,-7.071011 0.13971,-2.175034 -1.32038,-2.862412 -2.50024,-2.575871 0.49997,-1.179631 2.5554,-2.553159 3.35885,-0.909124 0.32531,2.037276 1.07625,2.378977 1.86892,0.252538 1.06662,-1.77248 2.45594,-3.473848 4.67204,-3.586011 1.59169,-0.0175 1.71505,2.07069 0.58087,2.828401 -0.50361,0.754624 -2.96636,3.002903 -2.24761,1.565714 1.11167,-0.966772 2.0527,-3.572916 -0.55557,-2.474853 -1.06909,0.946541 -1.85066,2.249112 -2.29815,3.687025 -0.44879,1.570928 -0.53835,3.321551 -0.63173,5.00022 z m 11.82173,0.328297 c -1.45661,0.743553 -3.26289,1.819011 -4.87394,0.808113 -1.30985,-0.397135 -1.74856,-1.934097 -1.89413,-3.20721 -0.17939,-1.550739 0.60421,-3.586643 2.12152,-4.293113 1.07754,-0.909244 2.92698,-1.893239 4.29316,-1.060651 1.86684,1.317905 0.23269,3.39052 -1.31336,4.040579 -0.85342,0.829823 -2.35823,0.356176 -3.15665,0.530313 -0.19937,1.67751 1.84561,3.52975 3.66176,3.131441 0.67878,-0.424703 2.8015,-2.94882 2.50019,-1.515221 -0.20469,0.736976 -0.8317,1.077181 -1.33855,1.565749 z m -3.83855,-4.570904 c 1.51813,0.960036 3.44163,-0.72281 1.84352,-2.04555 -1.13402,-0.858792 -3.10176,1.05434 -1.84352,2.04555 z m 12.25103,5.075976 c -1.48969,0.510689 -3.07562,0.298707 -4.36892,-0.580816 -1.06225,-1.1639 -1.76527,-2.900161 -1.13653,-4.520397 0.27238,-1.947748 2.24643,-3.045867 3.91431,-3.687026 1.46569,-0.480925 3.71276,0.584402 3.05555,2.348592 -0.89928,1.176388 -2.4776,1.534412 -1.76775,-0.176771 -0.85934,-0.994333 -3.00475,-1.342499 -3.30825,0.328305 -1.01507,2.147501 0.39123,5.113803 2.82852,5.404269 1.05908,0.70366 2.78195,-1.600133 2.80319,-0.707101 -0.52696,0.657078 -1.1253,1.410853 -2.02012,1.590945 z m 5.53357,-11.944959 c 0.54692,0.827216 3.10968,1.50767 1.41423,2.373846 -1.10599,1.333624 -4.46298,-1.481366 -1.89411,-2.197063 l 0.40406,-0.101015 0.0758,-0.07576 z m 2.70214,11.970213 c -0.37079,1.024455 -2.43393,1.986393 -3.23246,0.681838 -0.46327,-1.235673 0.15542,-2.772447 -0.0756,-4.091087 0.49901,-1.654631 -0.6645,-2.522362 -1.71733,-2.575866 0.89565,-1.186617 3.85444,-1.767072 3.56078,0.555573 0.55161,1.849439 -0.77736,4.418655 0.7829,5.757826 0.29544,-0.128007 0.28107,-0.458879 0.68176,-0.328284 z m 4.06886,-8.3842 c 1.26366,-1.467222 3.27443,-2.880279 5.32855,-2.37382 1.32436,1.244083 0.95593,3.28912 0.85878,4.924454 -0.46678,1.395254 -1.7088,2.380701 -3.00515,3.055694 -1.29307,0.606187 -3.30778,-0.0382 -2.60119,2.02029 0.19242,2.027617 0.36216,4.029222 -0.20204,5.909346 -0.66673,1.167949 -1.35766,2.765356 -2.80321,3.586009 -1.2932,0.894199 -2.73901,1.864716 -4.36891,1.69198 0.20082,-1.331894 2.32458,-0.289718 3.08097,-1.590989 2.05437,-1.21647 2.90039,-3.784914 2.52551,-6.136627 0.0609,-2.25784 -0.18974,-4.47314 -0.37871,-6.692214 -0.23846,-1.847751 -0.0733,-3.803822 -0.58102,-5.631555 -0.90908,-0.256518 -2.92811,0.52335 -1.01015,-0.757602 1.40311,-0.90514 3.26775,-1.222149 3.10632,1.060664 -0.006,0.332919 0.005,0.611924 0.0503,0.93437 z m 3.88906,-1.060651 c -1.7435,-0.953169 -2.59026,1.555663 -3.5861,2.525361 -0.0791,1.050014 -0.49136,3.499929 1.22935,3.5553 1.98345,0.665926 2.77632,-1.480522 2.83643,-2.999715 -0.0491,-1.080469 0.18066,-2.156677 -0.47968,-3.080946 z m 7.12455,8.586228 c 0.56826,1.453708 0.0752,3.702819 -1.66666,3.282972 -0.16542,-2.342699 -0.41188,-4.736609 -0.58103,-7.071011 0.13969,-2.17503 -1.32038,-2.862414 -2.50025,-2.575871 0.49998,-1.179629 2.5554,-2.553159 3.35885,-0.909124 0.32532,2.037281 1.07623,2.378968 1.86891,0.252538 1.0666,-1.772481 2.45594,-3.473849 4.67203,-3.586011 1.59177,-0.01746 1.71499,2.07068 0.5808,2.828401 -0.5036,0.754623 -2.96645,3.002912 -2.24751,1.565714 1.11166,-0.966765 2.05274,-3.572915 -0.55556,-2.474853 -1.0691,0.946521 -1.85064,2.249127 -2.29814,3.687025 -0.44852,1.570925 -0.53885,3.32148 -0.63144,5.00022 z m 5.53357,-5.025469 c 0.95359,-1.363579 2.57295,-2.739134 4.36891,-2.500095 1.49256,0.763278 3.11185,2.41657 2.1466,4.293118 -0.49698,1.815316 -2.31326,2.949685 -4.07849,3.598635 -1.75952,0.487277 -3.2687,-1.078529 -3.11897,-2.866285 -0.0719,-0.889115 0.25254,-1.775073 0.68195,-2.525373 z m 3.71228,-0.656594 c -1.53759,-0.980149 -2.66202,0.95665 -2.55077,2.348586 -0.0906,1.423043 1.06319,3.251882 2.6768,2.247583 1.15413,-1.177643 1.53179,-3.672486 -0.12603,-4.596169 z m 10.20549,6.515432 c -1.48969,0.510688 -3.07561,0.298707 -4.3689,-0.580816 -1.0623,-1.163905 -1.76528,-2.900201 -1.13643,-4.520397 0.27155,-1.949455 2.24664,-3.045038 3.91431,-3.687026 1.46571,-0.480929 3.71271,0.584414 3.05565,2.348592 -0.89924,1.17641 -2.47767,1.534386 -1.76775,-0.176771 -0.85933,-0.994346 -3.00474,-1.342488 -3.30824,0.328305 -1.01508,2.147503 0.39122,5.113804 2.82852,5.404269 1.05907,0.703661 2.78195,-1.600133 2.80319,-0.707101 -0.527,0.657099 -1.12541,1.411054 -2.02035,1.590945 z m 10.83683,-6.742714 c -0.28107,1.598025 -0.37821,3.248276 -0.0506,4.899205 -0.0736,1.312307 0.75374,2.92631 2.12146,1.666743 -0.10561,0.712167 -2.00411,2.409803 -3.13144,1.439467 -0.84516,-1.203771 -0.76357,-2.825765 -0.85892,-4.26786 -1.19897,1.03652 -2.09203,2.479909 -3.58605,3.181957 -1.92211,0.604261 -2.22223,-1.898273 -1.51524,-3.131452 0.37252,-1.372069 1.30632,-2.291501 2.34865,-3.232461 1.28265,-1.690149 3.18893,-0.391908 4.67191,-0.555577 z m -3.10619,1.111159 c -1.69377,-0.417588 -2.16125,1.821643 -2.50036,3.106188 -0.0807,2.452386 2.19523,0.353441 2.55079,-0.782867 0.54026,-0.852582 1.66623,-1.883232 -0.0504,-2.323321 z m 9.17009,-10.707532 c 0.31618,1.312268 -0.0555,2.893037 0.0505,4.318375 -0.25938,2.901644 -0.274,5.741127 -0.3979,8.62411 0.003,1.665837 -0.35669,3.600548 -0.1328,5.366397 0.2301,1.814825 3.66027,1.2849 1.01025,2.070797 -1.54463,1.06656 -3.04861,-0.703869 -2.87903,-2.222309 0.01,-3.087958 0.20359,-6.143304 0.3474,-9.154436 0.1312,-3.255347 0.49826,-6.615145 0.0507,-9.880473 -0.42252,-1.371194 -3.74758,1.56744 -2.08972,-0.536643 0.99692,-0.841822 3.45822,-2.313015 3.93956,-0.252539 0.0542,0.541747 0.23274,1.126046 0.10107,1.666721 z" aria-label="reciprocal"/>
+      <use style="fill:#d8b8a3;stroke:#000000;stroke-width:1.3;stroke-miterlimit:2" xlink:href="#outline-1" x="-15.68435" y="-156.109588"/>
+      <path style="fill:#dbb9a2;fill-opacity:1;stroke:#000000;stroke-width:1.29999;stroke-miterlimit:2" d="M396.016-103.31H354.56v-29.926h118.974v29.926H405.47"/>
+    </g>
+    <g id="layer14" inkscape:label="Alternate artwork" inkscape:groupmode="layer">
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-715.23238)">
+        <g>
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(2161.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2638.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3027.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(3416.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3988.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4655.2)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5711)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(6261)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6650)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7222)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(7833.2)">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(8833.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(9310.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(9699.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(10271.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-663.13894)">
+        <g transform="translate(2587.2)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(827.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1383.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1661.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2416.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2972.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4250.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4528.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5208.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-611.0455)">
+        <g transform="translate(2623.7)">
+          <g inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(754.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1310.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1588.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2343.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2899.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4177.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4455.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5135.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-558.95205)">
+        <g transform="translate(1737.5)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(772.2)" inkscape:label="+">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(1772.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2527.2)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(3083)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(3361)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(4116.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(4672.1)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5949.9)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(6227.9)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(6907.5)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-506.85861)">
+        <g>
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(2161.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2638.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3027.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(3416.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3988.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4655.2)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5711)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(6261)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6650)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7222)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(7833.2)">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(8833.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(9310.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(9699.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(10271.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-454.76517)">
+        <g transform="translate(1737.5)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(772.2)" inkscape:label="−">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(1772.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2527.2)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(3083)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(3361)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(4116.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(4672.1)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5949.9)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(6227.9)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(6907.5)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-402.67173)">
+        <g transform="translate(582)">
+          <g inkscape:label="(">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)" inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)" inkscape:label="+">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(2161.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2638.4)">
+            <g>
+              <use xlink:href="#MJMAIN-29"/>
+            </g>
+            <g transform="matrix(0.707,0,0,0.707,422,413)">
+              <use xlink:href="#MJMAIN-2032"/>
+            </g>
+          </g>
+          <g transform="translate(3582.7)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(4138.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4416.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(5171.8)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(5727.6)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(7005.4)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(7283.4)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(7963)" inkscape:label="∕">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(8463)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(9218.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-350.5783)">
+        <g transform="translate(1222.4)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(939)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(1416)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(1805)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2194)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(2766)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3432.8)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(4488.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(5038.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(5427.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(5999.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(6388.6)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(6865.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(7254.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7826.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-298.48486)">
+        <g transform="translate(1951.4)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(550)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(1304.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1860.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(2138.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2893.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(3449.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4727.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(5005.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5685.1)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(6479.7)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-246.39142)">
+        <g transform="translate(2566.2)">
+          <g inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(754.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1310.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1588.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2343.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2899.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4177.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4455.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(5250)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-194.29798)">
+        <g transform="translate(722.4)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(939)">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(1439)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(1916)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(2305)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2694)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3266)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3932.8)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(4988.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(5538.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(5927.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(6499.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(6888.6)">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(7388.6)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(7865.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(8254.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(8826.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-139.1886)">
+        <g transform="translate(1587.4)">
+          <g>
+            <g transform="translate(0,-0.5)">
+              <use xlink:href="#outline-2"/>
+            </g>
+            <g transform="translate(736)">
+              <g>
+                <g transform="translate(220,676)" inkscape:label="f">
+                  <use xlink:href="#MJMATHI-66"/>
+                </g>
+                <g transform="translate(256.5,-686)" inkscape:label="g">
+                  <use xlink:href="#MJMATHI-67"/>
+                </g>
+                <rect y="220" x="120" height="60" width="750"/>
+              </g>
+            </g>
+            <g transform="translate(1726,-0.5)">
+              <use xlink:href="#outline-3"/>
+            </g>
+          </g>
+          <g transform="translate(2462)" inkscape:label="(">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2851)" inkscape:label="x">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3423)" inkscape:label=")">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4089.8)" inkscape:label="=">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5145.6)">
+            <g>
+              <g transform="translate(220,710)">
+                <g>
+                  <use xlink:href="#MJMATHI-66"/>
+                </g>
+                <g transform="translate(550)">
+                  <use xlink:href="#MJMAIN-28"/>
+                </g>
+                <g transform="translate(939)">
+                  <use xlink:href="#MJMATHI-78"/>
+                </g>
+                <g transform="translate(1511)">
+                  <use xlink:href="#MJMAIN-29"/>
+                </g>
+              </g>
+              <g transform="translate(256.5,-710)">
+                <g>
+                  <use xlink:href="#MJMATHI-67"/>
+                </g>
+                <g transform="translate(477)">
+                  <use xlink:href="#MJMAIN-28"/>
+                </g>
+                <g transform="translate(866)">
+                  <use xlink:href="#MJMATHI-78"/>
+                </g>
+                <g transform="translate(1438)">
+                  <use xlink:href="#MJMAIN-29"/>
+                </g>
+              </g>
+              <rect y="220" x="120" height="60" width="2100"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-67.628658)">
+        <g transform="translate(1451.4)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(550)" inkscape:label="∕">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(1050)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(1804.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(2360.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(2638.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(3393.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(3949.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5227.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(5505.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(6185.1)" inkscape:label="∕">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(6685.1)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(7479.7)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,-15.535218)">
+        <g transform="translate(1036.2)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)">
+            <use xlink:href="#MJMAIN-2218"/>
+          </g>
+          <g transform="translate(1883.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2360.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(2749.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(3138.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3710.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4377.2)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5433)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(5983)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6372)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(6849)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(7238)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7810)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(8199)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,36.558222)">
+        <g transform="translate(2567.6)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(827.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1383.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1661.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(2341.2)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2897)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4174.7)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4452.7)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(5247.3)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,88.651662)">
+        <g transform="translate(2623.7)">
+          <g inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(754.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1310.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1588.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2343.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2899.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4177.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4455.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5135.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,140.7451)">
+        <g transform="translate(1819)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(772.2)" inkscape:label="∘">
+            <use xlink:href="#MJMAIN-2218"/>
+          </g>
+          <g transform="translate(1494.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2249.2)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(2805)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(3083)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(3838.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(4394.1)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5671.9)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(5949.9)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(6744.5)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.0274176,0,0,-0.0274176,-433.98459,349.11886)">
+        <g transform="translate(1587.2)">
+          <g inkscape:label="1">
+            <use xlink:href="#MJMAIN-31"/>
+          </g>
+          <g transform="translate(500)" inkscape:label="∕">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(1000)" inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1827.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(2383.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(2661.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(3416.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(3972.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5250.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(5528.5)" inkscape:label="1">
+            <use xlink:href="#MJMAIN-31"/>
+          </g>
+          <g transform="translate(6028.5)" inkscape:label="∕">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(6528.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(7208.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g style="fill:#ff00ff;stroke-width:1.2872" transform="matrix(0.02129938,0,0,-0.02130107,-255.19756,235.24765)">
+        <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(1951.4)">
+          <g style="fill:#ff00ff;stroke-width:1.2872" inkscape:label="f">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMATHI-66"/>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(550)" inkscape:label="g">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMATHI-67"/>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(1304.8)" inkscape:label=":">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(1860.6)" inkscape:label="[">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(2138.6)" style="font-family:Baskerville;fill:#ff00ff;stroke-width:1.2872">
+            <text style="fill:#ff00ff;stroke-width:1.2872" font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(2893.9)" inkscape:label="]">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(3449.7)" inkscape:label="→">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(4727.5)" inkscape:label="[">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(5005.5)" style="font-family:Baskerville;fill:#ff00ff;stroke-width:1.2872">
+            <text style="fill:#ff00ff;stroke-width:1.2872" font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5685.1)" style="font-family:Baskerville;fill:#ff00ff;stroke-width:1.2872">
+            <text style="fill:#ff00ff;stroke-width:1.2872" font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g style="fill:#ff00ff;stroke-width:1.2872" transform="translate(6479.7)" inkscape:label="]">
+            <use style="fill:#ff00ff;stroke-width:1.2872" xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <use style="fill:#00ffff;stroke-width:1.5;stroke-miterlimit:2" xlink:href="#outline-4"/>
+      <use style="fill:#00ffff;stroke-width:1.5;stroke-miterlimit:2" xlink:href="#outline-4" x="409.36814" y="-38.50536"/>
+      <rect y="-283.86133" x="44.748722" height="99.073563" width="159.09641" style="fill:#fff9f9;fill-opacity:1;stroke:none;stroke-width:0.6;stroke-linecap:round;stroke-miterlimit:2;stroke-dasharray:1.2, 1.2"/>
+      <path d="M1213.953 42.464h226.06l-4.767 26.724h-226.06l2.384-13.362z" style="fill:#fff9f9;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1"/>
+      <text y="63.034946" x="1322.8826" style="font-size:21px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.1px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.85;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan310" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none" y="63.034946" x="1326.674" sodipodi:role="line">name: negation</tspan>    </text>
+      <path d="M 1211.5695,55.82616 H 1168.667" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 1480.5315,55.82616 H 1437.629" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <use style="fill:none;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1" xlink:href="#outline-5"/>
+      <text y="93.811584" x="1323.145" style="font-size:16.9082px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.0805155px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.849998;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan313" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.849998" y="93.811584" x="1326.1976" sodipodi:role="line">formula</tspan>    </text>
+      <path d="m 1283.7756,88.00742 h -34.5432" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="m 1398.7559,88.00742 h -34.5432" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <use style="fill:none;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1" xlink:href="#outline-6"/>
+      <text y="166.13287" x="1323.088" style="font-size:16.9082px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.0805155px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.849998;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan316" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.849998" y="166.13287" x="1326.1406" sodipodi:role="line">component signatures</tspan>    </text>
+      <path d="m 1224.5434,160.3286 h -34.5432" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 1457.8741,160.3286 H 1423.331" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M1242.01 236.768h169.81l-3.838 21.517h-169.81l1.92-10.758z" style="fill:none;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1"/>
+      <text y="253.33087" x="1323.8826" style="font-size:16.9082px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.0805155px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.849998;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan319" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.849998" y="253.33087" x="1326.9352" sodipodi:role="line">resultant signature</tspan>    </text>
+      <path d="m 1240.0917,247.5267 h -34.5431" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="m 1444.4444,247.5267 h -34.5431" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M1647.905 42.464h186.989l-4.767 26.724h-186.989l2.384-13.362z" style="fill:#fff9f9;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1"/>
+      <text y="63.034946" x="1737.5961" style="font-size:21px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.1px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.85;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan322" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none" y="63.034946" x="1741.3875" sodipodi:role="line">name: reciprocal</tspan>    </text>
+      <path d="M 1645.5215,55.82616 H 1602.619" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M 1875.4126,55.82616 H 1832.51" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <use style="fill:none;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1" xlink:href="#outline-5" x="414.7135"/>
+      <text y="93.811584" x="1737.8585" style="font-size:16.9082px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.0805155px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.849998;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan325" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.849998" y="93.811584" x="1740.9111" sodipodi:role="line">formula</tspan>    </text>
+      <path d="m 1698.4891,88.00742 h -34.5432" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="m 1813.4694,88.00742 h -34.5432" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <use style="fill:none;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1" xlink:href="#outline-6" x="414.7135"/>
+      <text y="166.13287" x="1737.8015" style="font-size:16.9082px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.0805155px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.849998;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan328" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.849998" y="166.13287" x="1740.8541" sodipodi:role="line">component signatures</tspan>    </text>
+      <path d="m 1639.2569,160.3286 h -34.5432" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="m 1872.5876,160.3286 h -34.5431" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="M1655.93 236.768h170.604l-3.838 21.517h-170.604l1.919-10.758z" style="fill:none;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-opacity:1"/>
+      <text y="253.33087" x="1738.8608" style="font-size:16.9082px;line-height:1.2;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0.0805155px;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:#00ff00;stroke-width:0.849998;stroke-miterlimit:2;stroke-opacity:0.78" xml:space="preserve">       <tspan id="tspan331" style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Tomorrow;-inkscape-font-specification:'Tomorrow Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.849998" y="253.33087" x="1741.9135" sodipodi:role="line">resultant signature</tspan>    </text>
+      <path d="m 1654.0107,247.5267 h -34.5431" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <path d="m 1859.1579,247.5267 h -34.5431" style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.5;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"/>
+      <g transform="translate(0,-276.25121)">
+        <path d="m 319.72964,182.47499 11.30535,11.30534" style="fill:#000000;fill-opacity:1;stroke:#ff5555;stroke-width:3;stroke-miterlimit:2;stroke-opacity:0.765861"/>
+        <path d="m 331.03498,182.47499 -11.30534,11.30534" style="fill:#000000;fill-opacity:1;stroke:#ff5555;stroke-width:3;stroke-miterlimit:2;stroke-opacity:0.765861"/>
+      </g>
+      <g transform="translate(0,-276.25121)">
+        <path d="m 729.22782,182.47499 11.30535,11.30534" style="fill:#000000;fill-opacity:1;stroke:#ff5555;stroke-width:3;stroke-miterlimit:2;stroke-opacity:0.765861"/>
+        <path d="m 740.53316,182.47499 -11.30534,11.30534" style="fill:#000000;fill-opacity:1;stroke:#ff5555;stroke-width:3;stroke-miterlimit:2;stroke-opacity:0.765861"/>
+      </g>
+      <rect y="45.962029" x="705.3606" height="271.74307" width="321.17267" style="fill:#fff9f9;fill-opacity:1;stroke:none;stroke-width:0.599999;stroke-linecap:round;stroke-miterlimit:2;stroke-dasharray:1.2, 1.2"/>
+      <path d="M84.903 606.59h682.762v-77.01H84.903Z" style="fill:#00ffff;stroke-width:1.49999;stroke-miterlimit:2"/>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-596.99398)">
+        <g>
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(2161.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2638.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3027.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(3416.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3988.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4655.2)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5711)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(6261)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6650)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7222)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(7833.2)">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(8833.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(9310.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(9699.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(10271.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-560.81798)">
+        <g transform="translate(2587.2)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(827.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1383.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1661.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2416.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2972.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4250.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4528.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5208.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-524.64198)">
+        <g transform="translate(2623.7)">
+          <g inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(754.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1310.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1588.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2343.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2899.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4177.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4455.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5135.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-488.46598)">
+        <g transform="translate(1737.5)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(772.2)" inkscape:label="+">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(1772.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2527.2)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(3083)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(3361)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(4116.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(4672.1)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5949.9)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(6227.9)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(6907.5)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-452.28998)">
+        <g>
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(2161.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2638.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3027.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(3416.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3988.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4655.2)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5711)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(6261)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6650)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7222)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(7833.2)">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(8833.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(9310.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(9699.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(10271.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-416.11398)">
+        <g transform="translate(1737.5)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(772.2)" inkscape:label="−">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(1772.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2527.2)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(3083)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(3361)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(4116.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(4672.1)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5949.9)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(6227.9)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(6907.5)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-379.93798)">
+        <g transform="translate(582)">
+          <g inkscape:label="(">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)" inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)" inkscape:label="+">
+            <use xlink:href="#MJMAIN-2B"/>
+          </g>
+          <g transform="translate(2161.4)" inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2638.4)">
+            <g>
+              <use xlink:href="#MJMAIN-29"/>
+            </g>
+            <g transform="matrix(0.707,0,0,0.707,422,413)">
+              <use xlink:href="#MJMAIN-2032"/>
+            </g>
+          </g>
+          <g transform="translate(3582.7)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(4138.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4416.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(5171.8)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(5727.6)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(7005.4)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(7283.4)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(7963)" inkscape:label="∕">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(8463)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(9218.4)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-343.76198)">
+        <g transform="translate(1222.4)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(939)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(1416)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(1805)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2194)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(2766)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3432.8)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(4488.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(5038.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(5427.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(5999.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(6388.6)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(6865.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(7254.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7826.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-307.58598)">
+        <g transform="translate(2566.2)">
+          <g inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(754.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1310.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1588.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2343.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2899.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4177.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4455.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(5250)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-271.40998)">
+        <g transform="translate(722.4)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(939)">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(1439)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(1916)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(2305)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2694)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3266)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3932.8)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(4988.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(5538.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(5927.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(6499.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(6888.6)">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(7388.6)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(7865.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(8254.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(8826.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-233.13958)">
+        <g transform="translate(1587.4)">
+          <g>
+            <g transform="translate(0,-0.5)">
+              <use xlink:href="#outline-2"/>
+            </g>
+            <g transform="translate(736)">
+              <g>
+                <g transform="translate(220,676)" inkscape:label="f">
+                  <use xlink:href="#MJMATHI-66"/>
+                </g>
+                <g transform="translate(256.5,-686)" inkscape:label="g">
+                  <use xlink:href="#MJMATHI-67"/>
+                </g>
+                <rect y="220" x="120" height="60" width="750"/>
+              </g>
+            </g>
+            <g transform="translate(1726,-0.5)">
+              <use xlink:href="#outline-3"/>
+            </g>
+          </g>
+          <g transform="translate(2462)" inkscape:label="(">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2851)" inkscape:label="x">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3423)" inkscape:label=")">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4089.8)" inkscape:label="=">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5145.6)">
+            <g>
+              <g transform="translate(220,710)">
+                <g>
+                  <use xlink:href="#MJMATHI-66"/>
+                </g>
+                <g transform="translate(550)">
+                  <use xlink:href="#MJMAIN-28"/>
+                </g>
+                <g transform="translate(939)">
+                  <use xlink:href="#MJMATHI-78"/>
+                </g>
+                <g transform="translate(1511)">
+                  <use xlink:href="#MJMAIN-29"/>
+                </g>
+              </g>
+              <g transform="translate(256.5,-710)">
+                <g>
+                  <use xlink:href="#MJMATHI-67"/>
+                </g>
+                <g transform="translate(477)">
+                  <use xlink:href="#MJMAIN-28"/>
+                </g>
+                <g transform="translate(866)">
+                  <use xlink:href="#MJMATHI-78"/>
+                </g>
+                <g transform="translate(1438)">
+                  <use xlink:href="#MJMAIN-29"/>
+                </g>
+              </g>
+              <rect y="220" x="120" height="60" width="2100"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-183.44518)">
+        <g transform="translate(1036.2)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1161.2)">
+            <use xlink:href="#MJMAIN-2218"/>
+          </g>
+          <g transform="translate(1883.4)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(2360.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(2749.4)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(3138.4)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3710.4)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(4377.2)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(5433)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(5983)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6372)">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(6849)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(7238)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7810)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(8199)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-147.26918)">
+        <g transform="translate(2567.6)">
+          <g inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(827.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1383.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1661.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(2341.2)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2897)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4174.7)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4452.7)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">C</text>
+          </g>
+          <g transform="translate(5247.3)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-111.09318)">
+        <g transform="translate(2623.7)">
+          <g inkscape:label="g">
+            <use xlink:href="#MJMATHI-67"/>
+          </g>
+          <g transform="translate(754.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(1310.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(1588.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(2343.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(2899.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(4177.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(4455.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5135.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-74.91718)">
+        <g transform="translate(1457.4)">
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(1167)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1717)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(2106)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2495)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3067)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3733.8)">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(4289.6)">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(5067.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(5456.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(6006.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6395.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(6967.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(7356.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,-38.74118)">
+        <g transform="translate(2198.2)">
+          <g inkscape:label="−">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(778)" inkscape:label="f">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1605.8)" inkscape:label=":">
+            <use xlink:href="#MJMAIN-3A"/>
+          </g>
+          <g transform="translate(2161.6)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(2439.6)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">A</text>
+          </g>
+          <g transform="translate(3194.9)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+          <g transform="translate(3750.7)" inkscape:label="→">
+            <use xlink:href="#MJMAIN-2192"/>
+          </g>
+          <g transform="translate(5028.5)" inkscape:label="[">
+            <use xlink:href="#MJMAIN-5B"/>
+          </g>
+          <g transform="translate(5306.5)" style="font-family:Baskerville">
+            <text font-size="1105px" transform="scale(1,-1)">B</text>
+          </g>
+          <g transform="translate(5986.1)" inkscape:label="]">
+            <use xlink:href="#MJMAIN-5D"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0.01904,0,0,-0.01904,-896.08104,134.22654)">
+        <g>
+          <g>
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(389)">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(1167)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(1717)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(2106)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(2495)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(3067)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(3733.8)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(4789.6)">
+            <use xlink:href="#MJMAIN-2212"/>
+          </g>
+          <g transform="translate(5567.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(6117.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(6506.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(7078.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(9467.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(9856.6)">
+            <use xlink:href="#MJMAIN-31"/>
+          </g>
+          <g transform="translate(10356.6)">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(10856.6)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(11406.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(11795.6)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(12184.6)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(12756.6)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+          <g transform="translate(13423.3)">
+            <use xlink:href="#MJMAIN-3D"/>
+          </g>
+          <g transform="translate(14479.1)">
+            <use xlink:href="#MJMAIN-31"/>
+          </g>
+          <g transform="translate(14979.1)">
+            <g>
+              <use xlink:href="#MJMAIN-2215"/>
+            </g>
+          </g>
+          <g transform="translate(15479.1)">
+            <use xlink:href="#MJMATHI-66"/>
+          </g>
+          <g transform="translate(16029.1)">
+            <use xlink:href="#MJMAIN-28"/>
+          </g>
+          <g transform="translate(16418.1)">
+            <use xlink:href="#MJMATHI-78"/>
+          </g>
+          <g transform="translate(16990.1)">
+            <use xlink:href="#MJMAIN-29"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

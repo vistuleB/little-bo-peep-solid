@@ -1,40 +1,18 @@
 {
-  "name": "example-with-tailwindcss",
+  "name": "little-bo-peep",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vinxi dev --port ${npm_config_port:-3000}",
-    "dev-host": "PUBLIC_URL=http://$(ipconfig getifaddr en0):${npm_config_port:-3000} vinxi dev --host 0.0.0.0 --port ${npm_config_port:-3000}",
-    "build": "npm run build-prerendered-mathjax && vinxi build && node scripts/audit-built-html.mjs",
-    "test:html": "node scripts/audit-built-html.mjs",
-    "build-prerendered-mathjax": "node scripts/prerender-mathjax.mjs",
-    "start": "vinxi start",
-    "build-local-mathjax": "rm -rf public/mathjax3 public/mathjax4 && mkdir -p public/mathjax3 public/mathjax4 && cp -r node_modules/mathjax-full/es5/* public/mathjax3/ && cp -r node_modules/mathjax/* public/mathjax4/ && mkdir -p public/mathjax4/fonts && cp -r node_modules/@mathjax/mathjax-newcm-font public/mathjax4/fonts/",
-    "editor": "node --env-file-if-exists=.env.editor.local editor-server/server.mjs",
-    "test:editor": "node --test editor-server/test/*.test.mjs"
-  },
-  "dependencies": {
-    "@solidjs/meta": "^0.29.4",
-    "@solidjs/router": "^0.15.1",
-    "@solidjs/start": "^1.2.1",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.49",
-    "prettier": "^3.4.2",
-    "solid-js": "^1.9.3",
-    "solidjs-hooks": "^1.1.2",
-    "tailwind-merge": "^2.5.5",
-    "tailwindcss": "^3.4.16",
-    "vinxi": "^0.5.10"
-  },
-  "engines": {
-    "node": ">=22.12"
-  },
-  "overrides": {
-    "h3": "1.15.5"
-  },
-  "devDependencies": {
-    "@types/node": "^24.10.1",
-    "mathjax": "^4.1.3",
-    "mathjax-full": "^3.2.2",
-    "svgo": "^4.0.1"
+    "postinstall": "npm ci --prefix reader --include=dev",
+    "dev": "npm --prefix reader run dev --",
+    "dev-host": "npm --prefix reader run dev-host --",
+    "build": "npm --prefix reader run build --",
+    "test:html": "npm --prefix reader run test:html --",
+    "build-prerendered-mathjax": "npm --prefix reader run build-prerendered-mathjax --",
+    "start": "npm --prefix reader run start --",
+    "build-local-mathjax": "npm --prefix reader run build-local-mathjax --",
+    "editor": "node --env-file-if-exists=.env.editor.local editor/server.mjs",
+    "test:editor": "node --test editor/test/*.test.mjs",
+    "test:reader": "node --test reader/tests/*.test.mjs"
   }
 }

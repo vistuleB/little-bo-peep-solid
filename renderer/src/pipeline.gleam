@@ -2,11 +2,13 @@ import gleam/list
 import gleam/option.{None, Some}
 import gleam/string
 import local_desugarers as local_dl
-import vxml.{type VXML, V}
+import vxml.{type VXML, T, V}
 import vxml/blame.{Ext}
+import vxml_pipeline/authoring
 import vxml_pipeline/core.{type Pipeline}
 import vxml_pipeline/delimiter_pipelines as syntax
 import vxml_pipeline/desugarers as dl
+import vxml_pipeline/nodemaps_2_transform as n2t
 import writerly
 
 const p_cannot_contain = [
@@ -35,7 +37,38 @@ const span_like_elements = [
   "InChapterLink",
   "InlineImage",
   "Math",
+  "NoBreak",
 ]
+
+// Check against blocks independently of span_like_elements, so a missing
+// inline tag there cannot silently drop the text column around a paragraph.
+fn check_section(node: VXML) -> Result(VXML, core.DesugaringError) {
+  case node {
+    V(_, "Section", _, children) -> {
+      let stray = list.find(children, fn(child) {
+        case child {
+          T(_, lines) -> !core.lines_are_whitespace(lines)
+          V(_, "OuterP", _, _) | V(_, "Boxed", _, _) -> False
+          V(_, tag, _, _) -> !list.contains(p_cannot_contain, tag)
+        }
+      })
+      case stray {
+        Error(_) -> Ok(node)
+        Ok(child) -> {
+          let kind = case child {
+            T(..) -> "text"
+            V(_, tag, _, _) -> "<" <> tag <> ">"
+          }
+          Error(core.DesugaringError(
+            child.blame,
+            "Unexpected " <> kind <> " directly inside Section. Inline content needs an OuterP wrapper.",
+          ))
+        }
+      }
+    }
+    _ -> Ok(node)
+  }
+}
 
 fn first_vxml_is(vxmls: List(VXML), expected: String) -> Bool {
   case vxmls {
@@ -487,6 +520,10 @@ pub fn our_pipeline(
       )),
       local_dl.lbp_generate_prev_next_attributes(),
       dl.unwrap("Scope"),
+      authoring.no_param_desugarer(
+        name: "check_section_blocks",
+        transform: n2t.one_to_one_nodemap_2_desugarer_transform(check_section),
+      ),
       dl.delete_attribute__outside("type", ["List"]),
       dl.delete_attribute__batch([
         "counter",
@@ -511,7 +548,7 @@ pub fn our_pipeline(
     },
     case author_mode {
       True -> [
-        local_dl.lbp_source_provenance_wrap_lines__outside("./src/content/", [
+        local_dl.lbp_source_provenance_wrap_lines__outside("./content/", [
           "Math",
           "MathBlock",
         ]),
@@ -527,7 +564,7 @@ pub fn our_pipeline(
     [
       local_dl.lbp_img_build(#(
         "..",
-        "../public",
+        "../reader/public",
         "images",
         "build-img",
         "../image-map.json",

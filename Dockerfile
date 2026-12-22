@@ -1,12 +1,12 @@
-FROM node:18-alpine
+FROM node:24-alpine
 
-WORKDIR /app
+WORKDIR /app/reader
 
-COPY package*.json ./
+COPY reader/package*.json ./
 
-RUN npm install
+RUN npm ci
 
-COPY . .
+COPY reader/ .
 
 RUN npm run build
 

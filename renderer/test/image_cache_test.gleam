@@ -18,17 +18,18 @@ pub fn content_validation_test() {
   let root = setup("contents")
   let source = root <> "/source.svg"
   let assert Ok(_) = simplifile.write(source, "one")
-  let assert Ok(key) = image_cache.key(source, "source.svg", "cp", "recipe")
+  let assert Ok(key) = image_cache.key(source, "cp")
   let assert Ok(_) = image_cache.save(root <> "/cache", key, source)
   image_cache.restore(root <> "/cache", key, root <> "/out.svg")
   |> should.equal(Ok(True))
   simplifile.read(root <> "/out.svg") |> should.equal(Ok("one"))
-  image_cache.key(source, "source.svg", "svgo", "recipe")
+  image_cache.key(source, "svgo")
   |> should.not_equal(Ok(key))
-  image_cache.key(source, "source.svg", "cp", "new recipe")
-  |> should.not_equal(Ok(key))
+  let copy = root <> "/renamed.svg"
+  let assert Ok(_) = simplifile.write(copy, "one")
+  image_cache.key(copy, "cp") |> should.equal(Ok(key))
   let assert Ok(_) = simplifile.write(source, "two")
-  image_cache.key(source, "source.svg", "cp", "recipe")
+  image_cache.key(source, "cp")
   |> should.not_equal(Ok(key))
   // Even a same-size corrupted cache entry is rejected.
   let assert Ok(_) = simplifile.write(root <> "/cache/" <> key, "bad")

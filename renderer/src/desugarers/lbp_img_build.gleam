@@ -108,7 +108,6 @@ type InnerParam {
     build_2_build_img: String,
     image_map_path: String,
     source_files: FileSet,
-    cache_recipe: String,
     cache_directory: String,
     cleanup_image_map: Bool,
     cleanup_build_img: Bool,
@@ -147,7 +146,6 @@ fn param_to_inner_param(param: Param) -> Result(InnerParam, DesugaringError) {
     build_2_build_img: build_2_build_img,
     image_map_path: param.4,
     source_files: source_files,
-    cache_recipe: image_cache.recipe(),
     cache_directory: image_cache.directory(),
     cleanup_image_map: param.5,
     cleanup_build_img: param.6,
@@ -890,9 +888,7 @@ fn v_before(
   use cache_key <- on.ok(
     cache_io(image_cache.key(
       inner.exec_2_src_img <> src_img_2_src_version,
-      src_img_2_src_version,
       build_method_to_string(cmd),
-      inner.cache_recipe,
     )),
   )
 

@@ -1,0 +1,17 @@
+{
+    "folders": [
+        {
+            "path": ".",
+            "folder_exclude_patterns": [
+                ".git", ".editor-data", ".output", ".vinxi", "node_modules",
+                "renderer/build", "reader/public/build-img",
+                "reader/public/mathjax3", "reader/public/mathjax4",
+                "reader/public/prerendered-mathjax"
+            ]
+        }
+    ],
+    "settings": {
+        "writerly_template_files_directory": "./img-templates",
+        "writerly_unused_handle_warnings": false
+    }
+}

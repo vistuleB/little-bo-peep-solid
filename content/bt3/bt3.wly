@@ -1,0 +1,690 @@
+|> Section
+    handle=_bt3_start_
+
+    *Angles.*
+    !! What angle do the two segments $AB$, $AC$
+    !! make with one another if $B = A$?
+    It is a question for the ages: what
+    value to ascribe the angle marked ‘?’
+    below, between the segments $AB$ and
+    $AC$ when $A = B$:
+
+    |> Image
+        src=tmp-images/through_A.svg
+    
+    !! We define this angle to be 
+    We define it as
+    !! The chosen value is
+    $90^\circ$, the
+    average of $70^\circ$ and $110^\circ$. Of course,
+    if the “angle of approach” had been $65^\circ$,
+    or anything else,
+    the average would still be $90^\circ$:
+    
+    |> Image
+        src=tmp-images/through_A_65deg.svg
+    
+    As outrageous and/or childish as the definition
+    may seem, this is _truly_ how we define the
+    angle; specifically: _the angle between a segment
+    of length $0$ and any other segment is defined
+    to be $90^\circ$_. In particular, the angle between
+    a segment of length $0$ and itself is $90^\circ$,
+    which is just another mystery of the universe
+    that you'll have to live with!
+    
+    |> Pause
+        
+    _Vocabulary._ Two segments are
+    
+    __orthogonal__
+    
+    or
+    
+    __perpendicular__
+    
+    or
+    
+    __at a right angle__
+    
+    if they meet at $90^\circ$. (Or
+    
+    __form a right angle__
+    
+    while we're at it listing everyday synonyms.)
+    !! , i.e., “orthogonal”
+    !! is a synonym of “perpendicular” or “at a right
+    !! angle”. (But we more specifically allow segments
+    !! of length $0$, compared to those two other terms.)
+    
+|> Section
+    *Triangles.*
+    A
+    
+    __triangle__
+    
+    consists of three points in $\rr^n$
+    and the three line segments joining them.
+    Names: _vertices_ for the points, _sides_ 
+    for the line segments.
+    
+    !! The three points are the three _vertices_ of the
+    !! triangle.
+    
+    !! The three segments are the three _sides_ of the
+    !! triangle.
+    
+    !! called the _vertices_ of the triangle,
+    !! and the three segments joining them,
+    !! called the _sides_ of the triangle.
+    
+    !! |> Pause
+    !! _Note._ “$\rr^n$” is _$n$-dimensional
+    !! Cartesian space_, but don't worry about it.
+    !! or the set of all tuples of the form
+    
+    !! $$
+    !! (x_1, \ldots, x_n)
+    !! $$
+    
+    !! where each $x_i$ is a real number.
+    !! \in \rr$.  
+
+|> Section
+
+    *Right triangles.*
+    A _right triangle_ is a triangle having
+    a right angle. Here are three right triangles,
+    having respectively $1$, $2$ and $3$ right
+    angles:
+
+    |> Image
+        src=tmp-images/one_two_three.svg
+        
+    The third triangle is a special flower: its
+    angles sum to $270^\circ$. (It is the only
+    triangle with this property.)
+
+    !! In the second triangle the angle at $C$ is
+    !! $0^\circ$, because looking from $C$ towards
+    !! $A$, you're looking EXACTLY towards $B$.
+    !! So the angles add up to
+
+    !! $$
+    !! 90^\circ + 90^\circ + 0^\circ = 180^\circ.
+    !! $$
+
+    !! (Phew.)
+
+    !! In the third triangle the angles add up to
+    !! $270^\circ$.
+
+    !! Picture for later. All the triangles of Gaul have angle
+    !! sum 180 degrees. All? Under the magnifying glass, A = B = C.
+    !! Under a more powerful magnifying glass, A = B = C.
+
+|> Section
+    *“Hypotenuse” and “legs”.*
+    Hello world...
+
+|> Section
+    *“Hypotenuse” and “legs”.*
+    Pick a right angle of a right triangle.
+    (We used to say “the”.) The two sides
+    flanking it are the _legs_, the side opposite
+    it is the _hypotenuse_:
+
+    |> Image
+        src=tmp-images/pick_an_angle.svg
+
+    In the second picture, had we picked the
+    right angle at $B$ instead of the right angle
+    at $A$, the hypotenuse would have been $AC$
+    instead of $BC$. You can see what a difference
+    this would have made in the drawing.
+
+|> Section
+
+    *The Pythagorean Theorem.*
+    Given the lengths $a$, $b$ of the legs,
+    what is the length $c$ of the hypotenuse?
+
+    |> Image
+        src=tmp-images/four_copies.svg
+
+    (We've drawn the triangle four times, for
+    reasons that will become apparent.)
+
+    How big is the square in the middle?
+
+    Well,
+
+    $$
+    c^2
+    $$
+
+    big. How big is the square in the middle
+    in terms of $a$ and $b$?
+
+    |> Image
+        src=tmp-images/whats_left.svg
+
+    $$
+    (a+b)^2 - 4\cdot {ab\over 2}
+    $$
+
+    big!! But this is
+
+    $$
+    a^2 + 2ab + b^2 - 2ab
+    $$
+
+    or, in other words,
+
+    |> Boxed
+        $$
+        c^2 = a^2 + b^2.
+        $$
+
+    (The _Pythagorean Theorem_.)
+
+    Oh, why is the square in the middle a square?
+    At any one of its corners we've used up the
+    two other angles of our right triangle, out
+    of $180^\circ$. This leaves a right angle.
+
+    |> Example
+
+        For $a=b=1$ we find $c^2=2$, i.e.,
+        $c=\sqrt{2}$. (The hypotenuse is the
+        longest side. Or tied for longest, see
+        imminently.)
+
+    |> Example
+
+        For $a=0$ the picture with the four
+        triangles is a bit hard to draw. However
+        $c=b$, and
+
+        $$
+        b^2 = 0^2 + b^2
+        $$
+
+        is correct. (Including for $b=0$.) This
+        also finishes the proof.
+
+|> Section
+
+    *The converse.*
+    For an arbitrary triangle, call two of the
+    sides $a$ and $b$, the angle in between them
+    $\theta$, and the remaining side $c$.
+
+    |> Image
+        src=tmp-images/hinge.svg
+
+    Keep $a$, $b$ fixed, open up the angle
+    $\theta$. What happens to $c$?
+
+    (It gets longer.)
+
+    In particular, there's only one occasion
+    on which $c^2$ can equal $a^2+b^2$, and
+    we know of one such occasion, namely
+    $\theta=90^\circ$. Thus
+
+    _|if $c^2=a^2+b^2$ then $\theta=90^\circ$|_
+
+    which is the _converse_ of the Pythagorean
+    Theorem. Actually we've just obtained the
+    entire
+
+    __Tripartite Classification™__
+
+    |> Boxed
+        $$
+        \begin{aligned}
+        c^2 &< a^2+b^2 &&\iff \theta < 90^\circ \\
+        c^2 &= a^2+b^2 &&\iff \theta = 90^\circ \\
+        c^2 &> a^2+b^2 &&\iff \theta > 90^\circ.
+        \end{aligned}
+        $$
+
+    (“$\iff$” means “if and only if”.)
+
+    If $a$ or $b$ is $0$ you can't open up
+    the angle. In this case you're stuck on
+    line $2$, on both sides of the “$\iff$”.
+
+    |> Example
+
+        A triangle in the plane has sides $3$,
+        $4$, $5$. Is it a right triangle?
+
+        $$
+        5^2=3^2+4^2
+        $$
+
+        (Yes.)
+
+    |> Example
+
+        Same question for the red triangle
+        in $3$-dimensional space:
+
+        |> Image
+            src=tmp-images/three_faces.svg
+
+        (This is a cube of side $1$.)
+
+        Well, each side of the triangle is
+        the diagonal of a square of side $1$,
+        so each has length $\sqrt{2}$. Thus
+
+        $$
+        c^2=2<2+2=a^2+b^2
+        $$
+
+        whichever side we call $c$. All three
+        angles are $<90^\circ$.
+
+        (Or, having noticed that the three
+        sides are equal, we could have divided
+        $180^\circ$ by $3$.)
+
+|> Section
+
+    *The distance formula in the plane.*
+    What is the distance $\overline{PQ}$ from
+    $P=(x_1,y_1)$ to $Q=(x_2,y_2)$?
+
+    |> Image
+        src=tmp-images/two_coordinates.svg
+
+    The horizontal leg, for example, has length
+
+    $$
+    x_2-x_1
+    $$
+
+    ...oops, in our picture this is negative.
+    Well, the _square_ of its length is
+    $(x_2-x_1)^2$, in anybody's picture.
+    Similarly for the vertical leg. So
+
+    |> Boxed
+        $$
+        \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.
+        $$
+
+    (And if $x_1=x_2$? We've gone to some
+    lengths to make sure we still have a
+    right triangle.)
+
+|> Section
+
+    *The distance formula in $3$ dimensions.*
+    To get from $P=(x_1,y_1,z_1)$ to
+    $Q=(x_2,y_2,z_2)$, go first to
+    $R=(x_2,y_2,z_1)$, then take the elevator:
+
+    |> Image
+        src=tmp-images/elevator.svg
+
+    By Pythagoras,
+
+    $$
+    \overline{PQ}^2 = \overline{PR}^2+(z_2-z_1)^2.
+    $$
+
+    But $\overline{PR}^2$ is precisely the thing
+    we just took the square root of in the
+    preceding section!! So
+
+    |> Boxed
+        $$
+        \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}.
+        $$
+
+|> Section
+
+    *The distance formula in $n$ dimensions.*
+    We're running out of letters. Let
+
+    $$
+    P=(x_1,\ldots,x_n),\qquad Q=(y_1,\ldots,y_n)
+    $$
+
+    be two points in $\rr^n$ (i.e., two lists of
+    $n$ real numbers apiece). Then
+
+    |> Boxed
+        $$
+        \overline{PQ}=\sqrt{(x_1-y_1)^2+\ldots+(x_n-y_n)^2}
+        $$
+
+    or, in the so-called _sigma notation_,
+
+    $$
+    \overline{PQ}=\sqrt{\sum_{i=1}^n (x_i-y_i)^2}.
+    $$
+
+    The big Greek “$\Sigma$” says to add up
+    what's to its right, once for $i=1$, once
+    for $i=2$, ... up to and including $i=n$.
+
+    For $4$ and higher dimensions we tear up
+    the pictures and rely directly on coordinates.
+    What were previously
+
+    __deductions__
+
+    become
+
+    __definitions__
+
+    in this new setting. (Anyway our deductions
+    were somewhat squishy. E.g., who said we
+    could pick up a triangle and turn it around
+    without changing any of its lengths?)
+
+|> Section
+
+    *The distance formula in $1$ dimension.*
+    Just checking:
+
+    $$
+    \sqrt{(x_1-y_1)^2}=|x_1-y_1|.
+    $$
+
+    (Checks.)
+
+|> Section
+
+    *Circle equations.*
+    What does
+
+    $$
+    (x-16)^2+(y-4)^2=121
+    $$
+
+    mean, in human terms?
+
+    |> Image
+        src=tmp-images/one_twenty_one.svg
+
+    It means that $(x,y)$ is at distance $11$
+    from $(16,4)$. I.e., it's the equation of
+    a circle of center $(16,4)$ and radius $11$.
+
+    Generally the equation of the circle of
+    center $(a,b)$ and radius $r$ is
+
+    |> Boxed
+        $$
+        (x-a)^2+(y-b)^2=r^2.
+        $$
+
+    ($r\geq 0$. Our circles can be quite small.)
+
+|> Section
+
+    *The unit circle.*
+    For the circle of radius $1$ centered at
+    $(0,0)$, a.k.a. the _unit circle_, this gives
+
+    $$
+    x^2+y^2=1.
+    $$
+
+    Solving for $y$,
+
+    $$
+    y=\pm\sqrt{1-x^2}.
+    $$
+
+    The “$+$” is the top half of the circle,
+    the “$-$” is the bottom half:
+
+    |> Image
+        src=tmp-images/top_bottom.svg
+
+    (For $-1\leq x\leq 1$. Both parties claim
+    the two endpoints.)
+
+    Solving for $x$,
+
+    $$
+    x=\pm\sqrt{1-y^2}
+    $$
+
+    gives us the other two halves of the circle:
+
+    |> Image
+        src=tmp-images/right_left.svg
+
+    ($-1\leq y\leq 1$.)
+
+|> Section
+
+    *Vectors.*
+    A _vector_ is a point. E.g., the vector
+    $(1,3)$ is the point $(1,3)$.
+
+    However we draw it as follows:
+
+    |> Image
+        src=tmp-images/point_arrow.svg
+
+    ...or as follows:
+
+    |> Image
+        src=tmp-images/three_arrows.svg
+
+    (All three arrows are the vector $(1,3)$.
+    The vector has no opinion of where you
+    start. You go $1$ to the right, $3$ up.)
+
+    To advertise that a point $x$ is being
+    thought of as a vector we sometimes put
+    a little arrow on top of it, as in $\vec{x}$.
+
+|> Section
+
+    *Length of a vector.*
+    The length of $(1,3)$ is
+
+    $$
+    \sqrt{1^2+3^2}=\sqrt{10}
+    $$
+
+    because this is the length of the arrow.
+    (Any one of the three.)
+
+    The length of a vector $\vec{x}$ is also
+    known as its _norm_, written $\Vert\vec{x}\Vert$.
+    Thus for $\vec{x}=(x_1,\ldots,x_n)$,
+
+    $$
+    \Vert\vec{x}\Vert=\sqrt{x_1^2+\ldots+x_n^2}
+    $$
+
+    by the distance formula, the other point
+    being $(0,\ldots,0)$.
+
+|> Section
+
+    *Subtracting vectors.*
+    Subtract coordinate by coordinate:
+
+    $$
+    (1,3)-(4,1)=(-3,2).
+    $$
+
+    Where is $(-3,2)$ in this picture?
+
+    |> Image
+        src=tmp-images/where.svg
+
+    Here:
+
+    |> Image
+        src=tmp-images/there.svg
+
+    To get from $(4,1)$ to $(1,3)$ you go
+    $3$ to the left, $2$ up. Generally,
+
+    $$
+    \vec{x}-\vec{y}=(x_1-y_1,\ldots,x_n-y_n)
+    $$
+
+    is the arrow going from the tip of
+    $\vec{y}$ to the tip of $\vec{x}$.
+    (Start the two arrows at the same point.)
+    (Also, please note the order, which I
+    personally have to check each time.)
+
+|> Section
+
+    *The distance formula.*
+    The distance from $\vec{x}$ to $\vec{y}$ is
+
+    $$
+    \Vert\vec{x}-\vec{y}\Vert
+    $$
+
+    i.e., the norm of the difference. This is
+    the entire distance formula.
+
+    (The distance from $(1,3)$ to $(4,1)$, for
+    example, is the norm of $(-3,2)$, i.e.,
+    $\sqrt{13}$.)
+
+|> Section
+
+    *The Kalicki form.*
+    What happens if we square the distance
+    formula and multiply everything out?
+
+    $$
+    \begin{aligned}
+    \Vert\vec{x}-\vec{y}\Vert^2
+    &=(x_1-y_1)^2+\ldots+(x_n-y_n)^2\\
+    &=x_1^2+\ldots+x_n^2\\
+    &\quad +y_1^2+\ldots+y_n^2\\
+    &\quad -2(x_1y_1+\ldots+x_ny_n).
+    \end{aligned}
+    $$
+
+    In other words,
+
+    |> Boxed
+        $$
+        \Vert\vec{x}-\vec{y}\Vert^2
+        =\Vert\vec{x}\Vert^2+\Vert\vec{y}\Vert^2
+        -2\sum_{i=1}^n x_i y_i.
+        $$
+
+    We'll refer to this as the _Kalicki form_
+    of the distance squared formula. (The name
+    is an invention of ours.)
+
+|> Section
+
+    *Are these two vectors orthogonal?*
+
+    $$
+    \vec{x}=(5,5,4),\qquad \vec{y}=(5,-4,-1).
+    $$
+
+    Well, there's a triangle here:
+
+    |> Image
+        src=tmp-images/tip_to_tip.svg
+
+    Call the angle between the vectors $\theta$.
+    By the Tripartite Classification™ we need
+    to compare
+
+    $$
+    \Vert\vec{x}-\vec{y}\Vert^2
+    $$
+
+    with
+
+    $$
+    \Vert\vec{x}\Vert^2+\Vert\vec{y}\Vert^2.
+    $$
+
+    But the Kalicki form tells us EXACTLY how
+    much the first falls short of the second!!
+
+    $$
+    2(x_1y_1+\ldots+x_ny_n).
+    $$
+
+    (The amount by which it falls short can
+    be negative.) So we need only inquire as
+    to the sign of
+
+    $$
+    x_1y_1+\ldots+x_ny_n.
+    $$
+
+    If positive, $\theta<90^\circ$. If
+    negative, $\theta>90^\circ$. If zero,
+    $\theta=90^\circ$.
+
+    (In higher dimensions we can lay out the
+    three lengths in the plane and use the
+    angle in that triangle as our definition
+    of $\theta$. That the three lengths always
+    fit together is a fact we're skipping.)
+
+    In our example,
+
+    $$
+    5\cdot 5+5\cdot(-4)+4\cdot(-1)=1.
+    $$
+
+    (No.) (We're on the $<90^\circ$ side,
+    by a hair.)
+
+|> Section
+
+    *The dot product.*
+    The quantity
+
+    |> Boxed
+        $$
+        \vec{x}\cdot\vec{y}=x_1y_1+\ldots+x_ny_n
+        $$
+
+    is called the _dot product_ of $\vec{x}$
+    and $\vec{y}$. Thus, verbally, the Kalicki
+    form is
+
+    _|
+    norm squared of the first vector
+    |> br
+    plus norm squared of the second vector
+    |> br
+    minus twice the dot product
+    |_
+
+    for the square of the distance between
+    the two vectors.
+
+    Also, the angle between two vectors is
+    less than, equal to, or greater than
+    $90^\circ$ according as their dot product
+    is positive, zero, or negative, respectively.
+
+    |> Example
+
+        The dot product of the zero vector
+        $(0,\ldots,0)$ with ANY vector is $0$.
+        So the zero vector is orthogonal to
+        every vector. Including itself.
+
+        (See first paragraph of bootcamp.)

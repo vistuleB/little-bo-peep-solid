@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="288" height="243" viewBox="0 0 288 243" role="img" aria-labelledby="title" aria-describedby="description">
+    <title id="title">A triangle on a cube</title>
+    <desc id="description">The red triangle joins the three neighbors of one vertex of a unit cube. Each side is a diagonal of a square face.</desc>
+    <defs>
+        <path id="TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/>
+    </defs>
+    <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
+        <path d="M 121 155 L 121 31" fill="none" stroke="#92929d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+        <path d="M 121 155 L 44 212" fill="none" stroke="#92929d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+        <path d="M 121 155 L 245 155" fill="none" stroke="#92929d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+        <path d="M 44 88 L 121 31 L 245 31 L 245 155 L 168 212 L 44 212 L 44 88" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 168 88 L 44 88" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 168 88 L 168 212" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 168 88 L 245 31" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 44 88 L 168 212 L 245 31 Z" fill="#ff686827" stroke="#ef1616" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="44" cy="88" r="3" fill="#ef1616"/>
+        <circle cx="168" cy="212" r="3" fill="#ef1616"/>
+        <circle cx="245" cy="31" r="3" fill="#ef1616"/>
+    </g>
+    <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
+        <g inkscape:label="1" fill="#111" stroke="none" transform="translate(101.75 232.66) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="31" xlink:href="#TEX-N-31"></use></g></g></g>
+        <g inkscape:label="1" fill="#111" stroke="none" transform="translate(24.75 155.66) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="31" xlink:href="#TEX-N-31"></use></g></g></g>
+        <g inkscape:label="1" fill="#111" stroke="none" transform="translate(73.75 50.66) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="31" xlink:href="#TEX-N-31"></use></g></g></g>
+    </g>
+</svg>

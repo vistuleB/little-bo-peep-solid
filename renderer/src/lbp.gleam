@@ -35,7 +35,11 @@ fn cli_usage_supplementary() -> String {
   |> string.join("\n")
 }
 
+@external(erlang, "editor_environment", "setup_tools")
+fn setup_tools() -> Nil
+
 pub fn main() {
+  setup_tools()
   io.println("")
 
   let args = argv.load().arguments

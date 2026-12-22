@@ -8,7 +8,9 @@
 **/.vinxi
 
 # dependencies
-node_modules
+**/node_modules
+**/.env*
+.editor-data
 
 # IDEs and editors
 .idea

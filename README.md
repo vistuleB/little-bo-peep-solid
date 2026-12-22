@@ -1,3 +1,12 @@
+# Project layout
+
+- `content/` and `images/` hold the Writerly book and its illustrations.
+- `renderer/` reads those sources and generates routes and components in `reader/src/`.
+- `reader/` contains the SolidStart application, public assets, tests and npm dependencies.
+- `editor/` contains the independent source editor and preview service. See [editor setup](editor/README.md).
+
+Run `npm ci` at the repository root to install the reader, or `npm ci --prefix reader` directly. The root scripts forward reader commands such as `npm run dev` and `npm run build`. The shared `.env` remains at the repository root. Run `npm ci --prefix editor` separately before `npm run editor`.
+
 # Installation
 
 ## 1. [Gleam Install](https://gleam.run/getting-started/installing)
@@ -41,7 +50,7 @@ The `.env` OFFLINE_MODE=true option is for using a local copy of MathJax
 instead of downloading it from the CDN, possibly useful for offline work.
 
 From the repository root, copy the installed MathJax packages and the v4
-font components into `public/`:
+font components into `reader/public/`:
 
 ```sh
 npm run build-local-mathjax
@@ -61,7 +70,7 @@ Beware: A proper test requires both of these actions:
 
 For VSCode usage, install the [Writerly](https://marketplace.visualstudio.com/items?itemName=TabbyNotes.writerly-vscode-extension) extension.
 
-Add key-value pair `aaa=bbb` to some `|> Section` elements in `src/content/ch1.wly` and to some `|> Section` of `src/content/bt1.wly`.
+Add key-value pair `aaa=bbb` to some `|> Section` elements in `content/ch1.wly` and to some `|> Section` of `content/bt1.wly`.
 
 Run `gleam run -- --only ch1 aaa=bbb` in the `renderer/` folder. Then:
 
@@ -72,15 +81,15 @@ Beware: You cannot but `aaa=bbb` at a lower-level element inside of a `|> Sectio
 
 ## 8. Go-to-source tooltips (`--local` mode)
 
-Modify the previous command by running `gleam run -- --only ch1 aaa=bbb --local` in the `renderer` folder.
+`PLACE=LOCAL` enables the reader's desktop integration. Add `--local` to the renderer command to generate tooltips, for example `gleam run -- --only ch1 aaa=bbb --local` in the `renderer` folder. A plain `gleam run` renders the book without tooltips.
 
-Note: Go-to-source tooltips will only work if `code` has been bound to open the default code editor (e.g., VSCode) in the terminal.
+Click a source tooltip to open the corresponding file, line and column in Sublime Text. On macOS the local server uses the launcher in `/Applications/Sublime Text.app`. On other platforms, put `subl` on the server's `PATH`. Image tooltips still use the system default application.
 
 Note: Go-to-source tooltips produce voluminous output, so it's always recommended to combine that option with some `--only` restriction. 
 
 ## 9. Editing the root `__parent.wly` file
 
-`src/content/__parent.wly` offers another means of controlling which chapters are included, which exercises are included in which chapter, and the ordering of exercises within a chapter. This file is also a good place to test VSCode's "Go To Definition" command on '`>>`' handle references.
+`content/__parent.wly` offers another means of controlling which chapters are included, which exercises are included in which chapter, and the ordering of exercises within a chapter. This file is also a good place to test VSCode's "Go To Definition" command on '`>>`' handle references.
 
 ## 10. VSCode `tasks.json` file
 
@@ -122,7 +131,7 @@ as the root folder of a VSCode workspace ("File -> Save Workspace as..."):
 }
 ```
 
-Note that `content=selection` is included in the `--only` arguments so that various "control nodes" of `src/content/__parent.wly` are not filtered out, but selected instead. On the other hand `work=ing` is to select the current "transient zone of interest" for the author or the developer.
+Note that `content=selection` is included in the `--only` arguments so that various "control nodes" of `content/__parent.wly` are not filtered out, but selected instead. On the other hand `work=ing` is to select the current "transient zone of interest" for the author or the developer.
 ## Editing server
 
-See [editor-server/README.md](editor-server/README.md) for the mobile source editor, Git sync and preview builds.
+See [editor/README.md](editor/README.md) for the mobile source editor, Git sync and preview builds.

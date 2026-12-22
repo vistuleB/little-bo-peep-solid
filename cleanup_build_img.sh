@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Define paths
-DIR="./public/build-img"
+DIR="./reader/public/build-img"
 FILE="image-map.json"
 
 echo "Starting cleanup..."

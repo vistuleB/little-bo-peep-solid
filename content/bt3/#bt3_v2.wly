@@ -1,0 +1,459 @@
+|> Section
+    handle=_bt3_start_
+    *Right triangles vs orthogonal triangles.*
+    There will be a running joke in this 
+    !! |> del
+    !!     chapter
+    bootcamp about drawing a hair-splitting 
+    distinction between a pair of
+    !! We will distinguish between
+    
+    __right-angled__
+    
+    segments and a pair of
+    
+    __orthogonal__
+    
+    segments. Right-angled segments are what 
+    you'd expect, with two segments of length $> 0$
+    meeting at a point, at a right angle:
+    
+    |> Image
+        
+    Orthogonal segments are all that, plus the case
+    where one of the segments has length $0$:
+    
+    |> Image
+        
+    (These last ones are NOT right-angled however-there
+    is no “angle”, much less a $90^\circ$ angle!)
+    
+    Inheriting from these definitions, a
+    
+    __right triangle__
+    
+    is a triangle 
+    with a pair of sides that constitute right-angled segments,
+    and an
+    
+    __orthogonal triangle__
+    
+    is a triangle with 
+    a pair of sides that constitute orthogonal segments.
+    The mental picture to keep in mind is that set of all
+    orthgonal triangles contains the set of all right triangles, but not vice-versa:
+    !! Keep in mind that the orthogonal triangles contain
+    !! all of the right triangles, but not vice-versa:
+    
+    |> Image
+        
+|> Section
+    *The “squishing” view.*
+    You can think of the set of all orthogonal triangles
+    as being the “completion under squishing” of the set of
+    all right triangles.  
+    
+    |> Image
+        
+    Namely, not everything that is a “limit” of right triangles
+    is itself a right triangle.
+    However, that limit is an orthogonal triangle!
+    
+    (Also, a similar “limit” of orthogonal triangles will
+    itself always be an orthogonal triangle. You cannot escape
+    the set of orthogonal triangles by squishing.)
+    !! your triangles.)
+    !! The set is _closed under geometric limits_.)
+    
+|> Section
+    *Healthiness of right vs. orthogonal triangles.*
+    It bears admitting that right triangles are “healthy”
+    or “generic” in the sense that:
+    
+    |> List
+        
+        All $3$ sides have nonzero length.
+        
+        All $3$ angles exist, and are nonzero.
+        
+    By contrast, an orthogonal triangle might suffer from
+    one of these injuries:
+    
+    |> List
+        
+        One side has length $0$, two angles are undefined,
+        and the third angle is $0$.
+        
+        All $3$ sides have length $0$, and all three angles
+        are undefined.
+        
+    (An angle requires flanking segments of nonzero
+    length, in order to be well-defined. Otherwise it
+    could be anything.)
+    
+|> Section
+    *“Acute” angles of right triangles.*
+    The two non-right angles of a right triangle
+    are referred to as the
+    
+    __[two] acute angles__
+    
+    of the triangle. They are so named because “acute”
+    more generally means “less than $90^\circ$”, and
+    these angles are, indeed, $<90^\circ$.
+    
+|> Section
+    *Complementarity of the acute angles.*
+    Because the three angles of a triangle, when they
+    are well-defined, sum to $180^\circ$, the two
+    acute angles of a right triangle sum to $90^\circ$.
+    
+    Two angles that sum to $90^\circ$ are said to be
+    
+    __complementary__
+    
+    and, therefore, the acute angles of a right triangle
+    are complementary!
+    
+    (We also speak of the
+    
+    __complementarity__ 
+    
+    of the acute angles.)
+    
+    |> Example
+        handle=_theta_triangle_
+
+        !! If one non-right angle of a right triangle is $\theta$,
+        !! the other non-right angle is $90^\circ - \theta$, by complementarity:
+        If one of the acute angles of a right triangle
+        is $\theta$, the other is $90^\circ - \theta$,
+        by complementarity:
+        !! If an acute angle (i.e., non-right angle) of a
+        !! right triangle is $\theta$,
+        !! the other one is $90^\circ - \theta$, by complementarity:
+
+    |> Example
+
+        If we drop a height from the right angle 
+        of the triangle of Example >>_theta_triangle_
+        to the opposite side, one more copy of 
+        “$\theta$” and one more copy of “$90^\circ - \theta$”
+        emerge in the drawing, by complementarity inside 
+        the two sub-right-triangles:
+
+        |> Pause
+
+        (In particular, the two sub-triangles are
+        similar to the original triangle, just at a
+        smaller scale: but this, we already know from
+        the fact that the height lands at $90^\circ$,
+        at which point two equal angles—and therefore,
+        the third—are locked into place.)
+
+|> Section
+
+    *“Hypotenuse” and “legs”.*
+    The side opposite the right angle of a
+    right triangle is called the _hypotenuse_.
+    It is the longest one. We refer to the
+    two other sides as _legs_:
+    
+    |> Image
+
+    !! Or, we will immediately confess: 
+    
+|> Section
+    
+    *“Hypotenuse” and “legs” of an orthogonal triangle.*
+    In an orthogonal triangle, the “hypotenuse”
+    and “legs” are not so much _sides_ as they are
+    _lengths_—or they are sides, but they are _shared_:
+    
+    |> Image
+        
+    In any case, the hypotenuse still has length
+    
+    __greater than or equal to__
+    
+    the other two sides (as opposed to “greater-than-and-not-equal-to”,
+    for a right triangle), and each still has length
+    
+    __less than or equal to__
+    
+    at least one of the two other sides of the triangle.
+    (That side being namely the hypotenuse.)
+
+|> Section
+    *The Pythagorean Theorem.* Label the two legs of a 
+    right triangle as $a$ and $b$, the 
+    hypotenuse as $c$:
+
+    |> Pause
+
+    Obviously, at the back of our minds, we
+    sense that $c$ is uniquely determined (no
+    choice!) once $a$ and $b$ are determined.
+    But what is the formula? (Or is there any
+    “nice” formula at all? Maybe there isn't.)
+
+    The key insight is contained in this diagram:
+
+    |> Pause
+
+    The reason this diagram is a key insight is
+    that $c^2$, the area of this square...
+
+    |> Pause
+
+    ...is determined by these two other areas,
+    given here...
+
+    |> Pause
+
+    ...that are determined by $a$ and $b$:
+    !! “$a$, $b$-stuff”: 
+    the area of the  
+    full square on the left, call it $\A_1$, is $(a+b)^2$...
+
+    |> Pause
+
+    ...while the area of the four triangles on
+    the right, that we may collectively call $\A_2$,
+    is $4\cdot{1\over 2}ab$...
+
+    |> Pause
+
+    ...so altogether,
+
+    $$
+    c^2 = \A_1 - \A_2 = (a+b)^2 - 4\cdot{1\over 2}ab
+    $$
+
+    or 
+
+    $$
+    c = \sqrt{(a+b)^2 - 4\cdot{1\over 2}ab}
+    $$
+
+    by taking a square root! Though, in reality,
+
+    $$
+    - 4\cdot{1\over 2}ab = -2ab
+    $$
+
+    and
+
+    $$
+    (a+b)^2 = a^2 + b^2 + 2ab
+    $$
+
+    leading to the amazingly simple...
+
+    |> Boxed
+        $$
+        c = \sqrt{a^2 + b^2}
+        $$
+
+    ...or..
+
+    |> Boxed
+        $$
+        \,\,c^2 = a^2 + b^2\,\,\up{1.1}\dn{0.3}
+        $$
+
+    ...after squaring again!!! The latter equation
+    is known as the _Pythagorean theorem_.
+
+    |> Pause
+
+    _Note on dimensions._
+    Note that in
+
+    $$
+    \te{“}c^2 = a^2 + b^2\te{”}
+    $$
+
+    we equate a length squared with a sum of lengths
+    squared—apples to apples, as should be—whereas in
+
+    $$
+    \te{“}c = \sqrt{a^2 + b^2}\te{”}
+    $$
+
+    we equate a length to a square root of sums of
+    lengths squared, which is also “apples to apples”.
+    (The square root of an apple squared is an apple.)
+    
+    !! |> Pause
+    !! _Note on orthogonal triangles._
+    
+    |> Example
+
+        The hypotenuse of a right triangle with two
+        legs of length $1$ is $\sqrt{2}$:
+
+    |> Example
+
+        The hypotenuse of a right triangle with a
+        leg of length $1$ and a leg of length $2$
+        is $\sqrt{1^2 + 2^2} = \sqrt{5}$:
+        
+|> Section
+    *The Pythagorean Theorem for Orthogonal
+    Triangles.*
+    We can check that the Pythagorean Theorem holds for
+    all orthogonal triangles, including 
+    specifically the two exotic ones.
+    (The non-exotic orthogonal triangles are just right
+    triangles.)
+    
+    One way to structure the argument is to think of what
+    happens by continuity as we squish
+    right triangles to produce orthogonal triangles:
+    
+    |> Image
+        
+    ...because $c^2 = a^2 + b^2$ at each stage, and because
+    the quantities $a$, $b$, $c$ evolve continuously with
+    spatial deformation, the equation stills holds as we
+    “snap” onto the orthogonal triangle. So the Pythagorean
+    Theorem _does_ hold for orthogonal triangles.
+
+    Another way to structure the argument is to
+    just observe that
+    
+    $$
+    0^2 = 0^2 + 0^2
+    $$
+    
+    for the case of a point triangle with all sides $0$,
+    and to observe that
+    
+    $$
+    c^2 = 0^2 + b^2
+    $$
+    
+    for the case of a triangle in which $c = b$, $a = 0$.
+    (Of which the point triangle is in fact a special
+    case.) So we don't need the fancy continuity argument.
+    (But it's interesting.)
+    
+    |> Example
+        
+        The equation
+        
+        $$
+        c^2 = a^2 + b^2
+        $$
+        
+        does not hold for the following triangle:
+        
+        |> Image
+        
+        ...but this triangle is NOT an orthogonal triangle:
+        none of its three sides meet orthogonally:
+        
+        |> Image
+            
+        (Remember that two segments meet orthogonally if
+        at least one of them has length $0$, or both are
+        nonzero and meet at a right angle.)
+            
+    !! |> Example
+    !!     What is an orthogonal triangle is 
+
+|> Section
+    *Converse of the Pythagorean Theorem.*
+    Consider a generic triangle, 
+    with side lengths $a$, $b$ and $c$:
+    !! whose vertices $\tA\tB\tC$
+    !! and sides $abc$ are labeled in the traditional fashion,
+    !! with $a$ opposing $\tA$, etc:
+    |> Image
+    Traditionally, the Pythagorean Theorem is phrased as
+    one-way implication, which is: 
+    
+    !! _|if the segments $a$ and $b$ are orthogonal,
+    !! _|if sides $a$ and $b$ are orthogonal,
+    _|if the sides of length $a$ and $b$ are orthogonal,
+    |> br
+    then $c^2 = a^2 + b^2$|_
+    
+    But in truth the reverse implication also
+    holds, namely we also have...
+
+    _|
+    if $c^2 = a^2 + b^2$,
+    |> br
+    !! then the segments $a$ and $b$ are orthogonal|_
+    then the sides of length $a$ and $b$ are orthogonal|_
+    
+    ...which is the so-called _converse_ of the Pythagorean
+    Theorem. The original and the converse can be bundled
+    together in an “if and only if” statement:
+
+    _|
+    $c^2 = a^2 + b^2$ if and only if
+    |> br
+    !! the segments $a$ and $b$ are orthogonal
+    the sides of length $a$ and $b$ are orthogonal
+    |_
+    
+    !! or 
+    
+    !! _|
+    !! the segments $a$ and $b$ are orthogonal
+    !! |> br
+    !! if and only if $c^2 = a^2 + b^2$
+    !! |_
+    
+    !! because “if and only if” is a symmetric
+    !! relationship.
+    !! ...now joined together as equivalent conditions for
+    !! all eternity!
+    This “binds” the two ends of the Pythagorean Theorem
+    together for all eternity.
+    
+    In truth, though, we can even say a little
+    more, by the following Tripartite Theorem™:
+    !! which is that $c^2 > a^2 + b^2$ if and
+    !! only $a$ and $b$ [are nonzero and] form an
+    !! angle greater than $90^\circ$, whereas
+    !! $c^2 < a^2 + b^2$ if and only if $a$ and $b$
+    !! [again: are nonzero and] form an angle less than
+    !! $90^\circ$. The FULL statement is:
+    
+    !! |> List
+    !!     marker=decimal
+    
+    !!     $c^2 > a^2 + b^2$ if and only if the angle between
+    !!     $a$ and $b$ is greater than $90^\circ$    
+
+    !!     $c^2 = a^2 + b^2$ if and only if 
+    !!     the angle between
+    !!     $a$ and $b$ equals $90^\circ$, or one of
+    !!     $a$ and $b$ is $0$
+
+    !!     $c^2 < a^2 + b^2$ if and only if the angle between
+    !!     $a$ and $b$ is less than $90^\circ$    
+
+    _|
+    $c^2 > a^2 + b^2$ if and only if the angle between
+    $a$ and $b$ is greater than $90^\circ$    
+    |_
+
+    _|
+    $c^2 = a^2 + b^2$ if and only if 
+    $a$ and $b$ are orthogonal
+    !! the angle between
+    !! $a$ and $b$ equals $90^\circ$, or one of
+    !! $a$ and $b$ is $0$
+    |_
+
+    _|
+    $c^2 < a^2 + b^2$ if and only if the angle between
+    $a$ and $b$ is less than $90^\circ$    
+    |_
+        
+    Hello world.
