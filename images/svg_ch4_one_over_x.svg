@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="svg120997" width="500" height="500" preserveAspectRatio="none" version="1.1" viewBox="-10 -49.925 500 500"><style id="style120915" type="text/css">.axes,.hairlines{stroke:#000;stroke-width:.9}.hairlines{stroke:#999}.axes-arrows{stroke-width:1.1;stroke:#000;fill:none;stroke-linecap:round;stroke-linejoin:round}.axes-labels{stroke:none;fill:#000}.graph{stroke:red;stroke-width:1.7;fill:none}</style><defs id="defs120924"><path id="STIXWEBNORMALI-1D465" stroke-width="1" d="m305 288 45 69c26 40 61 84 111 84 32 0 49-12 49-33 0-19-13-42-39-42-22 0-27 9-44 9-30 0-41-16-55-38l-55-85c30-62 53-197 98-197 16 0 40 14 61 57l14-10C478 87 433-9 375-9c-41 0-60 41-73 77l-40 113-63-98C167 34 138-9 82-9 46-9 30 16 30 38c0 16 13 37 38 37 26 0 22-20 47-20 12 0 38 10 70 59l65 101-33 92c-17 48-43 89-98 89-13 0-28-2-38-6l-3 18 132 33c44-24 63-65 75-98z"/><path id="STIXWEBMAIN-31" stroke-width="1" d="M394 0H118v15c74 4 95 25 95 80v449c0 34-9 49-30 49-10 0-27-5-45-12l-27-10v14l179 91 9-3V76c0-43 20-61 95-61z"/><path id="STIXWEBMAIN-2F" stroke-width="1" d="M287 676 59-14H-9l229 690z"/><path id="STIXWEBMAIN-2212" stroke-width="1" d="M621 220H64v66h557z"/><clipPath id="trbl_clip_0_497_497_0"><path id="path120917" d="M0 0h497v497H0Z"/></clipPath></defs><g id="axes"><path id="path120926" d="M11.82 217.994h454.73" class="axes"/><path id="path120928" d="M233.695 439.869v-454.73" class="axes"/></g><g id="axes arrows"><path id="path120931" d="M462.707 212.87c0 2.05 2.882 5.124 3.842 5.124-.96 0-3.842 3.074-3.842 5.124" class="axes-arrows"/><path id="path120933" d="M228.571-11.018c2.05 0 5.124-2.882 5.124-3.842 0 .96 3.074 3.842 5.124 3.842" class="axes-arrows"/></g><g id="axes labels"><g id="g120938" class="axes-labels" transform="matrix(.017 0 0 -.017 478.26 221.654)"><use xlink:href="#STIXWEBNORMALI-1D465" id="use120936" x="0" y="0"/></g><g id="g120946" class="axes-labels" transform="matrix(.017 0 0 -.017 222.394 -28.036)"><use xlink:href="#STIXWEBMAIN-31" id="use120940" x="0" y="0"/><use xlink:href="#STIXWEBMAIN-2F" id="use120942" x="500" y="0"/><use xlink:href="#STIXWEBNORMALI-1D465" id="use120944" x="779" y="0"/></g></g><g id="notches" class="axes"><path id="path120949" d="M202.445 223.118V212.87" style="stroke-width:.803571"/><path id="path120951" d="M264.945 212.87v10.248" style="stroke-width:.803571"/><path id="path120953" d="M228.571 249.244h10.248" style="stroke-width:.803571"/><path id="path120955" d="M238.819 186.744H228.57" style="stroke-width:.803571"/></g><g id="hairlines (attached to notches)"><path id="path120958" d="M264.945 209.21v-22.466" class="hairlines"/><path id="path120960" d="M202.445 226.777v22.467" class="hairlines"/><path id="path120962" d="M242.479 186.744h22.466" class="hairlines"/><path id="path120964" d="M224.912 249.244h-22.467" class="hairlines"/></g><g id="graphs"><g id="g120969" clip-path="url(#trbl_clip_0_497_497_0)" transform="matrix(.89286 0 0 .89286 11.82 -3.881)"><path id="path120967" d="M-31.5 252.875c35 .547 70 1.225 105 2.625 11.667.467 23.333 1.02 35 1.75 11.667.73 23.333 1.62 35 2.917 11.667 1.296 23.333 2.916 35 5.833 5.833 1.458 11.667 3.24 17.5 5.833s11.667 5.834 17.5 11.667c3.889 3.889 7.778 8.75 11.667 17.5 1.944 4.375 3.889 9.723 5.833 17.5 1.167 4.667 2.333 10.208 3.5 17.5 1.167 7.292 2.333 16.204 3.5 29.167 1.167 12.963 2.333 29.166 3.5 58.333.875 21.875 1.75 49 2.625 105" class="graph"/></g><g id="g120973" clip-path="url(#trbl_clip_0_497_497_0)" transform="matrix(.89286 0 0 .89286 11.82 -3.881)"><path id="path120971" d="M252.875-31.5c.875 56 1.75 83.125 2.625 105 1.167 29.167 2.333 45.37 3.5 58.333 1.167 12.963 2.333 21.875 3.5 29.167 1.167 7.292 2.333 12.833 3.5 17.5 1.944 7.777 3.889 13.125 5.833 17.5 3.89 8.75 7.778 13.611 11.667 17.5 5.833 5.833 11.667 9.074 17.5 11.667 5.833 2.592 11.667 4.375 17.5 5.833 11.667 2.917 23.333 4.537 35 5.833 11.667 1.297 23.333 2.188 35 2.917 11.667.73 23.333 1.283 35 1.75 35 1.4 70 2.078 105 2.625" class="graph"/></g></g><g id="notch labels" style="stroke:none;fill:#000"><g id="g120980" style="stroke-width:1.11111" transform="matrix(.0153 0 0 -.0153 193.334 207.546)"><use xlink:href="#STIXWEBMAIN-2212" id="use120976" x="0" y="0" style="stroke-width:1.11111"/><use xlink:href="#STIXWEBMAIN-31" id="use120978" x="685" y="0" style="stroke-width:1.11111"/></g><g id="g120984" style="stroke-width:1.11111" transform="matrix(.0153 0 0 -.0153 261.122 237.992)"><use xlink:href="#STIXWEBMAIN-31" id="use120982" x="0" y="0" style="stroke-width:1.11111"/></g><g id="g120990" style="stroke-width:1.11111" transform="matrix(.0153 0 0 -.0153 242.718 254.412)"><use xlink:href="#STIXWEBMAIN-2212" id="use120986" x="0" y="0" style="stroke-width:1.11111"/><use xlink:href="#STIXWEBMAIN-31" id="use120988" x="685" y="0" style="stroke-width:1.11111"/></g><g id="g120994" style="stroke-width:1.11111" transform="matrix(.0153 0 0 -.0153 217.57 191.91)"><use xlink:href="#STIXWEBMAIN-31" id="use120992" x="0" y="0" style="stroke-width:1.11111"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" height="500" viewBox="0 0 500 500" preserveAspectRatio="none" role="img">
+    <title>The reciprocal function</title>
+    <desc>
+        Two branches of y = 1/x lie in the first and third quadrants. Each approaches both axes without reaching them.
+    </desc>
+    <defs>
+        <path id="STIXWEBNORMALI-1D465" stroke-width="1" d="m305 288 45 69c26 40 61 84 111 84 32 0 49-12 49-33 0-19-13-42-39-42-22 0-27 9-44 9-30 0-41-16-55-38l-55-85c30-62 53-197 98-197 16 0 40 14 61 57l14-10C478 87 433-9 375-9c-41 0-60 41-73 77l-40 113-63-98C167 34 138-9 82-9 46-9 30 16 30 38c0 16 13 37 38 37 26 0 22-20 47-20 12 0 38 10 70 59l65 101-33 92c-17 48-43 89-98 89-13 0-28-2-38-6l-3 18 132 33c44-24 63-65 75-98z"/>
+        <path id="STIXWEBMAIN-31" stroke-width="1" d="M394 0H118v15c74 4 95 25 95 80v449c0 34-9 49-30 49-10 0-27-5-45-12l-27-10v14l179 91 9-3V76c0-43 20-61 95-61z"/>
+        <path id="STIXWEBMAIN-2F" stroke-width="1" d="M287 676 59-14H-9l229 690z"/>
+        <clipPath id="clip-1">
+            <path d="M21.82 46.044H465.571V489.795H21.82Z"/>
+        </clipPath>
+        <path id="STIXWEBMAIN-2212" stroke-width="1" d="M621 220H64v66h557z"/>
+    </defs>
+    <g id="axes" inkscape:label="Axes" inkscape:groupmode="layer">
+        <path d="M21.82 267.919H476.55" stroke="black" stroke-width="0.9"/>
+        <path d="M243.695 489.794V35.064" stroke="black" stroke-width="0.9"/>
+        <path d="M472.707 262.795C472.707 264.845 475.589 267.919 476.549 267.919C475.589 267.919 472.707 270.993 472.707 273.043" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M238.571 38.907C240.621 38.907 243.695 36.025 243.695 35.065C243.695 36.025 246.769 38.907 248.819 38.907" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="formula" inkscape:label="Formula" inkscape:groupmode="layer">
+        <use xlink:href="#STIXWEBNORMALI-1D465" transform="matrix(0.017 0 0 -0.017 488.2600098 271.5790062)"/>
+        <use xlink:href="#STIXWEBMAIN-31" transform="matrix(0.017 0 0 -0.017 232.3939972 21.8889999)"/>
+        <use xlink:href="#STIXWEBMAIN-2F" transform="matrix(0.017 0 0 -0.017 240.8939977 21.8889999)"/>
+        <use xlink:href="#STIXWEBNORMALI-1D465" transform="matrix(0.017 0 0 -0.017 245.6369979 21.8889999)"/>
+    </g>
+    <g id="ticks" inkscape:label="Ticks" inkscape:groupmode="layer">
+        <path d="M212.445 273.043V262.795" stroke="black" stroke-width="0.804"/>
+        <path d="M274.945 262.795V273.043" stroke="black" stroke-width="0.804"/>
+        <path d="M238.571 299.169H248.819" stroke="black" stroke-width="0.804"/>
+        <path d="M248.819 236.669H238.57" stroke="black" stroke-width="0.804"/>
+        <path d="M274.945 259.135V236.669" stroke="#999999" stroke-width="0.9"/>
+        <path d="M212.445 276.702V299.169" stroke="#999999" stroke-width="0.9"/>
+        <path d="M252.479 236.669H274.945" stroke="#999999" stroke-width="0.9"/>
+        <path d="M234.912 299.169H212.445" stroke="#999999" stroke-width="0.9"/>
+    </g>
+    <g id="branches" inkscape:label="Branches" inkscape:groupmode="layer">
+        <g clip-path="url(#clip-1)">
+            <path d="M-6.305 271.826C24.945 272.314 56.195 272.92 87.445 274.17C97.862 274.587 108.278 275.08 118.695 275.732C129.112 276.384 139.528 277.179 149.945 278.337C160.362 279.494 170.779 280.94 181.196 283.545C186.404 284.847 191.613 286.438 196.821 288.753S207.238 293.962 212.446 299.17C215.918 302.642 219.39 306.982 222.863 314.795C224.598 318.701 226.335 323.476 228.071 330.42C229.113 334.587 230.154 339.534 231.196 346.045C232.238 352.556 233.279 360.513 234.321 372.087C235.363 383.661 236.404 398.128 237.446 424.17C238.227 443.702 239.008 467.92 239.789 517.921" fill="none" stroke="red" stroke-width="1.518"/>
+        </g>
+        <g clip-path="url(#clip-1)">
+            <path d="M247.602 17.919C248.383 67.919 249.164 92.138 249.946 111.669C250.988 137.711 252.029 152.178 253.071 163.752C254.113 175.327 255.154 183.284 256.196 189.794C257.238 196.305 258.279 201.253 259.321 205.42C261.056 212.363 262.793 217.138 264.529 221.045C268.002 228.857 271.473 233.197 274.946 236.67C280.154 241.878 285.363 244.771 290.571 247.087C295.779 249.401 300.988 250.993 306.196 252.295C316.613 254.899 327.029 256.346 337.446 257.503C347.863 258.661 358.279 259.456 368.696 260.107C379.113 260.759 389.529 261.253 399.946 261.67C431.196 262.92 462.446 263.525 493.697 264.013" fill="none" stroke="red" stroke-width="1.518"/>
+        </g>
+    </g>
+    <g id="scale" inkscape:label="Scale" inkscape:groupmode="layer">
+        <use xlink:href="#STIXWEBMAIN-2212" transform="matrix(0.0153 0 0 -0.0153 203.3339996 257.4710045)"/>
+        <use xlink:href="#STIXWEBMAIN-31" transform="matrix(0.0153 0 0 -0.0153 213.8145003 257.4710045)"/>
+        <use xlink:href="#STIXWEBMAIN-31" transform="matrix(0.0153 0 0 -0.0153 271.1220093 287.9170036)"/>
+        <use xlink:href="#STIXWEBMAIN-2212" transform="matrix(0.0153 0 0 -0.0153 252.7180023 304.3370018)"/>
+        <use xlink:href="#STIXWEBMAIN-31" transform="matrix(0.0153 0 0 -0.0153 263.198503 304.3370018)"/>
+        <use xlink:href="#STIXWEBMAIN-31" transform="matrix(0.0153 0 0 -0.0153 227.5700073 241.8350029)"/>
+    </g>
+</svg>
