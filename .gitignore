@@ -6,6 +6,7 @@ dist
 .vinxi
 .vscode
 *.code-workspace
+*.sublime-workspace
 
 # Editor
 .zed/**
@@ -18,6 +19,8 @@ renderer/.last-command
 
 # dependencies
 /node_modules
+/editor/node_modules/
+/reader/node_modules/
 
 # IDEs and editors
 /.idea
@@ -46,6 +49,8 @@ api
 # Ignore MATHJAX local build files
 public/mathjax3
 public/mathjax4
+/reader/public/mathjax3/
+/reader/public/mathjax4/
 
 # Local editing-server clone and build snapshots
 .editor-data/
