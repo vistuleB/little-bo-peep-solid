@@ -143,8 +143,8 @@ export class Builds {
           "Building from scratch: clearing this branch’s workspace and caches.\n",
         );
         if (this.live)
-          await this.live.exclusive(() =>
-            this.live.preserveDependencies(job.branch, dir),
+          await this.live.exclusive(async () =>
+            this.live.preserveDependencies(job.branch, await readerRoot(dir)),
           );
         await ws.exclusive(async () => {
           if (await exists(path.join(dir, ".git")))
@@ -203,6 +203,7 @@ export class Builds {
           throw new Error("Invalid build source path.");
         await fs.writeFile(target, content);
       }
+      const reader = await readerRoot(dir);
       const options = {
         signal,
         env: {
@@ -212,7 +213,7 @@ export class Builds {
             ? path.join(ws.root, "build-cache", "images", idFor(job.branch))
             : path.join(ws.root, "build-cache", "images"),
           PATH:
-            path.join(dir, "node_modules/.bin") +
+            path.join(reader, "node_modules/.bin") +
             path.delimiter +
             process.env.PATH,
         },
@@ -223,13 +224,13 @@ export class Builds {
       await fs.mkdir(cacheDir, { recursive: true });
       const stamp = path.join(cacheDir, idFor(job.branch) + ".json");
       const npmKey = await fingerprint(
-        dir,
+        reader,
         ["package.json", "package-lock.json", ".npmrc"],
         [
           process.version,
           process.platform,
           process.arch,
-          await this.execute("npm", ["--version"], dir, options),
+          await this.execute("npm", ["--version"], reader, options),
         ],
       );
       let cached = {};
@@ -240,14 +241,14 @@ export class Builds {
       }
       if (
         cached.npm !== npmKey ||
-        !(await exists(path.join(dir, "node_modules")))
+        !(await exists(path.join(reader, "node_modules")))
       ) {
         if (this.live) await this.live.exclusive(() => this.live.stop());
         await fs.rm(stamp, { force: true });
         await this.execute(
           "npm",
           ["ci", "--no-audit", "--no-fund"],
-          dir,
+          reader,
           options,
         );
         await fs.writeFile(stamp, JSON.stringify({ npm: npmKey }));
@@ -295,7 +296,7 @@ export class Builds {
         // Publication is short and non-cancellable; rendering above remains cancellable.
         job.status = "publishing";
         job.manifest = await this.live.publish(
-          dir,
+          reader,
           manifest,
           npmKey,
           log,
@@ -308,7 +309,7 @@ export class Builds {
         job.status = "ready";
         return;
       }
-      await this.execute("npm", ["run", "build"], dir, options);
+      await this.execute("npm", ["run", "build"], reader, options);
       check();
       const manifest = {
         ...(await sourceManifest(dir, job)),
@@ -316,7 +317,7 @@ export class Builds {
       };
       const publicDir = path.join(ws.root, "previews", job.id);
       await fs.mkdir(path.dirname(publicDir), { recursive: true });
-      await fs.cp(path.join(dir, ".output", "public"), publicDir, {
+      await fs.cp(path.join(reader, ".output", "public"), publicDir, {
         recursive: true,
       });
       await fs.writeFile(
@@ -360,7 +361,15 @@ export class Builds {
   }
 }
 
-export async function sourceManifest(dir, job) {
+// Old revisions still build the reader at the repository root.
+async function readerRoot(root) {
+  const reader = path.join(root, "reader");
+  return (await exists(path.join(reader, "package.json"))) ? reader : root;
+}
+
+export async function sourceManifest(root, job) {
+  const dir = await readerRoot(root);
+  const content = dir === root ? "src/content/" : "content/";
   const routes = path.join(dir, "src/routes");
   const pages = [];
   const candidates = [
@@ -392,7 +401,7 @@ export async function sourceManifest(dir, job) {
       const line = /\bline=(?:"(\d+)"|\{(\d+)\})/.exec(match[1]);
       if (name && line && name.endsWith(".wly"))
         sources.push({
-          file: "src/content/" + name.replace(/^\.\//, ""),
+          file: content + name.replace(/^\.\//, ""),
           line: Number(line[1] || line[2]),
         });
     }
@@ -444,6 +453,7 @@ async function fingerprint(dir, files, extra) {
 }
 
 function generatedOutput(file) {
+  file = file.replace(/^reader\//, "");
   return (
     file === "image-map.json" ||
     file === "src/routes/index.tsx" ||

@@ -373,7 +373,7 @@ export class Workspace {
   }
   async files(name) {
     const { dir } = await this.open(name);
-    return (await this.git(["ls-files", "-z", "--", "src/content"], dir))
+    return (await this.git(["ls-files", "-z", "--", "content", "src/content"], dir))
       .split("\0")
       .filter((f) => f.endsWith(".wly"))
       .sort();

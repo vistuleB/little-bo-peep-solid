@@ -7,7 +7,17 @@ import { Workspace, run, idFor } from "../workspace.mjs";
 import { running, sourceKey, needsBuild } from "../ui/preview-state.mjs";
 import { Builds } from "../builds.mjs";
 
-test("branch build workspace retains caches, resets sources, and publishes immutable previews", async (t) => {
+for (const nested of [false, true]) {
+  test(
+    `branch build workspace retains caches, resets sources, and publishes immutable previews (${nested ? "reader/" : "root"})`,
+    (t) => checkBuildLayout(t, nested),
+  );
+}
+
+async function checkBuildLayout(t, nested) {
+  const reader = nested ? "reader/" : "";
+  const content = nested ? "content" : "src/content";
+  const file = content + "/ch1.wly";
   const root = await fs.mkdtemp(path.join(os.tmpdir(), "editor-build-test-"));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   const repo = path.join(root, "origin");
@@ -16,12 +26,16 @@ test("branch build workspace retains caches, resets sources, and publishes immut
   await git(["init", "-b", "develop"]);
   await git(["config", "user.name", "Test"]);
   await git(["config", "user.email", "test@example.invalid"]);
-  await fs.mkdir(path.join(repo, "src/content"), { recursive: true });
-  await fs.writeFile(path.join(repo, "src/content/ch1.wly"), "first");
-  await fs.writeFile(path.join(repo, "package-lock.json"), "one");
-  await fs.mkdir(path.join(repo, "src/routes/article"), { recursive: true });
+  await fs.mkdir(path.join(repo, content), { recursive: true });
+  await fs.writeFile(path.join(repo, file), "first");
+  if (nested) {
+    await fs.mkdir(path.join(repo, reader));
+    await fs.writeFile(path.join(repo, reader, "package.json"), "{}");
+  }
+  await fs.writeFile(path.join(repo, reader + "package-lock.json"), "one");
+  await fs.mkdir(path.join(repo, reader, "src/routes/article"), { recursive: true });
   await fs.writeFile(
-    path.join(repo, "src/routes/article/unused.tsx"),
+    path.join(repo, reader, "src/routes/article/unused.tsx"),
     "committed unused route",
   );
   await git(["add", "."]);
@@ -29,6 +43,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
   const ws = new Workspace(path.join(root, "server"), repo);
   await ws.init();
   const record = await ws.open("develop");
+  assert.deepEqual(await ws.files("develop"), [file]);
   let installs = 0,
     renders = 0,
     fail = false,
@@ -58,7 +73,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
         );
       await fs.mkdir(cache, { recursive: true });
       await fs.writeFile(path.join(cache, "renderer-owned"), "opaque");
-      const dir = path.dirname(cwd);
+      const dir = path.join(path.dirname(cwd), reader);
       if (renders > 1 && installs < 3)
         assert.equal(
           await fs.readFile(path.join(cwd, "build/cache"), "utf8"),
@@ -93,7 +108,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     } else {
       await fs.mkdir(path.join(cwd, ".output/public"), { recursive: true });
       await fs.copyFile(
-        path.join(cwd, "src/content/ch1.wly"),
+        path.join(cwd, nested ? ".." : ".", file),
         path.join(cwd, ".output/public/index.html"),
       );
     }
@@ -108,9 +123,10 @@ test("branch build workspace retains caches, resets sources, and publishes immut
   builder.releaseId = "test-release";
   const first = await build(builder);
   assert.equal(first.status, "ready", first.log);
-  const source = await ws.source("develop", "src/content/ch1.wly");
+  assert.equal(first.manifest.pages[0].sources[0].file, file);
+  const source = await ws.source("develop", file);
   await ws.commit("develop", source.revision, [
-    { file: "src/content/ch1.wly", content: "second" },
+    { file, content: "second" },
   ]);
   // A service restart also reuses the on-disk cache.
   assert.equal(first.manifest.editorRelease, "test-release");
@@ -133,8 +149,8 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     "second",
   );
 
-  const latest = await ws.source("develop", "src/content/ch1.wly");
-  const changes = [{ file: "src/content/ch1.wly", content: "browser draft" }];
+  const latest = await ws.source("develop", file);
+  const changes = [{ file, content: "browser draft" }];
   const draft = await builder.start("develop", "gleam run", {
     revision: latest.revision,
     changes,
@@ -149,7 +165,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     "browser draft",
   );
   assert.equal(
-    (await ws.source("develop", "src/content/ch1.wly")).content,
+    (await ws.source("develop", file)).content,
     "second",
   );
   assert.equal(await ws.git(["status", "--porcelain"], record.dir), "");
@@ -208,21 +224,21 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     builder.start("develop", "gleam run", { revision: "stale", changes }),
     /Branch changed/,
   );
-  await fs.writeFile(path.join(record.dir, "package-lock.json"), "two");
-  await fs.writeFile(path.join(record.dir, "src/added.ts"), "new input");
-  await ws.git(["add", "package-lock.json", "src/added.ts"], record.dir);
+  await fs.writeFile(path.join(record.dir, reader + "package-lock.json"), "two");
+  await fs.writeFile(path.join(record.dir, reader + "src/added.ts"), "new input");
+  await ws.git(["add", reader + "package-lock.json", reader + "src/added.ts"], record.dir);
   await ws.git(["commit", "-m", "dependency change"], record.dir);
   fail = true;
   assert.equal((await build(builder)).status, "failed");
   assert.equal(installs, 2);
   assert.equal(
     await fs.readFile(
-      path.join(ws.root, "build-workspaces", idFor("develop"), "src/added.ts"),
+      path.join(ws.root, "build-workspaces", idFor("develop"), reader + "src/added.ts"),
       "utf8",
     ),
     "new input",
   );
-  await fs.rm(path.join(record.dir, "src/added.ts"));
+  await fs.rm(path.join(record.dir, reader + "src/added.ts"));
   await ws.git(["add", "-u"], record.dir);
   await ws.git(["commit", "-m", "remove input"], record.dir);
   assert.equal(record.preview.id, preserved);
@@ -236,7 +252,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
           ws.root,
           "build-workspaces",
           idFor("develop"),
-          "src/added.ts",
+          reader + "src/added.ts",
         ),
       )
       .catch(() => null),
@@ -262,7 +278,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
   );
   assert.equal(record.preview.id, preview);
   assert.equal(
-    (await ws.source("develop", "src/content/ch1.wly")).content,
+    (await ws.source("develop", file)).content,
     "second",
   );
   assert.equal(
@@ -334,7 +350,7 @@ test("branch build workspace retains caches, resets sources, and publishes immut
     ),
     "second",
   );
-});
+}
 
 test("aborting a subprocess terminates its process group", async () => {
   const controller = new AbortController();

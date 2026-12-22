@@ -520,9 +520,17 @@ async function chooseBranch(name) {
     update();
   }
 }
+function sourcePath(name) {
+  const relative = name.replace(/^\.\//, "").replace(/^(?:src\/)?content\//, "");
+  const file = "content/" + relative;
+  return state.files.includes(file) ? file : "src/" + file;
+}
+
 async function editBranch(name) {
   if (!(await chooseBranch(name))) return;
   const saved = places[name];
+  if (saved?.file && !state.files.includes(saved.file))
+    saved.file = sourcePath(saved.file);
   const file =
     saved && state.files.includes(saved.file)
       ? saved.file
@@ -859,7 +867,7 @@ function renderTree() {
   for (const file of state.files.filter((f) =>
     f.toLowerCase().includes(query),
   )) {
-    const parts = file.replace(/^src\/content\//, "").split("/");
+    const parts = file.replace(/^(?:src\/)?content\//, "").split("/");
     let node = tree;
     for (const part of parts.slice(0, -1)) node = node[part] ||= {};
     node[parts.at(-1)] = file;
@@ -890,7 +898,7 @@ function renderTree() {
   $("#recents").replaceChildren();
   for (const file of state.recents.get(state.branch) || [])
     $("#recents").append(
-      button(file.replace("src/content/", ""), choose(file)),
+      button(file.replace(/^(?:src\/)?content\//, ""), choose(file)),
     );
 }
 function goggles(value) {
@@ -1001,7 +1009,7 @@ addEventListener("message", (event) => {
   if (event.data.action === "source")
     perform(async () => {
       const file =
-        "src/content/" + String(event.data.file).replace(/^\.\//, "");
+        sourcePath(String(event.data.file));
       const line = Number(event.data.line);
       if (
         !Number.isInteger(line) ||

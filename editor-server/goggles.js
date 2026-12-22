@@ -166,7 +166,7 @@
   let seekTimer;
   function seek(file, line) {
     clearTimeout(seekTimer);
-    const name = file.replace(/^src\/content\//, "").replace(/^\.\//, "");
+    const name = file.replace(/^(?:src\/)?content\//, "").replace(/^\.\//, "");
     let attempts = 0;
     function locate() {
       const candidates = fragments().filter(
