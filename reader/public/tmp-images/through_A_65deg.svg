@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="550" height="200" viewBox="-50 -50 550 200" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg50" sodipodi:docname="through_A_65deg.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
-    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="0.34777778" inkscape:cx="241.53355" inkscape:cy="106.38978" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="borrowed-arrows" showguides="true" />
+<svg width="480" height="200" viewBox="-50 -50 480 200" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg50" sodipodi:docname="through_A_65deg.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.3911111" inkscape:cx="248.72204" inkscape:cy="106.38978" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="borrowed-arrows" showguides="true" />
     <title id="title">Passing through A</title>
     <desc id="description">C stays to the right of A. As B moves along the dotted line through A, the angle at A goes from 65 degrees to 90 degrees when A and B coincide to 115 degrees.</desc>
     <defs id="defs1">
@@ -24,50 +24,50 @@
         <path id="TEX-N-2F" d="m 423,750 q 9,0 15,-6 6,-6 6,-14 0,-5 -173,-482 -173,-477 -179,-488 -7,-10 -17,-10 -7,0 -13,5 -6,5 -6,14 0,10 174,488 174,478 177,483 4,10 16,10 z" />
     </defs>
     <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
-        <path d="M 7.9104,112.5628 81.7126,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path1" style="stroke:#888add;stroke-opacity:1" />
-        <path d="M 44.811502,33.428115 H 121.8115" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path2" />
-        <circle cx="121.8115" cy="33.428116" r="2.5" fill="#111111" id="circle2" />
-        <path d="M 44.811502,33.428115 76.9305,-35.451285" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path3" />
-        <circle cx="44.811501" cy="33.428116" r="2.5" fill="#111111" id="circle3" />
-        <circle cx="76.930496" cy="-35.451286" r="3" fill="#ef1616" id="circle4" />
-        <path d="m 65.8115,33.428115 a 21,21 0 0 0 -12.125,-19.0325" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path4" />
-        <path d="M 163.0989,112.5628 236.9011,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path5" style="stroke:#888add;stroke-opacity:1" />
-        <path d="m 200,33.428115 h 77" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path6" />
-        <circle cx="277" cy="33.428116" r="2.5" fill="#111111" id="circle6" />
-        <path d="m 200,33.428115 v 0" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path7" />
-        <circle cx="200" cy="33.428116" r="2.5" fill="#111111" id="circle7" />
-        <circle cx="200" cy="33.428116" r="3" fill="#ef1616" id="circle8" />
-        <path d="M 318.2874,112.5628 392.0896,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path8" style="stroke:#888add;stroke-opacity:1" />
-        <path d="m 355.1885,33.428115 h 77" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path9" />
-        <circle cx="432.18851" cy="33.428116" r="2.5" fill="#111111" id="circle9" />
-        <path d="M 355.1885,33.428115 323.0695,102.3075" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path10" />
-        <circle cx="355.18851" cy="33.428116" r="2.5" fill="#111111" id="circle10" />
-        <circle cx="323.06949" cy="102.3075" r="3" fill="#ef1616" id="circle11" />
-        <path d="m 376.1885,33.428115 a 21,21 0 0 1 -29.875,19.032497" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path11" />
+        <path d="M -27.0896,112.5628 46.7126,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path1" style="stroke:#888add;stroke-opacity:1" />
+        <path d="M 9.811502,33.428115 H 86.8115" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path2" />
+        <circle cx="86.811501" cy="33.428116" r="2.5" fill="#111111" id="circle2" />
+        <path d="M 9.811502,33.428115 41.9305,-35.451285" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path3" />
+        <circle cx="9.8115005" cy="33.428116" r="2.5" fill="#111111" id="circle3" />
+        <circle cx="41.930496" cy="-35.451286" r="3" fill="#ef1616" id="circle4" />
+        <path d="m 30.8115,33.428115 a 21,21 0 0 0 -12.125,-19.0325" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path4" />
+        <path d="M 128.0989,112.5628 201.9011,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path5" style="stroke:#888add;stroke-opacity:1" />
+        <path d="m 165,33.428115 h 77" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path6" />
+        <circle cx="242" cy="33.428116" r="2.5" fill="#111111" id="circle6" />
+        <path d="m 165,33.428115 v 0" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path7" />
+        <circle cx="165" cy="33.428116" r="2.5" fill="#111111" id="circle7" />
+        <circle cx="165" cy="33.428116" r="3" fill="#ef1616" id="circle8" />
+        <path d="M 283.2874,112.5628 357.0896,-45.706585" fill="none" stroke="#c7c8ef" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path8" style="stroke:#888add;stroke-opacity:1" />
+        <path d="m 320.1885,33.428115 h 77" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path9" />
+        <circle cx="397.18851" cy="33.428116" r="2.5" fill="#111111" id="circle9" />
+        <path d="M 320.1885,33.428115 288.0695,102.3075" fill="none" stroke="#ef1616" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" id="path10" />
+        <circle cx="320.18851" cy="33.428116" r="2.5" fill="#111111" id="circle10" />
+        <circle cx="288.06949" cy="102.3075" r="3" fill="#ef1616" id="circle11" />
+        <path d="m 341.1885,33.428115 a 21,21 0 0 1 -29.875,19.032497" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path11" />
     </g>
     <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
-        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,114.5915,55.918112)" id="g13">
+        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,79.5915,55.918112)" id="g13">
             <g data-mml-node="math" id="g12">
                 <g data-mml-node="mi" id="g11">
                     <use data-c="1D436" xlink:href="#TEX-I-1D436" id="use11" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="A" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,20.691502,30.228115)" id="g16">
+        <g inkscape:label="A" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,-14.308498,30.228115)" id="g16">
             <g data-mml-node="math" id="g15">
                 <g data-mml-node="mi" id="g14">
                     <use data-c="1D434" xlink:href="#TEX-I-1D434" id="use13" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="B" fill="#ef1616" stroke="none" transform="matrix(0.018,0,0,-0.018,85.1005,-29.301285)" id="g19">
+        <g inkscape:label="B" fill="#ef1616" stroke="none" transform="matrix(0.018,0,0,-0.018,50.1005,-29.301285)" id="g19">
             <g data-mml-node="math" id="g18">
                 <g data-mml-node="mi" id="g17">
                     <use data-c="1D435" xlink:href="#TEX-I-1D435" id="use16" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="65^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,69.901933,19.071517)" id="g24">
+        <g inkscape:label="65^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,34.901933,19.071517)" id="g24">
             <g data-mml-node="math" id="g23">
                 <g data-mml-node="msup" id="g22">
                     <g data-mml-node="mn" id="g20">
@@ -80,14 +80,14 @@
                 </g>
             </g>
         </g>
-        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,269.78,55.918112)" id="g27">
+        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,234.78,55.918112)" id="g27">
             <g data-mml-node="math" id="g26">
                 <g data-mml-node="mi" id="g25">
                     <use data-c="1D436" xlink:href="#TEX-I-1D436" id="use24" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="A=B" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,142.9361,22.917763)" id="g32">
+        <g inkscape:label="A=B" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,107.9361,22.917763)" id="g32">
             <g data-mml-node="math" id="g31">
                 <g data-mml-node="mi" id="g28">
                     <use data-c="1D434" xlink:href="#TEX-I-1D434" id="use27" />
@@ -100,7 +100,7 @@
                 </g>
             </g>
         </g>
-        <g inkscape:label="90^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,204.5,64.386589)" id="angle90-g24">
+        <g inkscape:label="90^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,169.5,64.386589)" id="angle90-g24">
             <g data-mml-node="math" id="angle90-g23" transform="translate(31.768976,-127.0759)">
                 <g data-mml-node="msup" id="angle90-g22">
                     <g data-mml-node="mn" id="angle90-g20">
@@ -113,28 +113,28 @@
                 </g>
             </g>
         </g>
-        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,424.9685,55.918112)" id="g38">
+        <g inkscape:label="C" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,389.9685,55.918112)" id="g38">
             <g data-mml-node="math" id="g37">
                 <g data-mml-node="mi" id="g36">
                     <use data-c="1D436" xlink:href="#TEX-I-1D436" id="use35" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="A" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,331.0685,30.228115)" id="g41">
+        <g inkscape:label="A" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,296.0685,30.228115)" id="g41">
             <g data-mml-node="math" id="g40">
                 <g data-mml-node="mi" id="g39">
                     <use data-c="1D434" xlink:href="#TEX-I-1D434" id="use38" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="B" fill="#ef1616" stroke="none" transform="matrix(0.018,0,0,-0.018,331.2395,108.4575)" id="g44">
+        <g inkscape:label="B" fill="#ef1616" stroke="none" transform="matrix(0.018,0,0,-0.018,296.2395,108.4575)" id="g44">
             <g data-mml-node="math" id="g43">
                 <g data-mml-node="mi" id="g42">
                     <use data-c="1D435" xlink:href="#TEX-I-1D435" id="use41" />
                 </g>
             </g>
         </g>
-        <g inkscape:label="115^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,370.47544,70.145069)" id="g50">
+        <g inkscape:label="115^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,335.47544,70.145069)" id="g50">
             <g data-mml-node="math" id="g49">
                 <g data-mml-node="msup" id="g48">
                     <g data-mml-node="mn" id="g46">
@@ -148,14 +148,14 @@
                 </g>
             </g>
         </g>
-        <path style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-miterlimit:10;stroke-dasharray:none;marker-end:url(#Triangle)" d="M 206.69331,52.709822 203.1352,43.306205" id="path12" sodipodi:nodetypes="cc" />
+        <path style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-miterlimit:10;stroke-dasharray:none;marker-end:url(#Triangle)" d="M 171.69331,52.709822 168.1352,43.306205" id="path12" sodipodi:nodetypes="cc" />
     </g>
     <g id="borrowed-arrows" inkscape:groupmode="layer" inkscape:label="Arrows">
-        <path id="borrowed-middle" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 215.90068,116.85066 -0.018,-36.138064 5.74,-0.01 -8.209,-8.179997 -8.18,8.209997 5.74,-0.01 0.02,36.128064 z" sodipodi:nodetypes="cccccccc" />
-        <path id="path13" inkscape:label="Arrow left" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 380.05636,80.324706 0.02,46.945714 -92.82503,0.018 -0.01,-5.74 -8.18,8.209 8.21,8.18 -0.01,-5.74 97.72303,-0.02 -0.02,-51.852714 z" sodipodi:nodetypes="cccccccccc" />
-        <path id="path51" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 89.635742,1.3885751 3.47824,3.46413 23.198608,-23.2268901 -120.6651595,-0.019 -0.02,150.570605 151.6878595,0.02 -0.01,5.74 8.21,-8.18 -8.18,-8.209 -0.01,5.74 -146.78985955,-0.018 0.02,-140.755605 103.91911955,0.0095 z" sodipodi:nodetypes="cccccccccccccc" />
+        <path id="borrowed-middle" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 180.90068,116.85066 -0.018,-36.138064 5.74,-0.01 -8.209,-8.179997 -8.18,8.209997 5.74,-0.01 0.02,36.128064 z" sodipodi:nodetypes="cccccccc" />
+        <path id="path13" inkscape:label="Arrow left" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 345.05636,80.324706 0.02,46.945714 -92.82503,0.018 -0.01,-5.74 -8.18,8.209 8.21,8.18 -0.01,-5.74 97.72303,-0.02 -0.02,-51.852714 z" sodipodi:nodetypes="cccccccccc" />
+        <path id="path51" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 54.635742,1.3885751 3.47824,3.46413 23.198608,-23.2268901 -120.66516,-0.019 -0.02,150.570605 151.68786,0.02 -0.01,5.74 8.21,-8.18 -8.18,-8.209 -0.01,5.74 -146.789861,-0.018 0.02,-140.755605 103.91912,0.0095 z" sodipodi:nodetypes="cccccccccccccc" />
     </g>
-    <g id="angle-average" inkscape:label="(65° + 115°)/2" aria-label="(65° + 115°)/2" transform="matrix(0.018,0,0,-0.018,159.18152,134.34666)" fill="#111111" stroke="none">
+    <g id="angle-average" inkscape:label="(65° + 115°)/2" aria-label="(65° + 115°)/2" transform="matrix(0.018,0,0,-0.018,124.18152,134.34666)" fill="#111111" stroke="none">
         <g data-mml-node="math" id="g51">
             <g data-mml-node="mo" id="g1">
                 <use data-c="28" xlink:href="#TEX-N-28" id="use1" transform="translate(155.31498)" />

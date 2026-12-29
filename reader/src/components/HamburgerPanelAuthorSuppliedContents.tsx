@@ -10,12 +10,7 @@ const HamburgerPanelAuthorSuppliedContents = () => {
           article_type={1}
           href="bootcamp1"
         >
-          <span class="t-3003-c">
-            The Pythagorean Theorem
-            <span class="t-3003">
-              ./content/bt3/__parent.wly:2:11
-            </span>
-          </span>
+          The Pythagorean Theorem
         </HamburgerPanelItem>
       </ul>
     </div>

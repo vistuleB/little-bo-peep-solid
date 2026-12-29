@@ -11,28 +11,13 @@ const HeaderBlob = () => {
         aria-hidden={true}
       >
         <span>
-          <span class="t-3003-c">
-            toilet
-            <span class="t-3003">
-              ./content/__parent.wly:344:21
-            </span>
-          </span>
+          toilet
         </span>
         <span>
-          <span class="t-3003-c">
-            scroll
-            <span class="t-3003">
-              ./content/__parent.wly:346:21
-            </span>
-          </span>
+          scroll
         </span>
         <span>
-          <span class="t-3003-c">
-            calculus
-            <span class="t-3003">
-              ./content/__parent.wly:348:21
-            </span>
-          </span>
+          calculus
         </span>
       </div>
       <img
@@ -40,37 +25,11 @@ const HeaderBlob = () => {
         src="/non-build-img/header-roll-v1.png"
         alt=""
       />
-      <span class="t-3003 t-3003-i">
-        <span class="t-3003-i-url">
-          ./non-build-img/header-roll-v1.png
-          <span
-            class="t-3003-i-copy"
-            data-copy-src="./non-build-img/header-roll-v1.png"
-            onclick="event.stopPropagation(); navigator.clipboard.writeText(this.dataset.copySrc); return false;"
-            title="Copy image src"
-          >
-            {" "} ⧉
-          </span>
-        </span>
-      </span>
       <img
         class="header-logo-phone"
         src="/non-build-img/header-phone-sigma-v1.svg"
         alt=""
       />
-      <span class="t-3003 t-3003-i">
-        <span class="t-3003-i-url">
-          ./non-build-img/header-phone-sigma-v1.svg
-          <span
-            class="t-3003-i-copy"
-            data-copy-src="./non-build-img/header-phone-sigma-v1.svg"
-            onclick="event.stopPropagation(); navigator.clipboard.writeText(this.dataset.copySrc); return false;"
-            title="Copy image src"
-          >
-            {" "} ⧉
-          </span>
-        </span>
-      </span>
     </div>
   </>;
 };

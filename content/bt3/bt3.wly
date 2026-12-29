@@ -2,36 +2,41 @@
     handle=_bt3_start_
 
     *Angles.*
-    !! What angle do the two segments $AB$, $AC$
-    !! make with one another if $B = A$?
-    It is a question for the ages: what
-    value to ascribe the angle marked ‘?’
-    below, between the segments $AB$ and
-    $AC$ when $A = B$:
+    What angle do the two segments $AB$, $AC$
+    make with one another if $B = A$?
+    !! It is a question for the ages: what
+    !! value to ascribe the angle 
+    !! !! marked ‘? below, 
+    !! between the segments $AB$ and
+    !! $AC$ when $A = B$:
 
     |> Image
         src=tmp-images/through_A.svg
     
     !! We define this angle to be 
-    We define it as
+    We define the angle to be
+    !! We define it as
     !! The chosen value is
     $90^\circ$, the
     average of $70^\circ$ and $110^\circ$. Of course,
-    if the “angle of approach” had been $65^\circ$,
+    if the angle of approach had been $65^\circ$,
     or anything else,
     the average would still be $90^\circ$:
     
     |> Image
         src=tmp-images/through_A_65deg.svg
     
-    As outrageous and/or childish as the definition
-    may seem, this is _truly_ how we define the
+    As outrageous and/or childish as
+    this definition may seem, this is _truly_ how we define the
     angle; specifically: _the angle between a segment
     of length $0$ and any other segment is defined
-    to be $90^\circ$_. In particular, the angle between
+    to be $90^\circ$_.
+    In particular, the angle between
     a segment of length $0$ and itself is $90^\circ$,
-    which is just another mystery of the universe
-    that you'll have to live with!
+    by the above definition,
+    which is just one of the mysteries of
+    the universe that you'll have to get used to!
+
     
     |> Pause
         
@@ -47,15 +52,50 @@
     
     __at a right angle__
     
-    if they meet at $90^\circ$. (Or
+    !! to use more familiar terms
+    if they meet at $90^\circ$, in either the
+    ordinary sense or the “segment zero sense” just
+    described. 
+    !! (Or
+    !! __form a right angle__
+    !! also.)
     
-    __form a right angle__
+|> Section
+    *Notation for line segments and distances.*
+    If $P$, $Q$ are two points in $\rr^n$ (= “in the
+    plane or in space”),
+    we write 
     
-    while we're at it listing everyday synonyms.)
-    !! , i.e., “orthogonal”
-    !! is a synonym of “perpendicular” or “at a right
-    !! angle”. (But we more specifically allow segments
-    !! of length $0$, compared to those two other terms.)
+    $$
+    PQ
+    $$
+    
+    for the line segment joining $P$ to $Q$, and
+    
+    $$
+    \ov{PQ}
+    $$
+    
+    for the length of that line segment, which is
+    also known as the _distance_ from $P$ to $Q$!
+    
+    |> Pause
+        
+    _Nota Bene._ Be it noted that
+    
+    $$PQ$$
+    
+    is _a set of points_: the set of all points that 
+    lie directly between $P$ and $Q$! (Possibly a 
+    single point, if $P = Q$.) Whereas
+    
+    $$
+    \ov{PQ}
+    $$
+    
+    is _a real number_. 
+    !! Different, different!
+    These are qualitatively different!
     
 |> Section
     *Triangles.*
@@ -63,32 +103,86 @@
     
     __triangle__
     
-    consists of three points in $\rr^n$
-    and the three line segments joining them.
-    Names: _vertices_ for the points, _sides_ 
-    for the line segments.
+    is a triple
     
-    !! The three points are the three _vertices_ of the
-    !! triangle.
+    $$
+    (A, B, C)
+    $$
     
-    !! The three segments are the three _sides_ of the
-    !! triangle.
+    where $A, B, C \in \rr^n$, i.e., where $A$, $B$ and
+    $C$ are points in the plane or in some other-dimensioned
+    space. (Such as the line, which is $\rr^1$, or $3$-space,
+    which is $\rr^3$.) (Yes: “$\rr^2$” is the plane!)
+    !! $\rr^2$ or in $\rr^n$.
+    We refer to $A$, $B$, $C$ as the
     
-    !! called the _vertices_ of the triangle,
-    !! and the three segments joining them,
-    !! called the _sides_ of the triangle.
+    __vertices__
     
-    !! |> Pause
-    !! _Note._ “$\rr^n$” is _$n$-dimensional
-    !! Cartesian space_, but don't worry about it.
-    !! or the set of all tuples of the form
+    of the triangle. (Or “corners” if you're in grade school.)
+    From the vertices, we define three other triples:
+    the _sides_, _side lengths_, and _angles_ of the triangle:
     
-    !! $$
-    !! (x_1, \ldots, x_n)
-    !! $$
+    $$
+    (A, B, C)
+    $$
+    $$
+    (BC, AC, AB)
+    $$
+    $$
+    (\ov{BC}, \ov{AC}, \ov{AB})
+    $$
+    $$
+    (\alpha, \beta, \gamma)
+    $$
+    (We write ““opposite”” in quotes because the angle is
+    opposite the side, not opposite the _length_ of that side.)
+    !! In a drawing:
+    !! Thus $\alpha$ (“alpha”) ends up at $A$,
+    !! $\beta$ (“beta”) ends up at $B$,
+    !! $\gamma$ (“gamma”) ends up at $C$:
     
-    !! where each $x_i$ is a real number.
-    !! \in \rr$.  
+    !! |> Image
+    !!     src=tmp-images/what_is_a_triangle.svg
+    
+    !! , where we put $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$:
+    !! Or in a slightly
+    !! alternate drawing where we put 
+    !! $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$:
+    !! !! ...or...
+    
+    !! |> Image
+        
+    !! ...putting $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$.
+    
+    !! _|
+    !! |> span
+    !!     style=font-size:2em    
+    !!     ~ ~ ~
+    !! |_
+
+!! |> Section
+!!     *Triangles.*
+!!     A
+    
+!!     __triangle__
+    
+!!     consists of three points in the plane
+!!     (say, for now)
+!!     and the three line segments joining them.
+!!     The points are _vertices_, the line segments
+!!     are _sides_. An
+    
+!!     __angle__
+    
+!!     of a triangle is defined by each pair of
+!!     sides at the vertex where they meet, and a
+!!     triangle has
+    
+!!     __three__
+    
+!!     well-defined angles, because three possible
+!!     pairs of sides, each corresponding to a
+!!     different vertex.
 
 |> Section
 
@@ -101,56 +195,211 @@
     |> Image
         src=tmp-images/one_two_three.svg
         
-    The third triangle is a special flower: its
+    The third triangle is special: its
     angles sum to $270^\circ$. (It is the only
     triangle with this property.)
+    
+    For our purposes, a right triangle is _generic_
+    if its vertices are distinct, like the triangle
+    on the left.
 
-    !! In the second triangle the angle at $C$ is
-    !! $0^\circ$, because looking from $C$ towards
-    !! $A$, you're looking EXACTLY towards $B$.
-    !! So the angles add up to
+!! |> Section
+!!     *“Hypotenuse” and “legs”.*
+!!     A
+    
+!!     __hypotenuse__
+    
+!!     of a right triangle is a side that is
+!!     opposite a right angle. In the pictures
+!!     below, the side marked $c$ is a hypotenuse
+!!     each time (in the first case, the only one):
 
-    !! $$
-    !! 90^\circ + 90^\circ + 0^\circ = 180^\circ.
-    !! $$
+!!     |> Image
+!!         src=tmp-images/pick_an_angle.svg
 
-    !! (Phew.)
+!!     Having picked a hypotenuse, the two
+!!     remaining sides become _legs_. 
+    
+!!     (In the
+!!     first picture, $a$ and $b$ are the only
+!!     possible choice of legs. In the second
+!!     and third picture, as the hypotenuse can
+!!     shift around, as the right angle can shift
+!!     around, so can the legs.)
+    
+!! |> Section
+!!     *“Hypotenuse” and “legs”.*
+!!     Picking a right angle of a right triangle,
+!!     the two sides flanking it are _legs_,
+!!     the side opposite is the _hypotenuse_.
+!!     Picking each time the right angle at $A$,
+!!     and labeling the hypotenuse in red:
 
-    !! In the third triangle the angles add up to
-    !! $270^\circ$.
-
-    !! Picture for later. All the triangles of Gaul have angle
-    !! sum 180 degrees. All? Under the magnifying glass, A = B = C.
-    !! Under a more powerful magnifying glass, A = B = C.
+!!     |> Image
+!!         src=tmp-images/pick_an_angle.svg
+        
+!!     !! (In the first case there is only one possible
+!!     !! hypotenuse, but in all cases, even when there
+!!     !! is a choice, the hypotenuses have the _same
+!!     !! length_.)
 
 |> Section
     *“Hypotenuse” and “legs”.*
-    Hello world...
-
-|> Section
-    *“Hypotenuse” and “legs”.*
-    Pick a right angle of a right triangle.
-    (We used to say “the”.) The two sides
-    flanking it are the _legs_, the side opposite
-    it is the _hypotenuse_:
+    Picking a right angle of a right triangle,
+    the two sides flanking it are _legs_, the side
+    opposite is a _hypotenuse_:
 
     |> Image
-        src=tmp-images/pick_an_angle.svg
+        !! src=tmp-images/pick_an_angle.svg
+        src=tmp-images/pick_an_angle_v2.svg
+        
+    (Here $a$, $b$, $c$ are lengths standing in for
+    the sides. You have to imagine that the triangles
+    in the middle, right, are obtained by flattening
+    the triangle on the left.)
 
-    In the second picture, had we picked the
-    right angle at $B$ instead of the right angle
-    at $A$, the hypotenuse would have been $AC$
-    instead of $BC$. You can see what a difference
-    this would have made in the drawing.
+    For a generic right triangle there is no choice:
+    the hypotenuse is the longest side, the legs are
+    the two other sides.    
+
+!! |> Section
+!!     *“Hypotenuse” and “legs”.*
+!!     Pick a right angle of a right triangle.
+!!     The two sides
+!!     flanking it are the _legs_, the side opposite
+!!     it is the _hypotenuse_. Marking the chosen
+!!     right angle in orange, and the hypotenuse
+!!     in purple:
+
+!!     |> Image
+!!         src=tmp-images/pick_an_angle.svg
+
+!!     In the second picture, had we picked the
+!!     right angle at $B$ instead of the right angle
+!!     at $A$, the hypotenuse would have been $AC$
+!!     instead of $BC$. You can see what a difference
+!!     this would have made in the drawing.
+
 
 |> Section
+    *The Pythagorean Theorem.*
+    !! Take a generic right triangle.
+    !! Let $a$ and $b$ be the lengths
+    !! of the legs, $c$ the length of the hypotenuse:
+    Take a generic right triangle with
+    side lengths $a$, $b$ and $c$,
+    $c$ being the hypotenuse:
+    
+    !! Label the two legs of a generic
+    !! right triangle as $a$ and $b$, the 
+    !! hypotenuse as $c$; these are side lengths:
 
+    |> Image
+        src=tmp-images/a_and_b_should_determine_c_v2.svg
+
+    Obviously, at the back of our minds, we
+    sense that $c$ is uniquely determined (no
+    choice!) 
+    !! by the values of 
+    $a$ and $b$.
+    !! once $a$ and $b$ are determined.
+    But what is the formula? (Or is there any
+    “nice” formula at all? Maybe there isn't.)
+
+    The key insight is contained in this diagram:
+
+    |> Image
+        src=tmp-images/four_copies_v2.svg
+
+    The reason this diagram is a key insight is
+    that $c^2$, the area of this square...
+
+    |> Pause
+
+    ...is determined by these two other areas,
+    given here...
+
+    |> Pause
+
+    ...that are “$a$, $b$-stuff”: the area of the  
+    full square on the left, call it $\A_1$, is $(a+b)^2$...
+
+    |> Pause
+
+    ...while the area of the four triangles on
+    the right, that we may collectively call $\A_2$,
+    is $4\cdot{1\over 2}ab$...
+
+    |> Pause
+
+    ...so altogether,
+
+    $$
+    c^2 = \A_1 - \A_2 = (a+b)^2 - 4\cdot{1\over 2}ab
+    $$
+
+    or 
+
+    $$
+    c = \sqrt{(a+b)^2 - 4\cdot{1\over 2}ab}
+    $$
+
+    by taking a square root! Though, in reality,
+
+    $$
+    - 4\cdot{1\over 2}ab = -2ab
+    $$
+
+    and
+
+    $$
+    (a+b)^2 = a^2 + b^2 + 2ab
+    $$
+
+    leading to the amazingly simple...
+
+    |> Boxed
+        $$
+        c = \sqrt{a^2 + b^2}
+        $$
+
+    ...or..
+
+    |> Boxed
+        $$
+        \,\,c^2 = a^2 + b^2\,\,\up{1.1}\dn{0.3}
+        $$
+
+    ...after squaring again!!! The latter equation
+    is known as the _Pythagorean theorem_.
+
+    |> Pause
+
+    _Note on dimensions._
+    Note that in
+
+    $$
+    \te{“}c^2 = a^2 + b^2\te{”}
+    $$
+
+    we equate a length squared with a sum of lengths
+    squared—apples to apples, as should be—whereas in
+
+    $$
+    \te{“}c = \sqrt{a^2 + b^2}\te{”}
+    $$
+
+    we equate a length to a square root of sums of
+    lengths squared, which is also “apples to apples”.
+    (The square root of an apple squared is an apple.)    
+
+|> Section
     *The Pythagorean Theorem.*
     Given the lengths $a$, $b$ of the legs,
     what is the length $c$ of the hypotenuse?
 
     |> Image
-        src=tmp-images/four_copies.svg
+        src=tmp-images/four_copies_v2.svg
 
     (We've drawn the triangle four times, for
     reasons that will become apparent.)
