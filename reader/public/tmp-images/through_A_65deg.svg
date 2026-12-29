@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg width="480" height="200" viewBox="-50 -50 480 200" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg50" sodipodi:docname="through_A_65deg.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
-    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.3911111" inkscape:cx="248.72204" inkscape:cy="106.38978" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="borrowed-arrows" showguides="true" />
+    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.9673282" inkscape:cx="220.60376" inkscape:cy="99.119202" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="borrowed-arrows" showguides="true" />
     <title id="title">Passing through A</title>
     <desc id="description">C stays to the right of A. As B moves along the dotted line through A, the angle at A goes from 65 degrees to 90 degrees when A and B coincide to 115 degrees.</desc>
     <defs id="defs1">
@@ -150,48 +150,48 @@
         </g>
         <path style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-miterlimit:10;stroke-dasharray:none;marker-end:url(#Triangle)" d="M 171.69331,52.709822 168.1352,43.306205" id="path12" sodipodi:nodetypes="cc" />
     </g>
-    <g id="borrowed-arrows" inkscape:groupmode="layer" inkscape:label="Arrows">
+    <g id="borrowed-arrows" inkscape:groupmode="layer" inkscape:label="Arrows" style="display:inline">
         <path id="borrowed-middle" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 180.90068,116.85066 -0.018,-36.138064 5.74,-0.01 -8.209,-8.179997 -8.18,8.209997 5.74,-0.01 0.02,36.128064 z" sodipodi:nodetypes="cccccccc" />
         <path id="path13" inkscape:label="Arrow left" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 345.05636,80.324706 0.02,46.945714 -92.82503,0.018 -0.01,-5.74 -8.18,8.209 8.21,8.18 -0.01,-5.74 97.72303,-0.02 -0.02,-51.852714 z" sodipodi:nodetypes="cccccccccc" />
         <path id="path51" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 54.635742,1.3885751 3.47824,3.46413 23.198608,-23.2268901 -120.66516,-0.019 -0.02,150.570605 151.68786,0.02 -0.01,5.74 8.21,-8.18 -8.18,-8.209 -0.01,5.74 -146.789861,-0.018 0.02,-140.755605 103.91912,0.0095 z" sodipodi:nodetypes="cccccccccccccc" />
-    </g>
-    <g id="angle-average" inkscape:label="(65° + 115°)/2" aria-label="(65° + 115°)/2" transform="matrix(0.018,0,0,-0.018,124.18152,134.34666)" fill="#111111" stroke="none">
-        <g data-mml-node="math" id="g51">
-            <g data-mml-node="mo" id="g1">
-                <use data-c="28" xlink:href="#TEX-N-28" id="use1" transform="translate(155.31498)" />
-            </g>
-            <g data-mml-node="msup" transform="translate(389)" id="g5">
-                <g data-mml-node="mn" id="g3">
-                    <use data-c="36" xlink:href="#TEX-N-36" id="use2" transform="translate(155.31498)" />
-                    <use data-c="35" xlink:href="#TEX-N-35" transform="translate(655.31498)" id="use3" />
+        <g id="angle-average" inkscape:label="(65° + 115°)/2" aria-label="(65° + 115°)/2" transform="matrix(0.018,0,0,-0.018,124.18152,134.34666)" fill="#111111" stroke="none">
+            <g data-mml-node="math" id="g51">
+                <g data-mml-node="mo" id="g1">
+                    <use data-c="28" xlink:href="#TEX-N-28" id="use1" transform="translate(155.31498)" />
                 </g>
-                <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1033,393.1)" id="g4">
-                    <use data-c="2218" xlink:href="#TEX-N-2218" id="use4" transform="translate(219.68174)" />
+                <g data-mml-node="msup" transform="translate(389)" id="g5">
+                    <g data-mml-node="mn" id="g3">
+                        <use data-c="36" xlink:href="#TEX-N-36" id="use2" transform="translate(155.31498)" />
+                        <use data-c="35" xlink:href="#TEX-N-35" transform="translate(655.31498)" id="use3" />
+                    </g>
+                    <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1033,393.1)" id="g4">
+                        <use data-c="2218" xlink:href="#TEX-N-2218" id="use4" transform="translate(219.68174)" />
+                    </g>
                 </g>
-            </g>
-            <g data-mml-node="mo" transform="translate(2047.8)" id="g6">
-                <use data-c="2B" xlink:href="#TEX-N-2B" id="use5" transform="translate(28.239088)" />
-            </g>
-            <g data-mml-node="msup" transform="translate(3048)" id="g10">
-                <g data-mml-node="mn" id="g8">
-                    <use data-c="31" xlink:href="#TEX-N-31" id="use6" />
-                    <use data-c="31" xlink:href="#TEX-N-31" transform="translate(500)" id="use7" />
-                    <use data-c="35" xlink:href="#TEX-N-35" transform="translate(1000)" id="use8" />
+                <g data-mml-node="mo" transform="translate(2047.8)" id="g6">
+                    <use data-c="2B" xlink:href="#TEX-N-2B" id="use5" transform="translate(28.239088)" />
                 </g>
-                <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1533,393.1)" id="g9">
-                    <use data-c="2218" xlink:href="#TEX-N-2218" id="use9" />
+                <g data-mml-node="msup" transform="translate(3048)" id="g10">
+                    <g data-mml-node="mn" id="g8">
+                        <use data-c="31" xlink:href="#TEX-N-31" id="use6" />
+                        <use data-c="31" xlink:href="#TEX-N-31" transform="translate(500)" id="use7" />
+                        <use data-c="35" xlink:href="#TEX-N-35" transform="translate(1000)" id="use8" />
+                    </g>
+                    <g data-mml-node="mo" transform="matrix(0.707,0,0,0.707,1533,393.1)" id="g9">
+                        <use data-c="2218" xlink:href="#TEX-N-2218" id="use9" />
+                    </g>
                 </g>
-            </g>
-            <g data-mml-node="mo" transform="translate(4984.6)" id="g33">
-                <use data-c="29" xlink:href="#TEX-N-29" id="use10" />
-            </g>
-            <g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(5373.6)" id="g35">
-                <g data-mml-node="mo" id="g34">
-                    <use data-c="2F" xlink:href="#TEX-N-2F" id="use33" />
+                <g data-mml-node="mo" transform="translate(4984.6)" id="g33">
+                    <use data-c="29" xlink:href="#TEX-N-29" id="use10" />
                 </g>
-            </g>
-            <g data-mml-node="mn" transform="translate(5873.6)" id="g45">
-                <use data-c="32" xlink:href="#TEX-N-32" id="use36" />
+                <g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(5373.6)" id="g35">
+                    <g data-mml-node="mo" id="g34">
+                        <use data-c="2F" xlink:href="#TEX-N-2F" id="use33" />
+                    </g>
+                </g>
+                <g data-mml-node="mn" transform="translate(5873.6)" id="g45">
+                    <use data-c="32" xlink:href="#TEX-N-32" id="use36" />
+                </g>
             </g>
         </g>
     </g>

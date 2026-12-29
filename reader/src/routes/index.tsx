@@ -17,7 +17,12 @@ export default function __Home__() {
             article_type={1}
             href="bootcamp1"
           >
-            The Pythagorean Theorem
+            <span class="t-3003-c">
+              The Pythagorean Theorem
+              <span class="t-3003">
+                ./content/bt3/__parent.wly:2:11
+              </span>
+            </span>
           </TOCItem>
         </ul>
       </div>

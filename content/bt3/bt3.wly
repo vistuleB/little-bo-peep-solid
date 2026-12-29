@@ -4,39 +4,33 @@
     *Angles.*
     What angle do the two segments $AB$, $AC$
     make with one another if $B = A$?
-    !! It is a question for the ages: what
-    !! value to ascribe the angle 
-    !! !! marked ‘? below, 
-    !! between the segments $AB$ and
-    !! $AC$ when $A = B$:
 
     |> Image
         src=tmp-images/through_A.svg
     
-    !! We define this angle to be 
-    We define the angle to be
-    !! We define it as
-    !! The chosen value is
-    $90^\circ$, the
+    We define the angle to be $90^\circ$, the
     average of $70^\circ$ and $110^\circ$. Of course,
     if the angle of approach had been $65^\circ$,
     or anything else,
     the average would still be $90^\circ$:
     
     |> Image
-        src=tmp-images/through_A_65deg.svg
-    
-    As outrageous and/or childish as
-    this definition may seem, this is _truly_ how we define the
-    angle; specifically: _the angle between a segment
-    of length $0$ and any other segment is defined
-    to be $90^\circ$_.
-    In particular, the angle between
-    a segment of length $0$ and itself is $90^\circ$,
-    by the above definition,
+        src=tmp-images/through_A_65deg_without_orange.svg
+        
+    In fact, the angle between a segment
+    of length $0$ and _any other segment_ is defined
+    to be $90^\circ$. (Like it or not.)
+    !! As outrageous and/or childish as this 
+    !! definition may seem, this is _truly_ how we 
+    !! define the angle; specifically: _the angle 
+    !! between a segment of length $0$ and any other
+    !! segment is defined to be $90^\circ$_. 
+    In particular, the angle between a segment of 
+    length $0$ and itself is $90^\circ$, 
+    !! by the above definition, 
     which is just one of the mysteries of
-    the universe that you'll have to get used to!
-
+    the universe.
+    !! that you'll have to get used to!
     
     |> Pause
         
