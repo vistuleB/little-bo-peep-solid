@@ -27,9 +27,10 @@
     !! segment is defined to be $90^\circ$_. 
     In particular, the angle between a segment of 
     length $0$ and itself is $90^\circ$, 
+    as well.
     !! by the above definition, 
-    which is just one of the mysteries of
-    the universe.
+    !! which is just one of the mysteries of
+    !! the universe.
     !! that you'll have to get used to!
     
     |> Pause
@@ -58,20 +59,23 @@
     *Notation for line segments and distances.*
     If $P$, $Q$ are two points in $\rr^n$ (= “in the
     plane or in space”),
-    we write 
+    we write, on the one hand,
     
     $$
     PQ
     $$
     
-    for the line segment joining $P$ to $Q$, and
+    for the line segment joining $P$ to $Q$,
+    and, on the other hand,
     
     $$
     \ov{PQ}
     $$
     
-    for the length of that line segment, which is
-    also known as the _distance_ from $P$ to $Q$!
+    for the length of that line segment, 
+    a.k.a., the distance
+    !! which is also known as the _distance_ 
+    from $P$ to $Q$!
     
     |> Pause
         
@@ -79,17 +83,19 @@
     
     $$PQ$$
     
-    is _a set of points_: the set of all points that 
-    lie directly between $P$ and $Q$! (Possibly a 
-    single point, if $P = Q$.) Whereas
+    is _a set of points_.
+    !! : the set of all points that 
+    !! lie directly between $P$ and $Q$! (Possibly a 
+    !! single point, if $P = Q$.)
+    Whereas
     
     $$
     \ov{PQ}
     $$
     
-    is _a real number_. 
+    is _a real number_–qualitatively different! 
     !! Different, different!
-    These are qualitatively different!
+    !! These are qualitatively different!
     
 |> Section
     *Triangles.*
@@ -103,11 +109,13 @@
     (A, B, C)
     $$
     
-    where $A, B, C \in \rr^n$, i.e., where $A$, $B$ and
-    $C$ are points in the plane or in some other-dimensioned
-    space. (Such as the line, which is $\rr^1$, or $3$-space,
-    which is $\rr^3$.) (Yes: “$\rr^2$” is the plane!)
+    where $A, B, C \in \rr^n$.
+    !! , i.e., where $A$, $B$ and
+    !! $C$ are points in the plane or in some other-dimensioned
+    !! space. (Such as the line, which is $\rr^1$, or $3$-space,
+    !! which is $\rr^3$.) (Yes: “$\rr^2$” is the plane!)
     !! $\rr^2$ or in $\rr^n$.
+    (Points in space.)
     We refer to $A$, $B$, $C$ as the
     
     __vertices__
@@ -293,9 +301,9 @@
 
     Obviously, at the back of our minds, we
     sense that $c$ is uniquely determined (no
-    choice!) 
+    choice!)
     !! by the values of 
-    $a$ and $b$.
+    by $a$ and $b$.
     !! once $a$ and $b$ are determined.
     But what is the formula? (Or is there any
     “nice” formula at all? Maybe there isn't.)
