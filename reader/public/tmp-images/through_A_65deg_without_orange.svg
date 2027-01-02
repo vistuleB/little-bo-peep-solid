@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg width="480" height="170" viewBox="-50 -50 480 170" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg50" sodipodi:docname="through_A_65deg_without_orange.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
-    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.4142136" inkscape:cx="220.97087" inkscape:cy="98.994949" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="labels" showguides="true" />
+    <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.4142136" inkscape:cx="179.95867" inkscape:cy="108.89444" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="labels" showguides="true" />
     <title id="title">Passing through A</title>
     <desc id="description">C stays to the right of A. As B moves along the dotted line through A, the angle at A goes from 65 degrees to 90 degrees when A and B coincide to 115 degrees.</desc>
     <defs id="defs1">
@@ -100,7 +100,7 @@
                 </g>
             </g>
         </g>
-        <g inkscape:label="90^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,169.5,64.386589)" id="angle90-g24">
+        <g inkscape:label="90^\circ" fill="#111111" stroke="none" transform="matrix(0.016,0,0,-0.016,167.37867,54.487093)" id="angle90-g24">
             <g data-mml-node="math" id="angle90-g23" transform="translate(31.768976,-127.0759)">
                 <g data-mml-node="msup" id="angle90-g22">
                     <g data-mml-node="mn" id="angle90-g20">
@@ -148,7 +148,7 @@
                 </g>
             </g>
         </g>
-        <path style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-miterlimit:10;stroke-dasharray:none;marker-end:url(#Triangle)" d="M 171.69331,52.709822 168.1352,43.306205" id="path12" sodipodi:nodetypes="cc" />
+        <path style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-miterlimit:10;stroke-dasharray:none;marker-end:url(#Triangle)" d="m 180.8857,207.5662 -3.55811,-9.40361" id="path12" sodipodi:nodetypes="cc" />
     </g>
     <g id="borrowed-arrows" inkscape:groupmode="layer" inkscape:label="Arrows" style="display:none">
         <path id="borrowed-middle" inkscape:label="Arrow middle" fill="#ffd42a" stroke="#ff00ff" stroke-width="1" d="m 180.90068,116.85066 -0.018,-36.138064 5.74,-0.01 -8.209,-8.179997 -8.18,8.209997 5.74,-0.01 0.02,36.128064 z" sodipodi:nodetypes="cccccccc" />
