@@ -343,7 +343,11 @@
     !! (or uniqueley determined), 
     (with or without choice), 
     the two other sides are called 
-    _legs_. (In the above, ‘$a$’ and ‘$b$’.)
+    _legs_:
+    !! (In the above, ‘$a$’ and ‘$b$’.)
+    
+    |> Image
+        src=tmp-images/hypotenuse_and_legs.svg
         
     !! For a degenerate right triangle there is
     !! more than 1 choice for the right angle;
@@ -398,7 +402,7 @@
     !! Let $a$ and $b$ be the lengths
     !! of the legs, $c$ the length of the hypotenuse:
     Take a non-degenerate right triangle with
-    legs $a$, $b$ and hypotenuse $c$:
+    legs of length $a$, $b$ and hypotenuse of length $c$:
     !! $c$ being the hypotenuse:
     
     !! Label the two legs of a generic
@@ -566,8 +570,8 @@
         $$
 
         is correct. (Including for $b=0$.) 
-        This also concludes a loose end of the 
-        proof.
+        !! This also concludes a loose end of the 
+        !! proof.
         
     _Note on dimensions._
     Note that in
@@ -601,10 +605,11 @@
     from $0^\circ$ to $180^\circ$. 
     (Technically: $a \ne 0$, $b \ne 0$, or else
     $\theta$ is stuck at $90^\circ$.)
-    What happens to $c$?
+    !! What happens to $c$?
     !! Then $c$ grows larger and larger with $\theta$.
 
-    It grows larger and larger with $\theta$.
+    !! It grows larger with $\theta$.
+    Then $c$ grows larger with $\theta$.
     !! It grows larger.
     
     In particular, there's only one occasion
@@ -615,16 +620,16 @@
     _|if $c^2=a^2+b^2$ then $\theta=90^\circ$|_
 
     which is the _converse_ of the Pythagorean
-    Theorem. (Compare with
+    Theorem. (Whereas
     
     _|if $\theta=90^\circ$ then $c^2=a^2+b^2$|_
     
-    that is the _original_ Pythagorean Theorem.)
+    is the _original_ Pythagorean Theorem.)
     Actually, 
     !! we can state the
     we've just obtained the entire
 
-    __Tripartite Classification™__
+    _|$\,$_Tripartite Classification™_:|_
 
     |> Boxed
         $$
@@ -636,9 +641,10 @@
         $$
 
     (“$\iff$” means “if and only if”), that also
-    holds if $a = 0$ or $b = 0$, in which case
-    you're (we're?) stuck on the second line of the table,
-    on either side of the “$\iff$”.
+    holds if $a = 0$ or $b = 0$, or both.
+    !! in which case
+    !! you're (we're?) stuck on the second line of the table,
+    !! on either side of the “$\iff$”.
 
     !! If $a$ or $b$ is $0$ you can't open up
     !! the angle. In this case you're stuck on
@@ -686,19 +692,28 @@
 
     |> Example
 
-        A triangle in the plane has sides $3$,
-        $4$, $5$. Is it a right triangle?
-
+        Since  
+        
         $$
         5^2=3^2+4^2
         $$
 
-        (Yes.)
+        a triangle with side lengths $3$, $4$,
+        and $5$ is a right triangle.
+        !! A triangle in the plane has sides $3$,
+        !! $4$, $5$. Is it a right triangle?
+
+        !! $$
+        !! 5^2=3^2+4^2
+        !! $$
+
+        !! (Yes.)
 
     |> Example
 
-        Same question for the red triangle
-        in $3$-dimensional space:
+        Is the triangle below a right triangle?
+        !! Same question for the red triangle
+        !! in $3$-dimensional space:
 
         |> Image
             src=tmp-images/three_faces.svg
@@ -728,51 +743,112 @@
 
     |> Image
         src=tmp-images/two_coordinates.svg
-
-    The horizontal leg, for example, has length
-
+        
+    In our picture,
+    
     $$
-    x_2-x_1
+    x_2 - x_1
     $$
-
-    ...oops. Not. In our picture this is negative!
-    But: the _square_ of its length is
-    $(x_2-x_1)^2$, 
-    in ours or anyone's picture [minus times minus is plus],
-    and that's all we need for the Pythagorean Theorem.
-    So
-    !! Similarly for the vertical leg, so
-    !! in anybody's picture.
-    !! Similarly for the vertical leg. 
-    !! So
-
+    
+    is negative, 
+    but
+    
+    $$
+    (x_2 - x_1)^2
+    $$
+    
+    is still the square of the length
+    of the leg [minus times minus is plus].
+    Reasoning similarly for the vertical
+    leg, we find 
+    
     |> Boxed
         $$
         \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}
         $$
 
-    by reasoning similarly for the vertical
-    leg.
-    !! , regardless of the exact values of $x_1$,
-    !! $x_2$, $y_1$, $y_2$.
-    We refer to this as the
-    _formula for Cartesian distance in
-    the plane_ (or is it _distance in the
-    Cartesian plane_??), or
+    no matter which of $x_2 - x_1$, $y_2 - y_1$
+    is positive or negative, i.e., no
+    matter which side of $Q$ $P$ is on, or
+    vice-versa.
+    
+    We call this the
+    
+    __distance formula in the Cartesian plane__
+    
+    or 
+    
     __distance formula__
+    
     for short.
-    !! (And if $x_1=x_2$? We've gone to some
-    !! lengths to make sure we still have a
-    !! right triangle.)
+
+!! |> Section
+
+!!     *The distance formula in the plane.*
+!!     What is the distance $\overline{PQ}$ from
+!!     $P=(x_1,y_1)$ to $Q=(x_2,y_2)$?
+
+!!     |> Image
+!!         src=tmp-images/two_coordinates.svg
+
+!!     The horizontal leg, for example, has length
+
+!!     $$
+!!     x_2-x_1
+!!     $$
+
+!!     ...oops. Not. In our picture this is negative!
+!!     But: the _square_ of its length is
+!!     $(x_2-x_1)^2$, 
+!!     in ours or anyone's picture [minus times minus is plus],
+!!     and that's all we need for the Pythagorean Theorem.
+!!     So
+!!     !! Similarly for the vertical leg, so
+!!     !! in anybody's picture.
+!!     !! Similarly for the vertical leg. 
+!!     !! So
+
+!!     |> Boxed
+!!         $$
+!!         \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}
+!!         $$
+
+!!     by reasoning similarly for the vertical
+!!     leg.
+!!     !! , regardless of the exact values of $x_1$,
+!!     !! $x_2$, $y_1$, $y_2$.
+!!     We refer to this as the
+!!     _formula for Cartesian distance in
+!!     the plane_ (or is it _distance in the
+!!     Cartesian plane_??), or
+!!     __distance formula__
+!!     for short.
+!!     !! (And if $x_1=x_2$? We've gone to some
+!!     !! lengths to make sure we still have a
+!!     !! right triangle.)
 
 |> Section
 
     *The distance formula in $3$ dimensions.*
-    To get from $P=(x_1,y_1,z_1)$ to
-    $Q=(x_2,y_2,z_2)$, go first to
-    $R=(x_2,y_2,z_1)$, then up, or down,
-    depending on if $z_2 > z_1$, or not (but, 
-    in our picture, up):
+    To compute the distance from 
+    $P = (x_1,y_1,z_1)$ to  
+    $Q = (x_2,y_2,z_2)$
+    in $3$ dimensions
+    we draw a similar picture; in this specific picture, 
+    $z_2 > z_1$:
+    !! , making
+    
+    !! $$
+    !! z_2 - z_1
+    !! $$
+    
+    !! equal to a distance (otherwise it would
+    !! be _minus_ the distance):
+    !! To get from $P=(x_1,y_1,z_1)$ to
+    !! $Q=(x_2,y_2,z_2)$, go first to
+    !! $R=(x_2,y_2,z_1)$, then up, or down,
+    !! depending on if $z_2 > z_1$, or not (but, 
+    !! in our picture, up):
     !! take the elevator:
 
     |> Image
@@ -804,9 +880,11 @@
     By the Pythagorean Theorem,
 
     $$
-    \overline{PQ}^2 = \overline{PR}^2+(z_2-z_1)^2.
+    \overline{PQ}^2 = \overline{PR}^2+(z_2-z_1)^2
     $$
 
+    regardless if $z_2 > z_1$ or $z_2 < z_1$.
+    (Or $z_2 = z_1$.)
     But $\overline{PR}^2$ is precisely the thing
     we just took the square root of in the
     preceding section!! So
@@ -822,7 +900,8 @@
 |> Section
 
     *The distance formula in $n$ dimensions.*
-    We're running out of letters. Let
+    !! We're running out of letters. 
+    Let
 
     $$
     P=(x_1,\ldots,x_n),\qquad Q=(y_1,\ldots,y_n)
@@ -842,17 +921,22 @@
     \overline{PQ}=\sqrt{\sum_{i=1}^n (x_i-y_i)^2}.
     $$
 
-    The big Greek “$\Sigma$” says to add up
-    what's to its right, once for $i=1$, once
-    for $i=2$, ... up to and including $i=n$.
+    Where “$\sum_{i=1}^n \ldots$” means
+    “take the sum from $i = 1$ to up to $i = n$
+    of ...”.
+    
+    !! says to add up
+    !! what's to its right, once for $i=1$, once
+    !! for $i=2$, ... up to and including $i=n$.
     
     As stated, this is a
     
     __definition__
     
     for $n \geq 4$: there is no geometry to look
-    at and argue about! (Even however informally, as
-    we have done.)
+    at and argue about! 
+    !! (Even however informally, as
+    !! we have done.)
 
     !! For $4$ and higher dimensions we tear up
     !! the pictures and rely directly on coordinates.
@@ -869,16 +953,16 @@
     !! could pick up a triangle and turn it around
     !! without changing any of its lengths?)
 
-|> Section
+!! |> Section
 
-    *The distance formula in $1$ dimension.*
-    Just checking:
+!!     *The distance formula in $1$ dimension.*
+!!     Just checking:
 
-    $$
-    \sqrt{(x_1-y_1)^2}=|x_1-y_1|.
-    $$
+!!     $$
+!!     \sqrt{(x_1-y_1)^2}=|x_1-y_1|.
+!!     $$
 
-    (Checks.)
+!!     (Checks.)
 
 |> Section
 

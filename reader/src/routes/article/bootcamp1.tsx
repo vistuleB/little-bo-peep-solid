@@ -458,7 +458,7 @@ export default function __Bootcamp1__() {
 }
 
 const Rest = () => {
-  const visibleRestSections = useShowMore(14);
+  const visibleRestSections = useShowMore(13);
   return <>
     {visibleRestSections() > 0 && <>
       <Pause />
@@ -938,52 +938,19 @@ const Rest = () => {
             </span>
           </i>
           <span class="t-3003-c">
-            . (In the above, {" "}
+            :
             <span class="t-3003">
               ./content/bt3/bt3.wly:346:11
             </span>
           </span>
-          <NoBreak>
-            <span class="t-3003-c">
-              ‘
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:346:11
-              </span>
-            </span>
-            <Math>
-              $a$
-            </Math>
-            <span class="t-3003-c">
-              ’
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:346:32
-              </span>
-            </span>
-          </NoBreak>
-          <span class="t-3003-c">
-            {" "} and {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:346:32
-            </span>
-          </span>
-          <NoBreak>
-            <span class="t-3003-c">
-              ‘
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:346:32
-              </span>
-            </span>
-            <Math>
-              $b$
-            </Math>
-            <span class="t-3003-c">
-              ’.)
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:346:42
-              </span>
-            </span>
-          </NoBreak>
         </OuterP>
+        <Pause />
+        <Image
+          src="/tmp-images/hypotenuse_and_legs.svg"
+          local_url="./reader/public/tmp-images/hypotenuse_and_legs.svg"
+          intrinsicWidth={350}
+          intrinsicHeight={255}
+        />
       </Section>
     </>}
     {visibleRestSections() > 3 && <>
@@ -994,7 +961,7 @@ const Rest = () => {
             <span class="t-3003-c">
               The Pythagorean Theorem.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:396:6
+                ./content/bt3/bt3.wly:400:6
               </span>
             </span>
           </b>
@@ -1004,15 +971,15 @@ const Rest = () => {
           <span class="t-3003-c">
             Take a non-degenerate right triangle with
             <span class="t-3003">
-              ./content/bt3/bt3.wly:400:5
+              ./content/bt3/bt3.wly:404:5
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            legs {" "}
+            legs of length {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:401:5
+              ./content/bt3/bt3.wly:405:5
             </span>
           </span>
           <NoBreak>
@@ -1022,23 +989,23 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:401:13
+                ./content/bt3/bt3.wly:405:23
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:401:13
+              ./content/bt3/bt3.wly:405:23
             </span>
           </span>
           <Math>
             $b$
           </Math>
           <span class="t-3003-c">
-            {" "} and hypotenuse {" "}
+            {" "} and hypotenuse of length {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:401:18
+              ./content/bt3/bt3.wly:405:28
             </span>
           </span>
           <NoBreak>
@@ -1048,7 +1015,7 @@ const Rest = () => {
             <span class="t-3003-c">
               :
               <span class="t-3003">
-                ./content/bt3/bt3.wly:401:37
+                ./content/bt3/bt3.wly:405:57
               </span>
             </span>
           </NoBreak>
@@ -1065,7 +1032,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Obviously, at the back of our minds, we
             <span class="t-3003">
-              ./content/bt3/bt3.wly:411:5
+              ./content/bt3/bt3.wly:415:5
             </span>
           </span>
           {" "}
@@ -1073,7 +1040,7 @@ const Rest = () => {
           <span class="t-3003-c">
             sense that {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:412:5
+              ./content/bt3/bt3.wly:416:5
             </span>
           </span>
           <Math>
@@ -1082,7 +1049,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is uniquely determined (no
             <span class="t-3003">
-              ./content/bt3/bt3.wly:412:19
+              ./content/bt3/bt3.wly:416:19
             </span>
           </span>
           {" "}
@@ -1090,7 +1057,7 @@ const Rest = () => {
           <span class="t-3003-c">
             choice!)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:413:5
+              ./content/bt3/bt3.wly:417:5
             </span>
           </span>
           {" "}
@@ -1098,7 +1065,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:415:5
+              ./content/bt3/bt3.wly:419:5
             </span>
           </span>
           <Math>
@@ -1107,7 +1074,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} and {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:415:11
+              ./content/bt3/bt3.wly:419:11
             </span>
           </span>
           <NoBreak>
@@ -1117,7 +1084,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:415:19
+                ./content/bt3/bt3.wly:419:19
               </span>
             </span>
           </NoBreak>
@@ -1127,7 +1094,7 @@ const Rest = () => {
           <span class="t-3003-c">
             But what is the formula? (Or is there any
             <span class="t-3003">
-              ./content/bt3/bt3.wly:417:5
+              ./content/bt3/bt3.wly:421:5
             </span>
           </span>
           {" "}
@@ -1135,7 +1102,7 @@ const Rest = () => {
           <span class="t-3003-c">
             “nice” formula at all? Maybe there isn't.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:418:5
+              ./content/bt3/bt3.wly:422:5
             </span>
           </span>
         </OuterP>
@@ -1143,7 +1110,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Start with this diagram:
             <span class="t-3003">
-              ./content/bt3/bt3.wly:421:5
+              ./content/bt3/bt3.wly:425:5
             </span>
           </span>
         </OuterP>
@@ -1159,7 +1126,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Then {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:428:5
+              ./content/bt3/bt3.wly:432:5
             </span>
           </span>
           <NoBreak>
@@ -1169,14 +1136,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:428:15
+                ./content/bt3/bt3.wly:432:15
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} the area of this square...
             <span class="t-3003">
-              ./content/bt3/bt3.wly:428:15
+              ./content/bt3/bt3.wly:432:15
             </span>
           </span>
         </OuterP>
@@ -1192,7 +1159,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...can be computed as...
             <span class="t-3003">
-              ./content/bt3/bt3.wly:433:5
+              ./content/bt3/bt3.wly:437:5
             </span>
           </span>
         </OuterP>
@@ -1208,7 +1175,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...(“area minus area”), where each of {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:438:5
+              ./content/bt3/bt3.wly:442:5
             </span>
           </span>
           {" "}
@@ -1216,7 +1183,7 @@ const Rest = () => {
           <span class="t-3003-c">
             the two areas is
             <span class="t-3003">
-              ./content/bt3/bt3.wly:439:5
+              ./content/bt3/bt3.wly:443:5
             </span>
           </span>
           {" "}
@@ -1224,7 +1191,7 @@ const Rest = () => {
           <span class="t-3003-c">
             determined by just {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:440:5
+              ./content/bt3/bt3.wly:444:5
             </span>
           </span>
           <Math>
@@ -1233,7 +1200,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} and {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:440:27
+              ./content/bt3/bt3.wly:444:27
             </span>
           </span>
           <NoBreak>
@@ -1243,7 +1210,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ;
               <span class="t-3003">
-                ./content/bt3/bt3.wly:440:35
+                ./content/bt3/bt3.wly:444:35
               </span>
             </span>
           </NoBreak>
@@ -1253,7 +1220,7 @@ const Rest = () => {
           <span class="t-3003-c">
             specifically, the area
             <span class="t-3003">
-              ./content/bt3/bt3.wly:441:5
+              ./content/bt3/bt3.wly:445:5
             </span>
           </span>
           {" "}
@@ -1261,7 +1228,7 @@ const Rest = () => {
           <span class="t-3003-c">
             full square on the left, call it {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:442:5
+              ./content/bt3/bt3.wly:446:5
             </span>
           </span>
           <NoBreak>
@@ -1271,14 +1238,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:442:44
+                ./content/bt3/bt3.wly:446:44
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} is {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:442:44
+              ./content/bt3/bt3.wly:446:44
             </span>
           </span>
           <NoBreak>
@@ -1288,7 +1255,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ...
               <span class="t-3003">
-                ./content/bt3/bt3.wly:442:58
+                ./content/bt3/bt3.wly:446:58
               </span>
             </span>
           </NoBreak>
@@ -1305,7 +1272,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...while the area of the four triangles on the right,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:447:5
+              ./content/bt3/bt3.wly:451:5
             </span>
           </span>
           {" "}
@@ -1313,7 +1280,7 @@ const Rest = () => {
           <span class="t-3003-c">
             that we may collectively call {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:448:5
+              ./content/bt3/bt3.wly:452:5
             </span>
           </span>
           <NoBreak>
@@ -1323,14 +1290,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:448:41
+                ./content/bt3/bt3.wly:452:41
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} is
             <span class="t-3003">
-              ./content/bt3/bt3.wly:448:41
+              ./content/bt3/bt3.wly:452:41
             </span>
           </span>
           {" "}
@@ -1343,7 +1310,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ...
               <span class="t-3003">
-                ./content/bt3/bt3.wly:449:25
+                ./content/bt3/bt3.wly:453:25
               </span>
             </span>
           </NoBreak>
@@ -1360,7 +1327,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...so altogether,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:454:5
+              ./content/bt3/bt3.wly:458:5
             </span>
           </span>
         </OuterP>
@@ -1376,7 +1343,7 @@ const Rest = () => {
           <span class="t-3003-c">
             or
             <span class="t-3003">
-              ./content/bt3/bt3.wly:460:5
+              ./content/bt3/bt3.wly:464:5
             </span>
           </span>
         </OuterP>
@@ -1392,7 +1359,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by taking a square root! Though, in reality,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:466:5
+              ./content/bt3/bt3.wly:470:5
             </span>
           </span>
         </OuterP>
@@ -1408,7 +1375,7 @@ const Rest = () => {
           <span class="t-3003-c">
             and
             <span class="t-3003">
-              ./content/bt3/bt3.wly:472:5
+              ./content/bt3/bt3.wly:476:5
             </span>
           </span>
         </OuterP>
@@ -1424,7 +1391,7 @@ const Rest = () => {
           <span class="t-3003-c">
             leading to the amazingly simple...
             <span class="t-3003">
-              ./content/bt3/bt3.wly:478:5
+              ./content/bt3/bt3.wly:482:5
             </span>
           </span>
         </OuterP>
@@ -1440,7 +1407,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...or..
             <span class="t-3003">
-              ./content/bt3/bt3.wly:485:5
+              ./content/bt3/bt3.wly:489:5
             </span>
           </span>
         </OuterP>
@@ -1456,7 +1423,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...after squaring again!!! The latter equation
             <span class="t-3003">
-              ./content/bt3/bt3.wly:492:5
+              ./content/bt3/bt3.wly:496:5
             </span>
           </span>
           {" "}
@@ -1464,21 +1431,21 @@ const Rest = () => {
           <span class="t-3003-c">
             is known as the {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:493:5
+              ./content/bt3/bt3.wly:497:5
             </span>
           </span>
           <i>
             <span class="t-3003-c">
               Pythagorean theorem
               <span class="t-3003">
-                ./content/bt3/bt3.wly:493:22
+                ./content/bt3/bt3.wly:497:22
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             .
             <span class="t-3003">
-              ./content/bt3/bt3.wly:493:42
+              ./content/bt3/bt3.wly:497:42
             </span>
           </span>
         </OuterP>
@@ -1494,7 +1461,7 @@ const Rest = () => {
             <span class="t-3003-c">
               For {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:552:9
+                ./content/bt3/bt3.wly:556:9
               </span>
             </span>
             <Math>
@@ -1503,7 +1470,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} we find {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:552:20
+                ./content/bt3/bt3.wly:556:20
               </span>
             </span>
             <NoBreak>
@@ -1513,14 +1480,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:552:36
+                  ./content/bt3/bt3.wly:556:36
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} i.e.,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:552:36
+                ./content/bt3/bt3.wly:556:36
               </span>
             </span>
             {" "}
@@ -1533,7 +1500,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:553:21
+                  ./content/bt3/bt3.wly:557:21
                 </span>
               </span>
             </NoBreak>
@@ -1551,7 +1518,7 @@ const Rest = () => {
             <span class="t-3003-c">
               For {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:560:9
+                ./content/bt3/bt3.wly:564:9
               </span>
             </span>
             <Math>
@@ -1560,7 +1527,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} the picture with the four
               <span class="t-3003">
-                ./content/bt3/bt3.wly:560:18
+                ./content/bt3/bt3.wly:564:18
               </span>
             </span>
             {" "}
@@ -1568,7 +1535,7 @@ const Rest = () => {
             <span class="t-3003-c">
               triangles is a bit hard to draw. However
               <span class="t-3003">
-                ./content/bt3/bt3.wly:561:9
+                ./content/bt3/bt3.wly:565:9
               </span>
             </span>
             {" "}
@@ -1581,14 +1548,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:562:14
+                  ./content/bt3/bt3.wly:566:14
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} and
               <span class="t-3003">
-                ./content/bt3/bt3.wly:562:14
+                ./content/bt3/bt3.wly:566:14
               </span>
             </span>
           </OuterP>
@@ -1604,7 +1571,7 @@ const Rest = () => {
             <span class="t-3003-c">
               is correct. (Including for {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:568:9
+                ./content/bt3/bt3.wly:572:9
               </span>
             </span>
             <NoBreak>
@@ -1614,32 +1581,10 @@ const Rest = () => {
               <span class="t-3003-c">
                 .)
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:568:41
+                  ./content/bt3/bt3.wly:572:41
                 </span>
               </span>
             </NoBreak>
-            <span class="t-3003-c">
-              {" "} {" "}
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:568:41
-              </span>
-            </span>
-            {" "}
-            {" "}
-            <span class="t-3003-c">
-              This also concludes a loose end of the {" "}
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:569:9
-              </span>
-            </span>
-            {" "}
-            {" "}
-            <span class="t-3003-c">
-              proof.
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:570:9
-              </span>
-            </span>
           </OuterP>
         </Example>
         <Pause />
@@ -1648,7 +1593,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Note on dimensions.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:572:6
+                ./content/bt3/bt3.wly:576:6
               </span>
             </span>
           </i>
@@ -1658,7 +1603,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Note that in
             <span class="t-3003">
-              ./content/bt3/bt3.wly:573:5
+              ./content/bt3/bt3.wly:577:5
             </span>
           </span>
         </OuterP>
@@ -1674,7 +1619,7 @@ const Rest = () => {
           <span class="t-3003-c">
             we equate a length squared with a sum of lengths
             <span class="t-3003">
-              ./content/bt3/bt3.wly:579:5
+              ./content/bt3/bt3.wly:583:5
             </span>
           </span>
           {" "}
@@ -1682,7 +1627,7 @@ const Rest = () => {
           <span class="t-3003-c">
             squared—apples to apples, as should be—whereas in
             <span class="t-3003">
-              ./content/bt3/bt3.wly:580:5
+              ./content/bt3/bt3.wly:584:5
             </span>
           </span>
         </OuterP>
@@ -1698,7 +1643,7 @@ const Rest = () => {
           <span class="t-3003-c">
             we equate a length to a square root of sums of
             <span class="t-3003">
-              ./content/bt3/bt3.wly:586:5
+              ./content/bt3/bt3.wly:590:5
             </span>
           </span>
           {" "}
@@ -1706,7 +1651,7 @@ const Rest = () => {
           <span class="t-3003-c">
             lengths squared, which is also “apples to apples”.
             <span class="t-3003">
-              ./content/bt3/bt3.wly:587:5
+              ./content/bt3/bt3.wly:591:5
             </span>
           </span>
           {" "}
@@ -1714,7 +1659,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (The square root of an apple squared is an apple.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:588:5
+              ./content/bt3/bt3.wly:592:5
             </span>
           </span>
         </OuterP>
@@ -1728,7 +1673,7 @@ const Rest = () => {
             <span class="t-3003-c">
               The converse.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:591:6
+                ./content/bt3/bt3.wly:595:6
               </span>
             </span>
           </b>
@@ -1738,7 +1683,7 @@ const Rest = () => {
           <span class="t-3003-c">
             For an arbitrary triangle, call two of the
             <span class="t-3003">
-              ./content/bt3/bt3.wly:592:5
+              ./content/bt3/bt3.wly:596:5
             </span>
           </span>
           {" "}
@@ -1746,7 +1691,7 @@ const Rest = () => {
           <span class="t-3003-c">
             sides {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:593:5
+              ./content/bt3/bt3.wly:597:5
             </span>
           </span>
           <Math>
@@ -1755,7 +1700,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} and {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:593:14
+              ./content/bt3/bt3.wly:597:14
             </span>
           </span>
           <NoBreak>
@@ -1765,14 +1710,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:593:22
+                ./content/bt3/bt3.wly:597:22
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} the angle in between them
             <span class="t-3003">
-              ./content/bt3/bt3.wly:593:22
+              ./content/bt3/bt3.wly:597:22
             </span>
           </span>
           {" "}
@@ -1785,14 +1730,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:594:13
+                ./content/bt3/bt3.wly:598:13
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} and the remaining side {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:594:13
+              ./content/bt3/bt3.wly:598:13
             </span>
           </span>
           <NoBreak>
@@ -1802,7 +1747,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:594:41
+                ./content/bt3/bt3.wly:598:41
               </span>
             </span>
           </NoBreak>
@@ -1819,7 +1764,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Keep {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:599:5
+              ./content/bt3/bt3.wly:603:5
             </span>
           </span>
           <NoBreak>
@@ -1829,14 +1774,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:599:13
+                ./content/bt3/bt3.wly:603:13
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:599:13
+              ./content/bt3/bt3.wly:603:13
             </span>
           </span>
           <Math>
@@ -1845,7 +1790,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} fixed, open up the angle
             <span class="t-3003">
-              ./content/bt3/bt3.wly:599:18
+              ./content/bt3/bt3.wly:603:18
             </span>
           </span>
           {" "}
@@ -1857,7 +1802,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:600:13
+              ./content/bt3/bt3.wly:604:13
             </span>
           </span>
           {" "}
@@ -1865,7 +1810,7 @@ const Rest = () => {
           <span class="t-3003-c">
             from {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:601:5
+              ./content/bt3/bt3.wly:605:5
             </span>
           </span>
           <Math>
@@ -1874,7 +1819,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} to {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:601:19
+              ./content/bt3/bt3.wly:605:19
             </span>
           </span>
           <NoBreak>
@@ -1884,14 +1829,14 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:601:34
+                ./content/bt3/bt3.wly:605:34
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:601:34
+              ./content/bt3/bt3.wly:605:34
             </span>
           </span>
           {" "}
@@ -1899,7 +1844,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (Technically: {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:602:5
+              ./content/bt3/bt3.wly:606:5
             </span>
           </span>
           <NoBreak>
@@ -1909,14 +1854,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:602:28
+                ./content/bt3/bt3.wly:606:28
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:602:28
+              ./content/bt3/bt3.wly:606:28
             </span>
           </span>
           <NoBreak>
@@ -1926,14 +1871,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:602:39
+                ./content/bt3/bt3.wly:606:39
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} or else
             <span class="t-3003">
-              ./content/bt3/bt3.wly:602:39
+              ./content/bt3/bt3.wly:606:39
             </span>
           </span>
           {" "}
@@ -1945,7 +1890,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is stuck at {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:603:13
+              ./content/bt3/bt3.wly:607:13
             </span>
           </span>
           <NoBreak>
@@ -1955,36 +1900,25 @@ const Rest = () => {
             <span class="t-3003-c">
               .)
               <span class="t-3003">
-                ./content/bt3/bt3.wly:603:36
-              </span>
-            </span>
-          </NoBreak>
-          {" "}{" "}
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            What happens to {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:604:5
-            </span>
-          </span>
-          <NoBreak>
-            <Math>
-              $c$
-            </Math>
-            <span class="t-3003-c">
-              ?
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:604:24
+                ./content/bt3/bt3.wly:607:36
               </span>
             </span>
           </NoBreak>
         </OuterP>
         <OuterP class="indent-10">
           <span class="t-3003-c">
-            It grows larger and larger with {" "}
+            Then {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:607:5
+              ./content/bt3/bt3.wly:612:5
+            </span>
+          </span>
+          <Math>
+            $c$
+          </Math>
+          <span class="t-3003-c">
+            {" "} grows larger with {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:612:13
             </span>
           </span>
           <NoBreak>
@@ -1994,7 +1928,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:607:45
+                ./content/bt3/bt3.wly:612:40
               </span>
             </span>
           </NoBreak>
@@ -2003,7 +1937,7 @@ const Rest = () => {
           <span class="t-3003-c">
             In particular, there's only one occasion
             <span class="t-3003">
-              ./content/bt3/bt3.wly:610:5
+              ./content/bt3/bt3.wly:615:5
             </span>
           </span>
           {" "}
@@ -2011,7 +1945,7 @@ const Rest = () => {
           <span class="t-3003-c">
             on which {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:611:5
+              ./content/bt3/bt3.wly:616:5
             </span>
           </span>
           <Math>
@@ -2020,7 +1954,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} can equal {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:611:19
+              ./content/bt3/bt3.wly:616:19
             </span>
           </span>
           <NoBreak>
@@ -2030,14 +1964,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:611:39
+                ./content/bt3/bt3.wly:616:39
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} and
             <span class="t-3003">
-              ./content/bt3/bt3.wly:611:39
+              ./content/bt3/bt3.wly:616:39
             </span>
           </span>
           {" "}
@@ -2045,7 +1979,7 @@ const Rest = () => {
           <span class="t-3003-c">
             we know one such occasion, namely
             <span class="t-3003">
-              ./content/bt3/bt3.wly:612:5
+              ./content/bt3/bt3.wly:617:5
             </span>
           </span>
           {" "}
@@ -2058,66 +1992,14 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:613:22
+                ./content/bt3/bt3.wly:618:22
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} Thus
             <span class="t-3003">
-              ./content/bt3/bt3.wly:613:22
-            </span>
-          </span>
-        </OuterP>
-        <Pause />
-        <CentralDisplay>
-          <span class="t-3003-c">
-            if {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:615:7
-            </span>
-          </span>
-          <Math>
-            $c^2=a^2+b^2$
-          </Math>
-          <span class="t-3003-c">
-            {" "} then {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:615:23
-            </span>
-          </span>
-          <Math>
-            $\theta=90^\circ$
-          </Math>
-        </CentralDisplay>
-        <Pause />
-        <OuterP>
-          <span class="t-3003-c">
-            which is the {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:617:5
-            </span>
-          </span>
-          <i>
-            <span class="t-3003-c">
-              converse
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:617:19
-              </span>
-            </span>
-          </i>
-          <span class="t-3003-c">
-            {" "} of the Pythagorean
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:617:28
-            </span>
-          </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            Theorem. (Compare with
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:618:5
+              ./content/bt3/bt3.wly:618:22
             </span>
           </span>
         </OuterP>
@@ -2130,12 +2012,64 @@ const Rest = () => {
             </span>
           </span>
           <Math>
+            $c^2=a^2+b^2$
+          </Math>
+          <span class="t-3003-c">
+            {" "} then {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:620:23
+            </span>
+          </span>
+          <Math>
+            $\theta=90^\circ$
+          </Math>
+        </CentralDisplay>
+        <Pause />
+        <OuterP>
+          <span class="t-3003-c">
+            which is the {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:622:5
+            </span>
+          </span>
+          <i>
+            <span class="t-3003-c">
+              converse
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:622:19
+              </span>
+            </span>
+          </i>
+          <span class="t-3003-c">
+            {" "} of the Pythagorean
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:622:28
+            </span>
+          </span>
+          {" "}
+          {" "}
+          <span class="t-3003-c">
+            Theorem. (Whereas
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:623:5
+            </span>
+          </span>
+        </OuterP>
+        <Pause />
+        <CentralDisplay>
+          <span class="t-3003-c">
+            if {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:625:7
+            </span>
+          </span>
+          <Math>
             $\theta=90^\circ$
           </Math>
           <span class="t-3003-c">
             {" "} then {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:620:27
+              ./content/bt3/bt3.wly:625:27
             </span>
           </span>
           <Math>
@@ -2145,23 +2079,23 @@ const Rest = () => {
         <Pause />
         <OuterP>
           <span class="t-3003-c">
-            that is the {" "}
+            is the {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:622:5
+              ./content/bt3/bt3.wly:627:5
             </span>
           </span>
           <i>
             <span class="t-3003-c">
               original
               <span class="t-3003">
-                ./content/bt3/bt3.wly:622:18
+                ./content/bt3/bt3.wly:627:13
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             {" "} Pythagorean Theorem.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:622:27
+              ./content/bt3/bt3.wly:627:22
             </span>
           </span>
           {" "}
@@ -2169,7 +2103,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Actually, {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:623:5
+              ./content/bt3/bt3.wly:628:5
             </span>
           </span>
           {" "}
@@ -2177,19 +2111,30 @@ const Rest = () => {
           <span class="t-3003-c">
             we've just obtained the entire
             <span class="t-3003">
-              ./content/bt3/bt3.wly:625:5
+              ./content/bt3/bt3.wly:630:5
             </span>
           </span>
         </OuterP>
         <Pause />
-        <CentralDisplayItalic>
+        <CentralDisplay>
+          <Math>
+            $\,$
+          </Math>
+          <i>
+            <span class="t-3003-c">
+              Tripartite Classification™
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:632:12
+              </span>
+            </span>
+          </i>
           <span class="t-3003-c">
-            Tripartite Classification™
+            :
             <span class="t-3003">
-              ./content/bt3/bt3.wly:627:7
+              ./content/bt3/bt3.wly:632:39
             </span>
           </span>
-        </CentralDisplayItalic>
+        </CentralDisplay>
         <Boxed>
           <MathBlock>
             $$
@@ -2207,7 +2152,7 @@ const Rest = () => {
             <span class="t-3003-c">
               (“
               <span class="t-3003">
-                ./content/bt3/bt3.wly:638:5
+                ./content/bt3/bt3.wly:643:5
               </span>
             </span>
             <Math>
@@ -2216,14 +2161,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ”
               <span class="t-3003">
-                ./content/bt3/bt3.wly:638:13
+                ./content/bt3/bt3.wly:643:13
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} means “if and only if”), that also
             <span class="t-3003">
-              ./content/bt3/bt3.wly:638:13
+              ./content/bt3/bt3.wly:643:13
             </span>
           </span>
           {" "}
@@ -2231,7 +2176,7 @@ const Rest = () => {
           <span class="t-3003-c">
             holds if {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:639:5
+              ./content/bt3/bt3.wly:644:5
             </span>
           </span>
           <Math>
@@ -2240,7 +2185,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} or {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:639:21
+              ./content/bt3/bt3.wly:644:21
             </span>
           </span>
           <NoBreak>
@@ -2250,49 +2195,16 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:639:32
+                ./content/bt3/bt3.wly:644:32
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
-            {" "} in which case
+            {" "} or both.
             <span class="t-3003">
-              ./content/bt3/bt3.wly:639:32
+              ./content/bt3/bt3.wly:644:32
             </span>
           </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            you're (we're?) stuck on the second line of the table,
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:640:5
-            </span>
-          </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            on either side of the {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:641:5
-            </span>
-          </span>
-          <NoBreak>
-            <span class="t-3003-c">
-              “
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:641:5
-              </span>
-            </span>
-            <Math>
-              $\iff$
-            </Math>
-            <span class="t-3003-c">
-              ”.
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:641:34
-              </span>
-            </span>
-          </NoBreak>
         </OuterP>
         <Pause />
         <Example>
@@ -2304,56 +2216,9 @@ const Rest = () => {
             {" "}
             {" "}
             <span class="t-3003-c">
-              A triangle in the plane has sides {" "}
+              Since
               <span class="t-3003">
-                ./content/bt3/bt3.wly:689:9
-              </span>
-            </span>
-            <NoBreak>
-              <Math>
-                $3$
-              </Math>
-              <span class="t-3003-c">
-                ,
-                <span class="t-3003">
-                  ./content/bt3/bt3.wly:689:46
-                </span>
-              </span>
-            </NoBreak>
-            {" "}
-            {" "}
-            <NoBreak>
-              <Math>
-                $4$
-              </Math>
-              <span class="t-3003-c">
-                ,
-                <span class="t-3003">
-                  ./content/bt3/bt3.wly:690:12
-                </span>
-              </span>
-            </NoBreak>
-            <span class="t-3003-c">
-              {" "} {" "}
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:690:12
-              </span>
-            </span>
-            <NoBreak>
-              <Math>
-                $5$
-              </Math>
-              <span class="t-3003-c">
-                .
-                <span class="t-3003">
-                  ./content/bt3/bt3.wly:690:17
-                </span>
-              </span>
-            </NoBreak>
-            <span class="t-3003-c">
-              {" "} Is it a right triangle?
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:690:17
+                ./content/bt3/bt3.wly:695:9
               </span>
             </span>
           </OuterP>
@@ -2367,9 +2232,55 @@ const Rest = () => {
           <Pause />
           <OuterP>
             <span class="t-3003-c">
-              (Yes.)
+              a triangle with side lengths {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:696:9
+                ./content/bt3/bt3.wly:701:9
+              </span>
+            </span>
+            <NoBreak>
+              <Math>
+                $3$
+              </Math>
+              <span class="t-3003-c">
+                ,
+                <span class="t-3003">
+                  ./content/bt3/bt3.wly:701:41
+                </span>
+              </span>
+            </NoBreak>
+            <span class="t-3003-c">
+              {" "} {" "}
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:701:41
+              </span>
+            </span>
+            <NoBreak>
+              <Math>
+                $4$
+              </Math>
+              <span class="t-3003-c">
+                ,
+                <span class="t-3003">
+                  ./content/bt3/bt3.wly:701:46
+                </span>
+              </span>
+            </NoBreak>
+            {" "}{" "}
+            {" "}
+            {" "}
+            <span class="t-3003-c">
+              and {" "}
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:702:9
+              </span>
+            </span>
+            <Math>
+              $5$
+            </Math>
+            <span class="t-3003-c">
+              {" "} is a right triangle.
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:702:16
               </span>
             </span>
           </OuterP>
@@ -2384,34 +2295,9 @@ const Rest = () => {
             {" "}
             {" "}
             <span class="t-3003-c">
-              Same question for the red triangle
+              Is the triangle below a right triangle?
               <span class="t-3003">
-                ./content/bt3/bt3.wly:700:9
-              </span>
-            </span>
-            {" "}
-            {" "}
-            <span class="t-3003-c">
-              in {" "}
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:701:9
-              </span>
-            </span>
-            <NoBreak>
-              <Math>
-                $3$
-              </Math>
-              <span class="t-3003-c">
-                -dimensional
-                <span class="t-3003">
-                  ./content/bt3/bt3.wly:701:15
-                </span>
-              </span>
-            </NoBreak>
-            <span class="t-3003-c">
-              {" "} space:
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:701:15
+                ./content/bt3/bt3.wly:714:9
               </span>
             </span>
           </OuterP>
@@ -2427,7 +2313,7 @@ const Rest = () => {
             <span class="t-3003-c">
               (This is a cube of side {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:706:9
+                ./content/bt3/bt3.wly:721:9
               </span>
             </span>
             <NoBreak>
@@ -2437,7 +2323,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 .)
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:706:36
+                  ./content/bt3/bt3.wly:721:36
                 </span>
               </span>
             </NoBreak>
@@ -2446,7 +2332,7 @@ const Rest = () => {
             <span class="t-3003-c">
               Well, each side of the triangle is
               <span class="t-3003">
-                ./content/bt3/bt3.wly:708:9
+                ./content/bt3/bt3.wly:723:9
               </span>
             </span>
             {" "}
@@ -2454,7 +2340,7 @@ const Rest = () => {
             <span class="t-3003-c">
               the diagonal of a square of side {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:709:9
+                ./content/bt3/bt3.wly:724:9
               </span>
             </span>
             <NoBreak>
@@ -2464,7 +2350,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:709:45
+                  ./content/bt3/bt3.wly:724:45
                 </span>
               </span>
             </NoBreak>
@@ -2474,7 +2360,7 @@ const Rest = () => {
             <span class="t-3003-c">
               so each has length {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:710:9
+                ./content/bt3/bt3.wly:725:9
               </span>
             </span>
             <NoBreak>
@@ -2484,14 +2370,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:710:38
+                  ./content/bt3/bt3.wly:725:38
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} Thus
               <span class="t-3003">
-                ./content/bt3/bt3.wly:710:38
+                ./content/bt3/bt3.wly:725:38
               </span>
             </span>
           </OuterP>
@@ -2507,7 +2393,7 @@ const Rest = () => {
             <span class="t-3003-c">
               whichever side we call {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:716:9
+                ./content/bt3/bt3.wly:731:9
               </span>
             </span>
             <NoBreak>
@@ -2517,14 +2403,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:716:35
+                  ./content/bt3/bt3.wly:731:35
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} All three
               <span class="t-3003">
-                ./content/bt3/bt3.wly:716:35
+                ./content/bt3/bt3.wly:731:35
               </span>
             </span>
             {" "}
@@ -2532,7 +2418,7 @@ const Rest = () => {
             <span class="t-3003-c">
               angles are {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:717:9
+                ./content/bt3/bt3.wly:732:9
               </span>
             </span>
             <NoBreak>
@@ -2542,7 +2428,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 .
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:717:31
+                  ./content/bt3/bt3.wly:732:31
                 </span>
               </span>
             </NoBreak>
@@ -2551,7 +2437,7 @@ const Rest = () => {
             <span class="t-3003-c">
               (Or, having noticed that the three
               <span class="t-3003">
-                ./content/bt3/bt3.wly:719:9
+                ./content/bt3/bt3.wly:734:9
               </span>
             </span>
             {" "}
@@ -2559,7 +2445,7 @@ const Rest = () => {
             <span class="t-3003-c">
               sides are equal, we could have divided
               <span class="t-3003">
-                ./content/bt3/bt3.wly:720:9
+                ./content/bt3/bt3.wly:735:9
               </span>
             </span>
             {" "}
@@ -2571,7 +2457,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} by {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:721:20
+                ./content/bt3/bt3.wly:736:20
               </span>
             </span>
             <NoBreak>
@@ -2581,7 +2467,7 @@ const Rest = () => {
               <span class="t-3003-c">
                 .)
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:721:27
+                  ./content/bt3/bt3.wly:736:27
                 </span>
               </span>
             </NoBreak>
@@ -2597,7 +2483,7 @@ const Rest = () => {
             <span class="t-3003-c">
               The distance formula in the plane.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:725:6
+                ./content/bt3/bt3.wly:740:6
               </span>
             </span>
           </b>
@@ -2607,7 +2493,7 @@ const Rest = () => {
           <span class="t-3003-c">
             What is the distance {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:726:5
+              ./content/bt3/bt3.wly:741:5
             </span>
           </span>
           <Math>
@@ -2616,7 +2502,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} from
             <span class="t-3003">
-              ./content/bt3/bt3.wly:726:41
+              ./content/bt3/bt3.wly:741:41
             </span>
           </span>
           {" "}
@@ -2628,7 +2514,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} to {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:727:18
+              ./content/bt3/bt3.wly:742:18
             </span>
           </span>
           <NoBreak>
@@ -2638,7 +2524,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ?
               <span class="t-3003">
-                ./content/bt3/bt3.wly:727:35
+                ./content/bt3/bt3.wly:742:35
               </span>
             </span>
           </NoBreak>
@@ -2653,91 +2539,73 @@ const Rest = () => {
         <Pause />
         <OuterP>
           <span class="t-3003-c">
-            The horizontal leg, for example, has length
+            In our picture,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:732:5
+              ./content/bt3/bt3.wly:747:5
             </span>
           </span>
         </OuterP>
         <Pause />
         <MathBlock>
           $$
-          x_2-x_1
+          x_2 - x_1
           $$
           <MathJaxSvgExportTooltip />
         </MathBlock>
         <Pause />
         <OuterP>
           <span class="t-3003-c">
-            ...oops. Not. In our picture this is negative!
+            is negative, {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:738:5
+              ./content/bt3/bt3.wly:753:5
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            But: the {" "}
+            but
             <span class="t-3003">
-              ./content/bt3/bt3.wly:739:5
+              ./content/bt3/bt3.wly:754:5
             </span>
           </span>
-          <i>
-            <span class="t-3003-c">
-              square
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:739:15
-              </span>
-            </span>
-          </i>
+        </OuterP>
+        <Pause />
+        <MathBlock>
+          $$
+          (x_2 - x_1)^2
+          $$
+          <MathJaxSvgExportTooltip />
+        </MathBlock>
+        <Pause />
+        <OuterP>
           <span class="t-3003-c">
-            {" "} of its length is
+            is still the square of the length
             <span class="t-3003">
-              ./content/bt3/bt3.wly:739:22
-            </span>
-          </span>
-          {" "}
-          {" "}
-          {" "}{" "}
-          <NoBreak>
-            <Math>
-              $(x_2-x_1)^2$
-            </Math>
-            <span class="t-3003-c">
-              ,
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:740:18
-              </span>
-            </span>
-          </NoBreak>
-          <span class="t-3003-c">
-            {" "} {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:740:18
+              ./content/bt3/bt3.wly:760:5
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            in ours or anyone's picture [minus times minus is plus],
+            of the leg [minus times minus is plus].
             <span class="t-3003">
-              ./content/bt3/bt3.wly:741:5
+              ./content/bt3/bt3.wly:761:5
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            and that's all we need for the Pythagorean Theorem.
+            Reasoning similarly for the vertical
             <span class="t-3003">
-              ./content/bt3/bt3.wly:742:5
+              ./content/bt3/bt3.wly:762:5
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            So
+            leg, we find
             <span class="t-3003">
-              ./content/bt3/bt3.wly:743:5
+              ./content/bt3/bt3.wly:763:5
             </span>
           </span>
         </OuterP>
@@ -2751,72 +2619,98 @@ const Rest = () => {
         </Boxed>
         <OuterP>
           <span class="t-3003-c">
-            by reasoning similarly for the vertical
+            no matter which of {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:754:5
+              ./content/bt3/bt3.wly:770:5
             </span>
           </span>
-          {" "}
-          {" "}
+          <NoBreak>
+            <Math>
+              $x_2 - x_1$
+            </Math>
+            <span class="t-3003-c">
+              ,
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:770:35
+              </span>
+            </span>
+          </NoBreak>
           <span class="t-3003-c">
-            leg.
+            {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:755:5
+              ./content/bt3/bt3.wly:770:35
             </span>
           </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            We refer to this as the
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:758:5
-            </span>
-          </span>
-          {" "}
-          {" "}
+          <Math>
+            $y_2 - y_1$
+          </Math>
           {" "}{" "}
-          <i>
-            <span class="t-3003-c">
-              formula for Cartesian distance in
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:759:6
-              </span>
-            </span>
-            {" "}
-            {" "}
-            <span class="t-3003-c">
-              the plane
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:760:5
-              </span>
-            </span>
-          </i>
+          {" "}
+          {" "}
           <span class="t-3003-c">
-            {" "} (or is it {" "}
+            is positive or negative, i.e., no
             <span class="t-3003">
-              ./content/bt3/bt3.wly:760:15
+              ./content/bt3/bt3.wly:771:5
             </span>
           </span>
-          <i>
-            <span class="t-3003-c">
-              distance in the
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:760:27
-              </span>
-            </span>
-            {" "}
-            {" "}
-            <span class="t-3003-c">
-              Cartesian plane
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:761:5
-              </span>
-            </span>
-          </i>
+          {" "}
+          {" "}
           <span class="t-3003-c">
-            ??), or
+            matter which side of {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:761:21
+              ./content/bt3/bt3.wly:772:5
+            </span>
+          </span>
+          <Math>
+            $Q$
+          </Math>
+          <span class="t-3003-c">
+            {" "} {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:772:29
+            </span>
+          </span>
+          <Math>
+            $P$
+          </Math>
+          <span class="t-3003-c">
+            {" "} is on, or
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:772:33
+            </span>
+          </span>
+          {" "}
+          {" "}
+          <span class="t-3003-c">
+            vice-versa.
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:773:5
+            </span>
+          </span>
+        </OuterP>
+        <OuterP class="indent-10">
+          <span class="t-3003-c">
+            We call this the
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:775:5
+            </span>
+          </span>
+        </OuterP>
+        <Pause />
+        <CentralDisplayItalic>
+          <span class="t-3003-c">
+            distance formula in the Cartesian plane
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:777:7
+            </span>
+          </span>
+        </CentralDisplayItalic>
+        <Pause />
+        <OuterP>
+          <span class="t-3003-c">
+            or
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:779:5
             </span>
           </span>
         </OuterP>
@@ -2825,7 +2719,7 @@ const Rest = () => {
           <span class="t-3003-c">
             distance formula
             <span class="t-3003">
-              ./content/bt3/bt3.wly:762:7
+              ./content/bt3/bt3.wly:781:7
             </span>
           </span>
         </CentralDisplayItalic>
@@ -2834,7 +2728,7 @@ const Rest = () => {
           <span class="t-3003-c">
             for short.
             <span class="t-3003">
-              ./content/bt3/bt3.wly:763:5
+              ./content/bt3/bt3.wly:783:5
             </span>
           </span>
         </OuterP>
@@ -2848,7 +2742,7 @@ const Rest = () => {
             <span class="t-3003-c">
               The distance formula in {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:770:6
+                ./content/bt3/bt3.wly:832:6
               </span>
             </span>
             <Math>
@@ -2857,7 +2751,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} dimensions.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:770:33
+                ./content/bt3/bt3.wly:832:33
               </span>
             </span>
           </b>
@@ -2865,93 +2759,69 @@ const Rest = () => {
           {" "}
           {" "}
           <span class="t-3003-c">
-            To get from {" "}
+            To compute the distance from {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:771:5
+              ./content/bt3/bt3.wly:833:5
+            </span>
+          </span>
+          {" "}
+          {" "}
+          {" "}{" "}
+          <Math>
+            $P = (x_1,y_1,z_1)$
+          </Math>
+          <span class="t-3003-c">
+            {" "} to  {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:834:24
+            </span>
+          </span>
+          {" "}
+          {" "}
+          {" "}{" "}
+          <Math>
+            $Q = (x_2,y_2,z_2)$
+          </Math>
+          {" "}{" "}
+          {" "}
+          {" "}
+          <span class="t-3003-c">
+            in {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:836:5
             </span>
           </span>
           <Math>
-            $P=(x_1,y_1,z_1)$
+            $3$
           </Math>
           <span class="t-3003-c">
-            {" "} to
+            {" "} dimensions
             <span class="t-3003">
-              ./content/bt3/bt3.wly:771:34
+              ./content/bt3/bt3.wly:836:11
+            </span>
+          </span>
+          {" "}
+          {" "}
+          <span class="t-3003-c">
+            we draw a similar picture; in this specific picture, {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:837:5
             </span>
           </span>
           {" "}
           {" "}
           {" "}{" "}
-          <NoBreak>
-            <Math>
-              $Q=(x_2,y_2,z_2)$
-            </Math>
-            <span class="t-3003-c">
-              ,
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:772:22
-              </span>
-            </span>
-          </NoBreak>
-          <span class="t-3003-c">
-            {" "} go first to
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:772:22
-            </span>
-          </span>
-          {" "}
-          {" "}
-          {" "}{" "}
-          <NoBreak>
-            <Math>
-              $R=(x_2,y_2,z_1)$
-            </Math>
-            <span class="t-3003-c">
-              ,
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:773:22
-              </span>
-            </span>
-          </NoBreak>
-          <span class="t-3003-c">
-            {" "} then up, or down,
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:773:22
-            </span>
-          </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            depending on if {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:774:5
-            </span>
-          </span>
           <NoBreak>
             <Math>
               $z_2 &gt; z_1$
             </Math>
             <span class="t-3003-c">
-              ,
+              :
               <span class="t-3003">
-                ./content/bt3/bt3.wly:774:32
+                ./content/bt3/bt3.wly:838:16
               </span>
             </span>
           </NoBreak>
-          <span class="t-3003-c">
-            {" "} or not (but, {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:774:32
-            </span>
-          </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            in our picture, up):
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:775:5
-            </span>
-          </span>
         </OuterP>
         <Pause />
         <Image
@@ -2965,23 +2835,72 @@ const Rest = () => {
           <span class="t-3003-c">
             By the Pythagorean Theorem,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:804:5
+              ./content/bt3/bt3.wly:880:5
             </span>
           </span>
         </OuterP>
         <Pause />
         <MathBlock>
           $$
-          \overline&#123;PQ&#125;^2 = \overline&#123;PR&#125;^2+(z_2-z_1)^2.
+          \overline&#123;PQ&#125;^2 = \overline&#123;PR&#125;^2+(z_2-z_1)^2
           $$
           <MathJaxSvgExportTooltip />
         </MathBlock>
         <Pause />
         <OuterP>
           <span class="t-3003-c">
+            regardless if {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:886:5
+            </span>
+          </span>
+          <Math>
+            $z_2 &gt; z_1$
+          </Math>
+          <span class="t-3003-c">
+            {" "} or {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:886:30
+            </span>
+          </span>
+          <NoBreak>
+            <Math>
+              $z_2 &lt; z_1$
+            </Math>
+            <span class="t-3003-c">
+              .
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:886:45
+              </span>
+            </span>
+          </NoBreak>
+          {" "}{" "}
+          {" "}
+          {" "}
+          <span class="t-3003-c">
+            (Or {" "}
+            <span class="t-3003">
+              ./content/bt3/bt3.wly:887:5
+            </span>
+          </span>
+          <NoBreak>
+            <Math>
+              $z_2 = z_1$
+            </Math>
+            <span class="t-3003-c">
+              .)
+              <span class="t-3003">
+                ./content/bt3/bt3.wly:887:20
+              </span>
+            </span>
+          </NoBreak>
+          {" "}{" "}
+          {" "}
+          {" "}
+          <span class="t-3003-c">
             But {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:810:5
+              ./content/bt3/bt3.wly:888:5
             </span>
           </span>
           <Math>
@@ -2990,7 +2909,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is precisely the thing
             <span class="t-3003">
-              ./content/bt3/bt3.wly:810:26
+              ./content/bt3/bt3.wly:888:26
             </span>
           </span>
           {" "}
@@ -2998,7 +2917,7 @@ const Rest = () => {
           <span class="t-3003-c">
             we just took the square root of in the
             <span class="t-3003">
-              ./content/bt3/bt3.wly:811:5
+              ./content/bt3/bt3.wly:889:5
             </span>
           </span>
           {" "}
@@ -3006,7 +2925,7 @@ const Rest = () => {
           <span class="t-3003-c">
             preceding section!! So
             <span class="t-3003">
-              ./content/bt3/bt3.wly:812:5
+              ./content/bt3/bt3.wly:890:5
             </span>
           </span>
         </OuterP>
@@ -3022,7 +2941,7 @@ const Rest = () => {
           <span class="t-3003-c">
             which is {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:819:5
+              ./content/bt3/bt3.wly:897:5
             </span>
           </span>
           {" "}
@@ -3030,7 +2949,7 @@ const Rest = () => {
           <span class="t-3003-c">
             the distance formula for {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:820:5
+              ./content/bt3/bt3.wly:898:5
             </span>
           </span>
           <Math>
@@ -3039,7 +2958,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} dimensions.
             <span class="t-3003">
-              ./content/bt3/bt3.wly:820:33
+              ./content/bt3/bt3.wly:898:33
             </span>
           </span>
         </OuterP>
@@ -3053,7 +2972,7 @@ const Rest = () => {
             <span class="t-3003-c">
               The distance formula in {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:824:6
+                ./content/bt3/bt3.wly:902:6
               </span>
             </span>
             <Math>
@@ -3062,7 +2981,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} dimensions.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:824:33
+                ./content/bt3/bt3.wly:902:33
               </span>
             </span>
           </b>
@@ -3070,9 +2989,9 @@ const Rest = () => {
           {" "}
           {" "}
           <span class="t-3003-c">
-            We're running out of letters. Let
+            Let
             <span class="t-3003">
-              ./content/bt3/bt3.wly:825:5
+              ./content/bt3/bt3.wly:904:5
             </span>
           </span>
         </OuterP>
@@ -3088,7 +3007,7 @@ const Rest = () => {
           <span class="t-3003-c">
             be two points in {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:831:5
+              ./content/bt3/bt3.wly:910:5
             </span>
           </span>
           <Math>
@@ -3097,7 +3016,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} (i.e., two lists of
             <span class="t-3003">
-              ./content/bt3/bt3.wly:831:29
+              ./content/bt3/bt3.wly:910:29
             </span>
           </span>
           {" "}
@@ -3109,7 +3028,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} real numbers apiece). Then we define
             <span class="t-3003">
-              ./content/bt3/bt3.wly:832:8
+              ./content/bt3/bt3.wly:911:8
             </span>
           </span>
         </OuterP>
@@ -3125,21 +3044,21 @@ const Rest = () => {
           <span class="t-3003-c">
             or, in so-called {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:839:5
+              ./content/bt3/bt3.wly:918:5
             </span>
           </span>
           <i>
             <span class="t-3003-c">
               sigma notation
               <span class="t-3003">
-                ./content/bt3/bt3.wly:839:23
+                ./content/bt3/bt3.wly:918:23
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             ,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:839:38
+              ./content/bt3/bt3.wly:918:38
             </span>
           </span>
         </OuterP>
@@ -3153,101 +3072,69 @@ const Rest = () => {
         <Pause />
         <OuterP>
           <span class="t-3003-c">
-            The big Greek {" "}
+            Where {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:845:5
+              ./content/bt3/bt3.wly:924:5
             </span>
           </span>
           <NoBreak>
             <span class="t-3003-c">
               “
               <span class="t-3003">
-                ./content/bt3/bt3.wly:845:5
+                ./content/bt3/bt3.wly:924:5
               </span>
             </span>
             <Math>
-              $\Sigma$
+              $\sum_&#123;i=1&#125;^n \ldots$
             </Math>
             <span class="t-3003-c">
               ”
               <span class="t-3003">
-                ./content/bt3/bt3.wly:845:28
+                ./content/bt3/bt3.wly:924:33
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
-            {" "} says to add up
+            {" "} means
             <span class="t-3003">
-              ./content/bt3/bt3.wly:845:28
+              ./content/bt3/bt3.wly:924:33
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            what's to its right, once for {" "}
+            “take the sum from {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:846:5
+              ./content/bt3/bt3.wly:925:5
             </span>
           </span>
-          <NoBreak>
-            <Math>
-              $i=1$
-            </Math>
-            <span class="t-3003-c">
-              ,
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:846:40
-              </span>
-            </span>
-          </NoBreak>
+          <Math>
+            $i = 1$
+          </Math>
           <span class="t-3003-c">
-            {" "} once
+            {" "} to up to {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:846:40
+              ./content/bt3/bt3.wly:925:31
             </span>
           </span>
+          <Math>
+            $i = n$
+          </Math>
+          {" "}{" "}
           {" "}
           {" "}
           <span class="t-3003-c">
-            for {" "}
+            of ...”.
             <span class="t-3003">
-              ./content/bt3/bt3.wly:847:5
+              ./content/bt3/bt3.wly:926:5
             </span>
           </span>
-          <NoBreak>
-            <Math>
-              $i=2$
-            </Math>
-            <span class="t-3003-c">
-              ,
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:847:14
-              </span>
-            </span>
-          </NoBreak>
-          <span class="t-3003-c">
-            {" "} ... up to and including {" "}
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:847:14
-            </span>
-          </span>
-          <NoBreak>
-            <Math>
-              $i=n$
-            </Math>
-            <span class="t-3003-c">
-              .
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:847:45
-              </span>
-            </span>
-          </NoBreak>
         </OuterP>
         <OuterP class="indent-10">
           <span class="t-3003-c">
             As stated, this is a
             <span class="t-3003">
-              ./content/bt3/bt3.wly:849:5
+              ./content/bt3/bt3.wly:932:5
             </span>
           </span>
         </OuterP>
@@ -3256,7 +3143,7 @@ const Rest = () => {
           <span class="t-3003-c">
             definition
             <span class="t-3003">
-              ./content/bt3/bt3.wly:851:7
+              ./content/bt3/bt3.wly:934:7
             </span>
           </span>
         </CentralDisplayItalic>
@@ -3265,7 +3152,7 @@ const Rest = () => {
           <span class="t-3003-c">
             for {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:853:5
+              ./content/bt3/bt3.wly:936:5
             </span>
           </span>
           <NoBreak>
@@ -3275,30 +3162,22 @@ const Rest = () => {
             <span class="t-3003-c">
               :
               <span class="t-3003">
-                ./content/bt3/bt3.wly:853:19
+                ./content/bt3/bt3.wly:936:19
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} there is no geometry to look
             <span class="t-3003">
-              ./content/bt3/bt3.wly:853:19
+              ./content/bt3/bt3.wly:936:19
             </span>
           </span>
           {" "}
           {" "}
           <span class="t-3003-c">
-            at and argue about! (Even however informally, as
+            at and argue about!
             <span class="t-3003">
-              ./content/bt3/bt3.wly:854:5
-            </span>
-          </span>
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            we have done.)
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:855:5
+              ./content/bt3/bt3.wly:937:5
             </span>
           </span>
         </OuterP>
@@ -3310,58 +3189,9 @@ const Rest = () => {
         <OuterP>
           <b>
             <span class="t-3003-c">
-              The distance formula in {" "}
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:874:6
-              </span>
-            </span>
-            <Math>
-              $1$
-            </Math>
-            <span class="t-3003-c">
-              {" "} dimension.
-              <span class="t-3003">
-                ./content/bt3/bt3.wly:874:33
-              </span>
-            </span>
-          </b>
-          {" "}{" "}
-          {" "}
-          {" "}
-          <span class="t-3003-c">
-            Just checking:
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:875:5
-            </span>
-          </span>
-        </OuterP>
-        <Pause />
-        <MathBlock>
-          $$
-          \sqrt&#123;(x_1-y_1)^2&#125;=|x_1-y_1|.
-          $$
-          <MathJaxSvgExportTooltip />
-        </MathBlock>
-        <Pause />
-        <OuterP>
-          <span class="t-3003-c">
-            (Checks.)
-            <span class="t-3003">
-              ./content/bt3/bt3.wly:881:5
-            </span>
-          </span>
-        </OuterP>
-      </Section>
-    </>}
-    {visibleRestSections() > 9 && <>
-      <Pause />
-      <Section id="section-11">
-        <OuterP>
-          <b>
-            <span class="t-3003-c">
               Circle equations.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:885:6
+                ./content/bt3/bt3.wly:969:6
               </span>
             </span>
           </b>
@@ -3371,7 +3201,7 @@ const Rest = () => {
           <span class="t-3003-c">
             What does
             <span class="t-3003">
-              ./content/bt3/bt3.wly:886:5
+              ./content/bt3/bt3.wly:970:5
             </span>
           </span>
         </OuterP>
@@ -3387,7 +3217,7 @@ const Rest = () => {
           <span class="t-3003-c">
             mean, in human terms?
             <span class="t-3003">
-              ./content/bt3/bt3.wly:892:5
+              ./content/bt3/bt3.wly:976:5
             </span>
           </span>
         </OuterP>
@@ -3403,7 +3233,7 @@ const Rest = () => {
           <span class="t-3003-c">
             It means that {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:897:5
+              ./content/bt3/bt3.wly:981:5
             </span>
           </span>
           <Math>
@@ -3412,7 +3242,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is at distance {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:897:26
+              ./content/bt3/bt3.wly:981:26
             </span>
           </span>
           <Math>
@@ -3424,7 +3254,7 @@ const Rest = () => {
           <span class="t-3003-c">
             from {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:898:5
+              ./content/bt3/bt3.wly:982:5
             </span>
           </span>
           <NoBreak>
@@ -3434,14 +3264,14 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:898:18
+                ./content/bt3/bt3.wly:982:18
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} I.e., it's the equation of
             <span class="t-3003">
-              ./content/bt3/bt3.wly:898:18
+              ./content/bt3/bt3.wly:982:18
             </span>
           </span>
           {" "}
@@ -3449,7 +3279,7 @@ const Rest = () => {
           <span class="t-3003-c">
             a circle of center {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:899:5
+              ./content/bt3/bt3.wly:983:5
             </span>
           </span>
           <Math>
@@ -3458,7 +3288,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} and radius {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:899:32
+              ./content/bt3/bt3.wly:983:32
             </span>
           </span>
           <NoBreak>
@@ -3468,7 +3298,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:899:48
+                ./content/bt3/bt3.wly:983:48
               </span>
             </span>
           </NoBreak>
@@ -3477,7 +3307,7 @@ const Rest = () => {
           <span class="t-3003-c">
             More generally, the equation of the circle of
             <span class="t-3003">
-              ./content/bt3/bt3.wly:901:5
+              ./content/bt3/bt3.wly:985:5
             </span>
           </span>
           {" "}
@@ -3485,7 +3315,7 @@ const Rest = () => {
           <span class="t-3003-c">
             center {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:902:5
+              ./content/bt3/bt3.wly:986:5
             </span>
           </span>
           <Math>
@@ -3494,7 +3324,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} and radius {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:902:19
+              ./content/bt3/bt3.wly:986:19
             </span>
           </span>
           <Math>
@@ -3503,7 +3333,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is
             <span class="t-3003">
-              ./content/bt3/bt3.wly:902:34
+              ./content/bt3/bt3.wly:986:34
             </span>
           </span>
         </OuterP>
@@ -3519,7 +3349,7 @@ const Rest = () => {
           <span class="t-3003-c">
             for {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:909:5
+              ./content/bt3/bt3.wly:993:5
             </span>
           </span>
           <NoBreak>
@@ -3529,22 +3359,22 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:909:19
+                ./content/bt3/bt3.wly:993:19
               </span>
             </span>
           </NoBreak>
         </OuterP>
       </Section>
     </>}
-    {visibleRestSections() > 10 && <>
+    {visibleRestSections() > 9 && <>
       <Pause />
-      <Section id="section-12">
+      <Section id="section-11">
         <OuterP>
           <b>
             <span class="t-3003-c">
               The unit circle.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:928:6
+                ./content/bt3/bt3.wly:1012:6
               </span>
             </span>
           </b>
@@ -3554,7 +3384,7 @@ const Rest = () => {
           <span class="t-3003-c">
             For the circle of radius {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:929:5
+              ./content/bt3/bt3.wly:1013:5
             </span>
           </span>
           <Math>
@@ -3563,7 +3393,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} centered at
             <span class="t-3003">
-              ./content/bt3/bt3.wly:929:33
+              ./content/bt3/bt3.wly:1013:33
             </span>
           </span>
           {" "}
@@ -3576,28 +3406,28 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:930:12
+                ./content/bt3/bt3.wly:1014:12
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} a.k.a. the {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:930:12
+              ./content/bt3/bt3.wly:1014:12
             </span>
           </span>
           <i>
             <span class="t-3003-c">
               unit circle
               <span class="t-3003">
-                ./content/bt3/bt3.wly:930:26
+                ./content/bt3/bt3.wly:1014:26
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             , this gives
             <span class="t-3003">
-              ./content/bt3/bt3.wly:930:38
+              ./content/bt3/bt3.wly:1014:38
             </span>
           </span>
         </OuterP>
@@ -3613,7 +3443,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Solving for {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:936:5
+              ./content/bt3/bt3.wly:1020:5
             </span>
           </span>
           <NoBreak>
@@ -3623,7 +3453,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:936:20
+                ./content/bt3/bt3.wly:1020:20
               </span>
             </span>
           </NoBreak>
@@ -3640,14 +3470,14 @@ const Rest = () => {
           <span class="t-3003-c">
             The {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:942:5
+              ./content/bt3/bt3.wly:1026:5
             </span>
           </span>
           <NoBreak>
             <span class="t-3003-c">
               “
               <span class="t-3003">
-                ./content/bt3/bt3.wly:942:5
+                ./content/bt3/bt3.wly:1026:5
               </span>
             </span>
             <Math>
@@ -3656,14 +3486,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ”
               <span class="t-3003">
-                ./content/bt3/bt3.wly:942:13
+                ./content/bt3/bt3.wly:1026:13
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} is the top half of the circle,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:942:13
+              ./content/bt3/bt3.wly:1026:13
             </span>
           </span>
           {" "}
@@ -3671,14 +3501,14 @@ const Rest = () => {
           <span class="t-3003-c">
             the {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:943:5
+              ./content/bt3/bt3.wly:1027:5
             </span>
           </span>
           <NoBreak>
             <span class="t-3003-c">
               “
               <span class="t-3003">
-                ./content/bt3/bt3.wly:943:5
+                ./content/bt3/bt3.wly:1027:5
               </span>
             </span>
             <Math>
@@ -3687,14 +3517,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ”
               <span class="t-3003">
-                ./content/bt3/bt3.wly:943:13
+                ./content/bt3/bt3.wly:1027:13
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} is the bottom half:
             <span class="t-3003">
-              ./content/bt3/bt3.wly:943:13
+              ./content/bt3/bt3.wly:1027:13
             </span>
           </span>
         </OuterP>
@@ -3710,7 +3540,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (For {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:948:5
+              ./content/bt3/bt3.wly:1032:5
             </span>
           </span>
           <NoBreak>
@@ -3720,14 +3550,14 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:948:26
+                ./content/bt3/bt3.wly:1032:26
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} Both parties claim
             <span class="t-3003">
-              ./content/bt3/bt3.wly:948:26
+              ./content/bt3/bt3.wly:1032:26
             </span>
           </span>
           {" "}
@@ -3735,7 +3565,7 @@ const Rest = () => {
           <span class="t-3003-c">
             the two endpoints.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:949:5
+              ./content/bt3/bt3.wly:1033:5
             </span>
           </span>
         </OuterP>
@@ -3743,7 +3573,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Solving for {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:951:5
+              ./content/bt3/bt3.wly:1035:5
             </span>
           </span>
           <NoBreak>
@@ -3753,7 +3583,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:951:20
+                ./content/bt3/bt3.wly:1035:20
               </span>
             </span>
           </NoBreak>
@@ -3770,7 +3600,7 @@ const Rest = () => {
           <span class="t-3003-c">
             gives us the other two halves of the circle:
             <span class="t-3003">
-              ./content/bt3/bt3.wly:957:5
+              ./content/bt3/bt3.wly:1041:5
             </span>
           </span>
         </OuterP>
@@ -3783,15 +3613,15 @@ const Rest = () => {
         />
       </Section>
     </>}
-    {visibleRestSections() > 11 && <>
+    {visibleRestSections() > 10 && <>
       <Pause />
-      <Section id="section-13">
+      <Section id="section-12">
         <OuterP>
           <b>
             <span class="t-3003-c">
               Vectors.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:985:6
+                ./content/bt3/bt3.wly:1069:6
               </span>
             </span>
           </b>
@@ -3801,21 +3631,21 @@ const Rest = () => {
           <span class="t-3003-c">
             A {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:986:5
+              ./content/bt3/bt3.wly:1070:5
             </span>
           </span>
           <i>
             <span class="t-3003-c">
               vector
               <span class="t-3003">
-                ./content/bt3/bt3.wly:986:8
+                ./content/bt3/bt3.wly:1070:8
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             {" "} is a point. E.g., the vector
             <span class="t-3003">
-              ./content/bt3/bt3.wly:986:15
+              ./content/bt3/bt3.wly:1070:15
             </span>
           </span>
           {" "}
@@ -3827,7 +3657,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is the point {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:987:12
+              ./content/bt3/bt3.wly:1071:12
             </span>
           </span>
           <NoBreak>
@@ -3837,7 +3667,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:987:33
+                ./content/bt3/bt3.wly:1071:33
               </span>
             </span>
           </NoBreak>
@@ -3846,7 +3676,7 @@ const Rest = () => {
           <span class="t-3003-c">
             However we draw it as follows:
             <span class="t-3003">
-              ./content/bt3/bt3.wly:990:5
+              ./content/bt3/bt3.wly:1074:5
             </span>
           </span>
         </OuterP>
@@ -3862,7 +3692,7 @@ const Rest = () => {
           <span class="t-3003-c">
             ...or as follows:
             <span class="t-3003">
-              ./content/bt3/bt3.wly:995:5
+              ./content/bt3/bt3.wly:1079:5
             </span>
           </span>
         </OuterP>
@@ -3878,7 +3708,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (All four arrows are the vector {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1000:5
+              ./content/bt3/bt3.wly:1084:5
             </span>
           </span>
           <NoBreak>
@@ -3888,7 +3718,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1000:44
+                ./content/bt3/bt3.wly:1084:44
               </span>
             </span>
           </NoBreak>
@@ -3898,7 +3728,7 @@ const Rest = () => {
           <span class="t-3003-c">
             The vector has no opinion of where you
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1001:5
+              ./content/bt3/bt3.wly:1085:5
             </span>
           </span>
           {" "}
@@ -3906,7 +3736,7 @@ const Rest = () => {
           <span class="t-3003-c">
             start. You go {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1002:5
+              ./content/bt3/bt3.wly:1086:5
             </span>
           </span>
           <Math>
@@ -3915,7 +3745,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} to the right, {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1002:22
+              ./content/bt3/bt3.wly:1086:22
             </span>
           </span>
           <Math>
@@ -3924,7 +3754,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} up.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1002:40
+              ./content/bt3/bt3.wly:1086:40
             </span>
           </span>
         </OuterP>
@@ -3932,7 +3762,7 @@ const Rest = () => {
           <span class="t-3003-c">
             To advertise that a point {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1004:5
+              ./content/bt3/bt3.wly:1088:5
             </span>
           </span>
           <Math>
@@ -3941,7 +3771,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is being
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1004:34
+              ./content/bt3/bt3.wly:1088:34
             </span>
           </span>
           {" "}
@@ -3949,7 +3779,7 @@ const Rest = () => {
           <span class="t-3003-c">
             thought of as a vector we sometimes put
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1005:5
+              ./content/bt3/bt3.wly:1089:5
             </span>
           </span>
           {" "}
@@ -3957,7 +3787,7 @@ const Rest = () => {
           <span class="t-3003-c">
             a little arrow on top of it, as in {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1006:5
+              ./content/bt3/bt3.wly:1090:5
             </span>
           </span>
           <NoBreak>
@@ -3967,22 +3797,22 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1006:46
+                ./content/bt3/bt3.wly:1090:46
               </span>
             </span>
           </NoBreak>
         </OuterP>
       </Section>
     </>}
-    {visibleRestSections() > 12 && <>
+    {visibleRestSections() > 11 && <>
       <Pause />
-      <Section id="section-14">
+      <Section id="section-13">
         <OuterP>
           <b>
             <span class="t-3003-c">
               Length (“norm”) of a vector.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1010:6
+                ./content/bt3/bt3.wly:1094:6
               </span>
             </span>
           </b>
@@ -3992,7 +3822,7 @@ const Rest = () => {
           <span class="t-3003-c">
             The length of {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1011:5
+              ./content/bt3/bt3.wly:1095:5
             </span>
           </span>
           <Math>
@@ -4001,7 +3831,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1011:26
+              ./content/bt3/bt3.wly:1095:26
             </span>
           </span>
         </OuterP>
@@ -4017,7 +3847,7 @@ const Rest = () => {
           <span class="t-3003-c">
             because this is the length of the arrow.
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1017:5
+              ./content/bt3/bt3.wly:1101:5
             </span>
           </span>
           {" "}
@@ -4025,7 +3855,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (Any one of the four.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1018:5
+              ./content/bt3/bt3.wly:1102:5
             </span>
           </span>
         </OuterP>
@@ -4033,7 +3863,7 @@ const Rest = () => {
           <span class="t-3003-c">
             The length of a vector {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1020:5
+              ./content/bt3/bt3.wly:1104:5
             </span>
           </span>
           <Math>
@@ -4042,7 +3872,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} is written {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1020:34
+              ./content/bt3/bt3.wly:1104:34
             </span>
           </span>
           <NoBreak>
@@ -4052,7 +3882,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1020:62
+                ./content/bt3/bt3.wly:1104:62
               </span>
             </span>
           </NoBreak>
@@ -4062,7 +3892,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Thus for {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1022:5
+              ./content/bt3/bt3.wly:1106:5
             </span>
           </span>
           <NoBreak>
@@ -4072,7 +3902,7 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1022:37
+                ./content/bt3/bt3.wly:1106:37
               </span>
             </span>
           </NoBreak>
@@ -4089,7 +3919,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by the distance formula, the other point
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1028:5
+              ./content/bt3/bt3.wly:1112:5
             </span>
           </span>
           {" "}
@@ -4097,7 +3927,7 @@ const Rest = () => {
           <span class="t-3003-c">
             being {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1029:5
+              ./content/bt3/bt3.wly:1113:5
             </span>
           </span>
           <NoBreak>
@@ -4107,7 +3937,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1029:25
+                ./content/bt3/bt3.wly:1113:25
               </span>
             </span>
           </NoBreak>
@@ -4118,14 +3948,14 @@ const Rest = () => {
             <span class="t-3003-c">
               Vocabulary.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1033:6
+                ./content/bt3/bt3.wly:1117:6
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             {" "} The length of a vector is also
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1033:18
+              ./content/bt3/bt3.wly:1117:18
             </span>
           </span>
           {" "}
@@ -4133,35 +3963,35 @@ const Rest = () => {
           <span class="t-3003-c">
             called its {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1034:5
+              ./content/bt3/bt3.wly:1118:5
             </span>
           </span>
           <i>
             <span class="t-3003-c">
               norm
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1034:17
+                ./content/bt3/bt3.wly:1118:17
               </span>
             </span>
           </i>
           <span class="t-3003-c">
             .
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1034:22
+              ./content/bt3/bt3.wly:1118:22
             </span>
           </span>
         </OuterP>
       </Section>
     </>}
-    {visibleRestSections() > 13 && <>
+    {visibleRestSections() > 12 && <>
       <Pause />
-      <Section id="section-15">
+      <Section id="section-14">
         <OuterP>
           <b>
             <span class="t-3003-c">
               Orthogonality of vectors.
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1111:6
+                ./content/bt3/bt3.wly:1195:6
               </span>
             </span>
           </b>
@@ -4171,7 +4001,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Are the vectors {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1112:5
+              ./content/bt3/bt3.wly:1196:5
             </span>
           </span>
           <Math>
@@ -4183,7 +4013,7 @@ const Rest = () => {
           <span class="t-3003-c">
             and {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1113:5
+              ./content/bt3/bt3.wly:1197:5
             </span>
           </span>
           <Math>
@@ -4192,7 +4022,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} below orthogonal?
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1113:27
+              ./content/bt3/bt3.wly:1197:27
             </span>
           </span>
         </OuterP>
@@ -4206,7 +4036,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (Tell you later.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1120:5
+              ./content/bt3/bt3.wly:1204:5
             </span>
           </span>
         </OuterP>
@@ -4214,7 +4044,7 @@ const Rest = () => {
           <span class="t-3003-c">
             In perfect generality, {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1122:5
+              ./content/bt3/bt3.wly:1206:5
             </span>
           </span>
           {" "}
@@ -4222,7 +4052,7 @@ const Rest = () => {
           <span class="t-3003-c">
             we can tell if two {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1123:5
+              ./content/bt3/bt3.wly:1207:5
             </span>
           </span>
           <NoBreak>
@@ -4232,14 +4062,14 @@ const Rest = () => {
             <span class="t-3003-c">
               -dimensional
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1123:27
+                ./content/bt3/bt3.wly:1207:27
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} vectors
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1123:27
+              ./content/bt3/bt3.wly:1207:27
             </span>
           </span>
         </OuterP>
@@ -4262,7 +4092,7 @@ const Rest = () => {
           <span class="t-3003-c">
             are orthogonal
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1137:5
+              ./content/bt3/bt3.wly:1221:5
             </span>
           </span>
           {" "}
@@ -4270,7 +4100,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by applying the converse of the Pythagorean
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1138:5
+              ./content/bt3/bt3.wly:1222:5
             </span>
           </span>
           {" "}
@@ -4278,7 +4108,7 @@ const Rest = () => {
           <span class="t-3003-c">
             Theorem. Use the triangle {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1139:5
+              ./content/bt3/bt3.wly:1223:5
             </span>
           </span>
           <Math>
@@ -4287,7 +4117,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} with
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1139:36
+              ./content/bt3/bt3.wly:1223:36
             </span>
           </span>
           {" "}
@@ -4300,14 +4130,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1141:14
+                ./content/bt3/bt3.wly:1225:14
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1141:14
+              ./content/bt3/bt3.wly:1225:14
             </span>
           </span>
           <NoBreak>
@@ -4317,7 +4147,7 @@ const Rest = () => {
             <span class="t-3003-c">
               :
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1141:25
+                ./content/bt3/bt3.wly:1225:25
               </span>
             </span>
           </NoBreak>
@@ -4334,7 +4164,7 @@ const Rest = () => {
           <span class="t-3003-c">
             By the converse,
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1146:5
+              ./content/bt3/bt3.wly:1230:5
             </span>
           </span>
           {" "}
@@ -4342,7 +4172,7 @@ const Rest = () => {
           <span class="t-3003-c">
             the triangle has a right angle at {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1147:5
+              ./content/bt3/bt3.wly:1231:5
             </span>
           </span>
           <Math>
@@ -4351,7 +4181,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} if and only if
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1147:42
+              ./content/bt3/bt3.wly:1231:42
             </span>
           </span>
         </OuterP>
@@ -4367,7 +4197,7 @@ const Rest = () => {
           <span class="t-3003-c">
             and
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1154:5
+              ./content/bt3/bt3.wly:1238:5
             </span>
           </span>
         </OuterP>
@@ -4390,7 +4220,7 @@ const Rest = () => {
           <span class="t-3003-c">
             and
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1163:5
+              ./content/bt3/bt3.wly:1247:5
             </span>
           </span>
         </OuterP>
@@ -4406,7 +4236,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by the distance formula, {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1169:5
+              ./content/bt3/bt3.wly:1253:5
             </span>
           </span>
           {" "}
@@ -4414,7 +4244,7 @@ const Rest = () => {
           <span class="t-3003-c">
             so the triangle has a right angle at {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1170:5
+              ./content/bt3/bt3.wly:1254:5
             </span>
           </span>
           <Math>
@@ -4423,7 +4253,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} if and only if
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1170:45
+              ./content/bt3/bt3.wly:1254:45
             </span>
           </span>
         </OuterP>
@@ -4439,7 +4269,7 @@ const Rest = () => {
           <span class="t-3003-c">
             in terms of the coordinates. {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1179:5
+              ./content/bt3/bt3.wly:1263:5
             </span>
           </span>
           {" "}
@@ -4447,7 +4277,7 @@ const Rest = () => {
           <span class="t-3003-c">
             But
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1180:5
+              ./content/bt3/bt3.wly:1264:5
             </span>
           </span>
         </OuterP>
@@ -4456,7 +4286,7 @@ const Rest = () => {
           <span class="t-3003-c">
             THIS SIMPLIFIES TO
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1182:7
+              ./content/bt3/bt3.wly:1266:7
             </span>
           </span>
         </CentralDisplay>
@@ -4472,7 +4302,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by algebra; or—FINAL FORM—if and only if
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1190:5
+              ./content/bt3/bt3.wly:1274:5
             </span>
           </span>
         </OuterP>
@@ -4488,7 +4318,7 @@ const Rest = () => {
           <span class="t-3003-c">
             by dividing by {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1199:5
+              ./content/bt3/bt3.wly:1283:5
             </span>
           </span>
           <NoBreak>
@@ -4498,14 +4328,14 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1199:24
+                ./content/bt3/bt3.wly:1283:24
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} Thus
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1199:24
+              ./content/bt3/bt3.wly:1283:24
             </span>
           </span>
         </OuterP>
@@ -4514,7 +4344,7 @@ const Rest = () => {
           <span class="t-3003-c">
             vectors {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1201:7
+              ./content/bt3/bt3.wly:1285:7
             </span>
           </span>
           <NoBreak>
@@ -4524,14 +4354,14 @@ const Rest = () => {
             <span class="t-3003-c">
               ,
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1201:21
+                ./content/bt3/bt3.wly:1285:21
               </span>
             </span>
           </NoBreak>
           <span class="t-3003-c">
             {" "} {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1201:21
+              ./content/bt3/bt3.wly:1285:21
             </span>
           </span>
           <Math>
@@ -4540,14 +4370,14 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} are orthogonal
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1201:29
+              ./content/bt3/bt3.wly:1285:29
             </span>
           </span>
           <br />
           <span class="t-3003-c">
             if and only if their dot product is 0
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1203:5
+              ./content/bt3/bt3.wly:1287:5
             </span>
           </span>
         </CentralDisplayItalic>
@@ -4556,7 +4386,7 @@ const Rest = () => {
           <span class="t-3003-c">
             because, indeed, {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1205:5
+              ./content/bt3/bt3.wly:1289:5
             </span>
           </span>
           <Math>
@@ -4568,7 +4398,7 @@ const Rest = () => {
           <span class="t-3003-c">
             is called the
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1206:5
+              ./content/bt3/bt3.wly:1290:5
             </span>
           </span>
         </OuterP>
@@ -4577,7 +4407,7 @@ const Rest = () => {
           <span class="t-3003-c">
             dot product
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1208:7
+              ./content/bt3/bt3.wly:1292:7
             </span>
           </span>
         </CentralDisplayItalic>
@@ -4586,7 +4416,7 @@ const Rest = () => {
           <span class="t-3003-c">
             of {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1210:5
+              ./content/bt3/bt3.wly:1294:5
             </span>
           </span>
           <Math>
@@ -4595,7 +4425,7 @@ const Rest = () => {
           <span class="t-3003-c">
             {" "} and {" "}
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1210:35
+              ./content/bt3/bt3.wly:1294:35
             </span>
           </span>
           <NoBreak>
@@ -4605,7 +4435,7 @@ const Rest = () => {
             <span class="t-3003-c">
               .
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1210:67
+                ./content/bt3/bt3.wly:1294:67
               </span>
             </span>
           </NoBreak>
@@ -4615,7 +4445,7 @@ const Rest = () => {
           <span class="t-3003-c">
             (Just a piece of terminology.)
             <span class="t-3003">
-              ./content/bt3/bt3.wly:1211:5
+              ./content/bt3/bt3.wly:1295:5
             </span>
           </span>
         </OuterP>
@@ -4631,7 +4461,7 @@ const Rest = () => {
             <span class="t-3003-c">
               The dot product of {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1214:9
+                ./content/bt3/bt3.wly:1298:9
               </span>
             </span>
             {" "}
@@ -4644,14 +4474,14 @@ const Rest = () => {
               <span class="t-3003-c">
                 ,
                 <span class="t-3003">
-                  ./content/bt3/bt3.wly:1216:25
+                  ./content/bt3/bt3.wly:1300:25
                 </span>
               </span>
             </NoBreak>
             <span class="t-3003-c">
               {" "} {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1216:25
+                ./content/bt3/bt3.wly:1300:25
               </span>
             </span>
             <Math>
@@ -4660,7 +4490,7 @@ const Rest = () => {
             <span class="t-3003-c">
               {" "} {" "}
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1216:45
+                ./content/bt3/bt3.wly:1300:45
               </span>
             </span>
             {" "}
@@ -4668,7 +4498,7 @@ const Rest = () => {
             <span class="t-3003-c">
               is
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1218:9
+                ./content/bt3/bt3.wly:1302:9
               </span>
             </span>
           </OuterP>
@@ -4684,7 +4514,7 @@ const Rest = () => {
             <span class="t-3003-c">
               so these vectors
               <span class="t-3003">
-                ./content/bt3/bt3.wly:1224:9
+                ./content/bt3/bt3.wly:1308:9
               </span>
             </span>
           </OuterP>
