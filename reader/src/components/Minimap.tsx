@@ -16,7 +16,7 @@ import {
 } from "~/constants";
 import useOnMobile from "~/hooks/useOnMobile";
 import { useGlobalContext } from "~/store/StoreProvider";
-import { minimapGeometry } from "~/utils/minimapGeometry";
+import { edgeScrollSpeed, minimapGeometry, type MinimapPosition } from "~/utils/minimapGeometry";
 
 type Kind = "text" | "title" | "math" | "image" | "section";
 type Rect = {
@@ -212,14 +212,15 @@ const MinimapBody = (props: {
   // it must never reposition either of them. The red marker tracks anchorY.
   // The anchor is only a reference: leaving keeps the last previewed position.
   let scrub: { anchorY: number; offset: number } | null = null;
+  let released: MinimapPosition | undefined;
   let cursorY = 0; // rectangle centre; held during a leftward exit gesture
   let previousPointer: { x: number; y: number } | null = null;
   let holdingForExit = false;
   const [inArrowZone, setInArrowZone] = createSignal(false);
   let autoScrollFrame: number | undefined;
   let autoScrollTime: number | undefined;
-  const arrowZoneScrollSpeed = 120; // base minimap CSS pixels per second
-  let arrowZoneSpeedMultiplier = 1;
+  const bottomZoneHeight = 30;
+  let edgeSpeed = 0; // signed minimap CSS pixels per second
   const exitConeSlope = Math.tan(Math.PI / 6);
   let sections: SectionMark[] = [];
   const watchedImages = new WeakSet<HTMLImageElement>();
@@ -245,25 +246,32 @@ const MinimapBody = (props: {
   const mappedPageHeight = () => Math.max(minimapHeight(), pageHeight - HEADER_HEIGHT);
   // Clamp against the complete document, not the painted content or the
   // visible minimap slice. Trailing blank page space remains navigable.
-  const hoverScrollY = () =>
-    Math.min(
+  const hoverScrollY = () => {
+    // A partially off-track rectangle would have to move backwards to
+    // reach the nearest endpoint after release.
+    const height = minimapHeight();
+    const half = height * sy / 2;
+    const center = Math.max(half, Math.min(cursorY, height - half));
+    return Math.min(
       Math.max(0, pageHeight - store.innerHeight),
-      Math.max(0, (cursorY + (scrub?.offset ?? 0)) / sy - minimapHeight() / 2),
+      Math.max(0, (center - half + (scrub?.offset ?? 0)) / sy),
     );
-  const geometry = () =>
-    scrub
-      ? {
-          offset: scrub.offset,
-          sliderTop: hoverScrollY() * sy - scrub.offset,
-          sliderHeight: minimapHeight() * sy,
-        }
-      : minimapGeometry(
-          window.scrollY,
-          mappedPageHeight(),
-          minimapHeight(),
-          minimapHeight(),
-          sy,
-        );
+  };
+
+  const geometry = () => {
+    const height = minimapHeight();
+    const y = window.scrollY;
+    // Use the browser's actual (possibly rounded) scroll position both
+    // during hover and on release, so the two frames agree at the edges.
+    const previous = scrub ? { scrollY: y, offset: scrub.offset } : released;
+    const g = minimapGeometry(y, mappedPageHeight(), height, height, sy, previous);
+    if (!scrub && released) {
+      released = y <= 0 || y >= pageHeight - store.innerHeight
+        ? undefined
+        : { scrollY: y, offset: g.offset };
+    }
+    return g;
+  };
 
   const frame = () => {
     frameId = undefined;
@@ -399,7 +407,6 @@ const MinimapBody = (props: {
   };
 
   const onPointerMove = (e: PointerEvent) => {
-    stopArrowScroll();
     startScrub();
     const previous = previousPointer;
     previousPointer = { x: e.clientX, y: e.clientY };
@@ -412,17 +419,30 @@ const MinimapBody = (props: {
     } else {
       holdingForExit = false;
     }
-    if (holdingForExit) return;
-    cursorY = localY(e);
-    followCursor();
+    if (holdingForExit) {
+      stopEdgeScroll();
+      return;
+    }
+    followMinimapPointer(localY(e));
   };
 
-  // Wheel deltas move only the map beneath the stationary cursor. Discard
-  // overflow at either boundary: reaching the page ends requires mouse motion.
+  const maxMapOffset = () => Math.max(0, mappedPageHeight() * sy - minimapHeight());
+
+  const followMinimapPointer = (y: number) => {
+    const depth = y - (minimapHeight() - bottomZoneHeight);
+    if (depth >= 0 && maxMapOffset() > 0) {
+      startEdgeScroll(edgeScrollSpeed(depth, bottomZoneHeight));
+    } else {
+      stopEdgeScroll();
+      cursorY = y;
+      followCursor();
+    }
+  };
+
+  // Wheel deltas move only the map beneath the stationary cursor.
   const onWheel = (e: WheelEvent) => {
     e.preventDefault();
     startScrub();
-    if (!holdingForExit) cursorY = localY(e);
     const delta =
       e.deltaY *
       (e.deltaMode === 1
@@ -430,42 +450,58 @@ const MinimapBody = (props: {
         : e.deltaMode === 2
           ? minimapHeight()
           : 1);
-    const maxOffset = Math.max(0, mappedPageHeight() * sy - minimapHeight());
-    scrub!.offset = Math.min(maxOffset, Math.max(0, scrub!.offset + delta));
-    followCursor();
+    scrub!.offset = Math.min(maxMapOffset(), Math.max(0, scrub!.offset + delta));
+    if (holdingForExit) followCursor();
+    else followMinimapPointer(localY(e));
   };
 
   const finishScrub = () => {
-    stopArrowScroll();
+    stopEdgeScroll();
     previousPointer = null;
     holdingForExit = false;
     setTip(null);
     if (!scrub) return;
+    released = { scrollY: window.scrollY, offset: scrub.offset };
     scrub = null;
     scheduleFrame();
   };
 
-  const stopArrowScroll = () => {
+  const stopEdgeScroll = () => {
     if (autoScrollFrame !== undefined) cancelAnimationFrame(autoScrollFrame);
     autoScrollFrame = undefined;
     autoScrollTime = undefined;
     setInArrowZone(false);
   };
 
-  const stepArrowScroll = (time: number) => {
+  const followEdge = () => {
+    const height = minimapHeight();
+    const half = height * sy / 2;
+    cursorY = edgeSpeed < 0 ? half : height - half;
+    followCursor();
+    if (edgeSpeed < 0 && scrub!.offset <= 0) {
+      finishScrub();
+    } else if (edgeSpeed > 0 && scrub!.offset >= maxMapOffset()) {
+      // The bottom zone is still inside the minimap. Keep hover active.
+      stopEdgeScroll();
+    } else if (autoScrollFrame === undefined) {
+      autoScrollFrame = requestAnimationFrame(stepEdgeScroll);
+    }
+  };
+
+  const startEdgeScroll = (speed: number) => {
+    edgeSpeed = speed;
+    setInArrowZone(speed < 0);
+    followEdge();
+  };
+
+  const stepEdgeScroll = (time: number) => {
     autoScrollFrame = undefined;
-    if (!scrub || !inArrowZone()) return;
+    if (!scrub) return;
     const elapsed = autoScrollTime === undefined ? 0 : Math.min(50, time - autoScrollTime);
     autoScrollTime = time;
-    scrub.offset = Math.max(0, scrub.offset - arrowZoneScrollSpeed * arrowZoneSpeedMultiplier * elapsed / 1000);
-    // Keep the rectangle's top at the visible minimap's top, not its centre.
-    cursorY = minimapHeight() * sy / 2;
-    followCursor();
-    if (scrub.offset === 0) {
-      finishScrub();
-      return;
-    }
-    autoScrollFrame = requestAnimationFrame(stepArrowScroll);
+    const next = scrub.offset + edgeSpeed * elapsed / 1000;
+    scrub.offset = Math.max(0, Math.min(maxMapOffset(), next));
+    followEdge();
   };
 
   const trackExtendedZone = (e: { clientX: number; clientY: number }) => {
@@ -473,21 +509,12 @@ const MinimapBody = (props: {
     const rect = root.getBoundingClientRect();
     const insideWidth = e.clientX >= rect.left && e.clientX < rect.right;
     if (insideWidth && e.clientY >= 0 && e.clientY < rect.top) {
-      arrowZoneSpeedMultiplier = 1 + 9 * Math.max(0, Math.min(1, (rect.top - e.clientY) / rect.top));
       previousPointer = null;
       holdingForExit = false;
-      cursorY = minimapHeight() * sy / 2;
-      followCursor();
-      if (scrub.offset <= 0) {
-        finishScrub();
-      } else {
-        setInArrowZone(true);
-        if (autoScrollFrame === undefined) {
-          autoScrollFrame = requestAnimationFrame(stepArrowScroll);
-        }
-      }
+      startEdgeScroll(-edgeScrollSpeed(rect.top - e.clientY, rect.top));
     } else if (insideWidth && e.clientY >= rect.top && e.clientY < rect.bottom) {
-      stopArrowScroll();
+      // Pointer events inside the panel already manage the bottom zone.
+      if (inArrowZone()) stopEdgeScroll();
     } else {
       finishScrub();
     }
@@ -501,13 +528,17 @@ const MinimapBody = (props: {
     window.addEventListener("pointerout", leaveWindow);
     window.addEventListener("blur", finishScrub);
     onCleanup(() => {
-      stopArrowScroll();
+      stopEdgeScroll();
       window.removeEventListener("pointermove", trackExtendedZone);
       window.removeEventListener("pointerout", leaveWindow);
       window.removeEventListener("blur", finishScrub);
     });
   });
-  createEffect(on(() => store.pending_route_started_at, finishScrub, { defer: true }));
+  createEffect(on(() => store.pending_route_started_at, () => {
+    finishScrub();
+    released = undefined;
+    scheduleFrame();
+  }, { defer: true }));
 
   return (
     <div

@@ -1,4 +1,5 @@
 import { createSignal } from "solid-js";
+import { normalizeMathJaxSvg } from "./normalizeMathJaxSvg";
 
 const measuredSvgScale = (
   svg: SVGSVGElement,
@@ -45,7 +46,7 @@ const serializeStandaloneMathJaxSvg = (svg: SVGSVGElement) => {
     }
   }
 
-  const firstGroup = clone.querySelector("g");
+  const firstGroup = clone.querySelector(":scope > g");
   if (firstGroup) {
     const transform = firstGroup.getAttribute("transform");
     firstGroup.setAttribute(
@@ -54,6 +55,7 @@ const serializeStandaloneMathJaxSvg = (svg: SVGSVGElement) => {
     );
   }
 
+  normalizeMathJaxSvg(clone);
   return `<?xml version="1.0" encoding="UTF-8"?>\n${new XMLSerializer().serializeToString(clone)}\n`;
 };
 
@@ -110,7 +112,8 @@ const MathJaxSvgExportTooltip = () => {
       );
       setWrittenPath(result.path);
       setStatus("written");
-    } catch {
+    } catch (error) {
+      console.error("MathJax SVG export failed", error);
       setStatus("error");
     }
   };

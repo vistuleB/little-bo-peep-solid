@@ -1,41 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="383" height="239" viewBox="0 0 383 239" role="img" aria-labelledby="title" aria-describedby="description">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg32" sodipodi:docname="three_arrows.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <sodipodi:namedview id="namedview32" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.3785901" inkscape:cx="178.08049" inkscape:cy="91.397728" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="labels" />
     <title id="title">Three drawings of one vector</title>
     <desc id="description">Each arrow goes one square to the right and three up, starting at a different grid point.</desc>
-    <defs>
-        <path id="TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
-        <path id="TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+    <defs id="defs1">
+        <path id="TEX-I-1D465" d="m 52,289 q 7,42 54,97 47,55 116,56 35,0 64,-18 29,-18 43,-45 42,63 101,63 37,0 64,-22 27,-22 28,-59 0,-29 -14,-47 -14,-18 -27,-22 -13,-4 -23,-4 -19,0 -31,11 -12,11 -12,29 0,46 50,63 -11,13 -40,13 -13,0 -19,-2 -38,-16 -56,-66 -60,-221 -60,-258 0,-28 16,-40 16,-12 35,-12 37,0 73,33 36,33 49,81 3,10 6,11 3,1 16,2 h 4 q 15,0 15,-8 0,-1 -2,-11 Q 486,77 440,33 394,-11 333,-11 263,-11 227,52 186,-10 133,-10 h -6 q -49,0 -70,26 -21,26 -22,55 0,32 19,52 19,20 45,20 43,0 43,-42 Q 142,81 130,66 118,51 107,46 96,41 94,41 l -3,-1 q 0,-1 6,-4 6,-3 16,-7 10,-4 19,-3 36,0 62,45 9,16 23,68 14,52 28,108 14,56 16,66 5,27 5,39 0,28 -15,40 -15,12 -34,12 -40,0 -75,-32 -35,-32 -49,-82 -2,-9 -5,-10 -3,-1 -16,-2 H 58 q -6,6 -6,11 z" />
+        <path id="TEX-I-1D466" d="m 21,287 q 0,14 15,48 15,34 48,71 33,37 74,36 41,0 66,-23 25,-23 26,-64 -2,-19 -3,-21 0,-3 -16,-46 -16,-43 -33,-97 -17,-54 -16,-86 0,-43 14,-60 14,-17 42,-18 23,0 43,11 20,11 31,23 11,12 27,33 0,1 5,20 5,19 14,59 9,40 19,74 38,150 42,157 13,27 43,27 13,0 21,-7 8,-7 11,-12 3,-5 2,-9 0,-13 -49,-210 -49,-197 -56,-216 -28,-83 -97,-132 -69,-49 -138,-50 -45,0 -79,22 -34,22 -34,66 0,22 7,37 7,15 19,22 12,7 20,10 8,3 17,3 44,0 44,-42 0,-20 -12,-35 -12,-15 -23,-20 -11,-5 -13,-5 l -3,-1 q 2,-5 19,-12 17,-7 34,-7 h 8 q 17,0 26,2 33,9 61,38 28,29 43,62 15,33 23,56 8,23 8,30 l -6,-4 q -6,-4 -19,-11 -13,-7 -26,-12 -20,-5 -39,-5 -46,0 -81,22 -35,22 -46,71 -1,7 -1,31 0,57 35,149 35,92 35,117 0,1 0,2 0,9 0,12 0,3 -4,7 -4,4 -11,4 h -4 Q 131,404 112,385 93,366 82,344 71,322 65,302 59,282 57,280 55,278 41,278 H 27 q -6,6 -6,9 z" />
     </defs>
     <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
-        <path d="M 32 19 L 32 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 64 19 L 64 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 96 19 L 96 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 128 19 L 128 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 160 19 L 160 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 192 19 L 192 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 224 19 L 224 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 256 19 L 256 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 288 19 L 288 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 320 19 L 320 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 352 19 L 352 229" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 46 L 363 46" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 78 L 363 78" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 110 L 363 110" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 142 L 363 142" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 174 L 363 174" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 206 L 363 206" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 174 L 354 174" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 348.52 176.45 L 354 174 L 348.52 171.55" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 160 230 L 160 17" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 162.45 22.48 L 160 17 L 157.55 22.48" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 160 174 L 192 78" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 192.88 86.96 L 192 78 L 185.92 84.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 64 206 L 96 110" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 96.88 118.96 L 96 110 L 89.92 116.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 288 142 L 320 46" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 320.88 54.96 L 320 46 L 313.92 52.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 34.901516,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path1" />
+        <path d="M 66.901516,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path2" />
+        <path d="M 98.901516,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path3" />
+        <path d="M 130.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path4" />
+        <path d="M 162.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path5" />
+        <path d="M 194.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path6" />
+        <path d="M 226.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path7" />
+        <path d="M 258.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path8" />
+        <path d="M 290.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path9" />
+        <path d="M 322.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path10" />
+        <path d="M 354.90152,23.352272 V 233.35227" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path11" />
+        <path d="M 12.901516,50.352272 H 365.90152" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path12" />
+        <path d="M 12.901516,82.352272 H 365.90152" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path13" />
+        <path d="M 12.901516,114.35227 H 365.90152" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path14" />
+        <path d="M 12.901516,146.35227 H 365.90152" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path15" />
+        <path d="M 12.901516,178.35227 H 365.90152" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path16" />
+        <path d="M 12.901516,210.35227 H 365.90152" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path17" />
+        <path d="M 12.901516,178.35227 H 374.85372" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path18" sodipodi:nodetypes="cc" />
+        <path d="m 369.37372,180.80227 5.48,-2.45 -5.48,-2.45" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path19" />
+        <path d="M 162.90152,234.35227 V 21.352272" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path20" />
+        <path d="m 165.35152,26.832272 -2.45,-5.48 -2.45,5.48" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path21" />
+        <path d="m 162.90152,178.35227 32,-95.999998" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path22" />
+        <path d="m 195.78152,91.312274 -0.88,-8.960002 -6.08,6.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path23" />
+        <g id="g33" transform="translate(2.9015152,4.3522721)">
+            <path d="M 64,206 96,110" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path24" />
+            <path d="M 96.88,118.96 96,110 l -6.08,6.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path25" />
+        </g>
+        <path d="m 290.90152,146.35227 32,-95.999998" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path26" />
+        <path d="m 323.78152,59.312272 -0.88,-8.96 -6.08,6.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path27" />
+        <g id="g34" transform="translate(-29.098484,-59.647728)">
+            <path d="M 64,206 96,110" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path33" />
+            <path d="M 96.88,118.96 96,110 l -6.08,6.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path34" />
+        </g>
     </g>
     <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
-        <g inkscape:label="x" fill="#111" stroke="none" transform="translate(364.14 177.66) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D465" xlink:href="#TEX-I-1D465"></use></g></g></g>
-        <g inkscape:label="y" fill="#111" stroke="none" transform="translate(169.84 14.01) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#TEX-I-1D466"></use></g></g></g>
+        <g inkscape:label="x" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,381.14682,182.01227)" id="g29">
+            <g data-mml-node="math" id="g28">
+                <g data-mml-node="mi" id="g27">
+                    <use data-c="1D465" xlink:href="#TEX-I-1D465" id="use27" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="y" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,159.6847,11.833863)" id="g32">
+            <g data-mml-node="math" id="g31">
+                <g data-mml-node="mi" id="g30">
+                    <use data-c="1D466" xlink:href="#TEX-I-1D466" id="use29" />
+                </g>
+            </g>
+        </g>
     </g>
+    <metadata id="metadata1">
+        <rdf:RDF>
+            <cc:Work rdf:about="">
+                <dc:title>Three drawings of one vector</dc:title>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
 </svg>

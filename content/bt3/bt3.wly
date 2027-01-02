@@ -17,21 +17,24 @@
     |> Image
         src=tmp-images/through_A_65deg_without_orange.svg
         
-    In fact, the angle between a segment
-    of length $0$ and _any other segment_ is defined
-    to be $90^\circ$. (Like it or not.)
-    !! As outrageous and/or childish as this 
-    !! definition may seem, this is _truly_ how we 
-    !! define the angle; specifically: _the angle 
+    !! As outrageous and/or childish as this
+    !! definition may seem, this is _truly_ how we
+    !! define the angle; specifically: _the angle
     !! between a segment of length $0$ and any other
-    !! segment is defined to be $90^\circ$_. 
-    In particular, the angle between a segment of 
-    length $0$ and itself is $90^\circ$, 
-    as well.
-    !! by the above definition, 
-    !! which is just one of the mysteries of
-    !! the universe.
-    !! that you'll have to get used to!
+    !! segment is defined to be $90^\circ$_. In
+    !! particular, the angle between a segment of
+    !! length $0$ and itself is $90^\circ$ by the
+    !! above definition, which is just one of the
+    !! mysteries of the universe, that you'll have
+    !! to get used to!
+
+    In fact, the angle between a segment of
+    length $0$ and any other segment is defined
+    to be $90^\circ$. (Like it or not.)
+    In particular, the angle between a segment of
+    length $0$ and itself is $90^\circ$, as well,
+    which is just one of the mysteries of the
+    universe, that you'll have to get used to!
     
     |> Pause
         
@@ -57,110 +60,159 @@
     
 |> Section
     *Notation for line segments and distances.*
-    If $P$, $Q$ are two points in $\rr^n$ (= “in the
-    plane or in space”),
+    If $P$, $Q$ are two points in space,
+    !! in $\rr^n$ (= “in the plane or in space”),
     we write, on the one hand,
     
     $$
     PQ
     $$
     
-    for the line segment joining $P$ to $Q$,
+    for the finite line segment joining $P$ to $Q$,
     and, on the other hand,
     
     $$
     \ov{PQ}
     $$
     
-    for the length of that line segment, 
-    a.k.a., the distance
-    !! which is also known as the _distance_ 
-    from $P$ to $Q$!
+    for the length of that line segment, which is
+    also, in other words, the __distance__ from $P$ to $Q$.
+    !! a.k.a., the distance
+    !! !! which is also known as the _distance_ 
+    !! from $P$ to $Q$!
     
-    |> Pause
+    !! |> Pause
         
-    _Nota Bene._ Be it noted that
+    !! _Nota Bene._ Be it noted that
     
-    $$PQ$$
+    !! $$PQ$$
     
-    is _a set of points_.
-    !! : the set of all points that 
-    !! lie directly between $P$ and $Q$! (Possibly a 
-    !! single point, if $P = Q$.)
-    Whereas
+    !! is _a set of points_.
+    !! !! : the set of all points that 
+    !! !! lie directly between $P$ and $Q$! (Possibly a 
+    !! !! single point, if $P = Q$.)
+    !! Whereas
     
-    $$
-    \ov{PQ}
-    $$
+    !! $$
+    !! \ov{PQ}
+    !! $$
     
-    is _a real number_–qualitatively different! 
-    !! Different, different!
-    !! These are qualitatively different!
+    !! is _a real number_–qualitatively different! 
+    !! !! Different, different!
+    !! !! These are qualitatively different!
     
-|> Section
-    *Triangles.*
-    A
+!! |> Section
+!!     *Triangles.*
+!!     A
     
-    __triangle__
+!!     __triangle__
     
-    is a triple
+!!     is a triple
     
-    $$
-    (A, B, C)
-    $$
+!!     $$
+!!     (A, B, C)
+!!     $$
     
-    where $A, B, C \in \rr^n$.
-    !! , i.e., where $A$, $B$ and
-    !! $C$ are points in the plane or in some other-dimensioned
-    !! space. (Such as the line, which is $\rr^1$, or $3$-space,
-    !! which is $\rr^3$.) (Yes: “$\rr^2$” is the plane!)
-    !! $\rr^2$ or in $\rr^n$.
-    (Points in space.)
-    We refer to $A$, $B$, $C$ as the
+!!     where $A, B, C \in \rr^n$.
+!!     !! , i.e., where $A$, $B$ and
+!!     !! $C$ are points in the plane or in some other-dimensioned
+!!     !! space. (Such as the line, which is $\rr^1$, or $3$-space,
+!!     !! which is $\rr^3$.) (Yes: “$\rr^2$” is the plane!)
+!!     !! $\rr^2$ or in $\rr^n$.
+!!     (Points in space.)
+!!     We refer to $A$, $B$, $C$ as the
     
-    __vertices__
+!!     __vertices__
     
-    of the triangle. (Or “corners” if you're in grade school.)
-    From the vertices, we define three other triples:
-    the _sides_, _side lengths_, and _angles_ of the triangle:
+!!     of the triangle.
+!!     (Or “corners” if you're in grade school.)
+!!     From the vertices, we define 
+!!     two more triples: the _sides_ (or _edges_), and _angles_.
+!!     !! three other triples:
+!!     !! the _sides_, _side lengths_, and _angles_ of the triangle:
     
-    $$
-    (A, B, C)
-    $$
-    $$
-    (BC, AC, AB)
-    $$
-    $$
-    (\ov{BC}, \ov{AC}, \ov{AB})
-    $$
-    $$
-    (\alpha, \beta, \gamma)
-    $$
-    (We write ““opposite”” in quotes because the angle is
-    opposite the side, not opposite the _length_ of that side.)
-    !! In a drawing:
-    !! Thus $\alpha$ (“alpha”) ends up at $A$,
-    !! $\beta$ (“beta”) ends up at $B$,
-    !! $\gamma$ (“gamma”) ends up at $C$:
+!!     $$
+!!     (A, B, C)
+!!     $$
+!!     $$
+!!     (BC, AC, AB)
+!!     $$
+!!     !! $$
+!!     !! (\ov{BC}, \ov{AC}, \ov{AB})
+!!     !! $$
+!!     $$
+!!     (\alpha, \beta, \gamma)
+!!     $$
+!!     (Thus $\alpha$ is the angle at $A$, 
+!!     between sides $AB$ and $AC$,
+!!     $\beta$ is the
+!!     angle at $B$, between..., etc—matching “$\alpha$”,
+!!     “$\beta$”, and “$\gamma$” with $A$, $B$, $C$
+!!     is “standard labeling”.)
+!!     !! $\gamma$ is the angle at $C$.)
+!!     !! (We write ““opposite”” in quotes because the angle is
+!!     !! opposite the side, not opposite the _length_ of that side.)
+!!     !! In a drawing:
+!!     !! Thus $\alpha$ (“alpha”) ends up at $A$,
+!!     !! $\beta$ (“beta”) ends up at $B$,
+!!     !! $\gamma$ (“gamma”) ends up at $C$:
     
-    !! |> Image
-    !!     src=tmp-images/what_is_a_triangle.svg
+!!     !! |> Image
+!!     !!     src=tmp-images/what_is_a_triangle.svg
     
-    !! , where we put $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$:
-    !! Or in a slightly
-    !! alternate drawing where we put 
-    !! $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$:
-    !! !! ...or...
+!!     !! , where we put $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$:
+!!     !! Or in a slightly
+!!     !! alternate drawing where we put 
+!!     !! $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$:
+!!     !! !! ...or...
     
-    !! |> Image
+!!     !! |> Image
         
-    !! ...putting $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$.
+!!     !! ...putting $a = \ov{BC}$, $b = \ov{AC}$, $c = \ov{AB}$.
     
-    !! _|
-    !! |> span
-    !!     style=font-size:2em    
-    !!     ~ ~ ~
-    !! |_
+!!     !! _|
+!!     !! |> span
+!!     !!     style=font-size:2em    
+!!     !!     ~ ~ ~
+!!     !! |_
+    
+!!     |> Pause
+        
+!!     _Greek letters._ Be it known that
+    
+!!     $$
+!!     \Huge \alpha
+!!     $$
+    
+!!     is _alpha_, 
+
+!!     $$
+!!     \Huge \beta
+!!     $$
+
+!!     is _beta_, and
+
+!!     $$
+!!     \Huge \gamma
+!!     $$
+    
+!!     is _gamma_—these are like the ‘abc’ of the Greek
+!!     alphabet. 
+!!     !! The ‘ABC’ (uppercase variants) are more
+!!     !! confusing, because uppercase $\alpha$ is actually
+!!     !! just “A”, uppercase $\beta$ is actually just “B”.
+!!     !! Only 
+!!     !! $\gamma$ has a poperly Greek-looking counterpart,
+!!     !! being
+    
+!!     !! $$
+!!     !! \Huge \Gamma
+!!     !! $$
+    
+!!     !! (now “Gamma” with a big ‘G’, hehe).
+    
+!!     !! A little further in the Greek 
+    
 
 !! |> Section
 !!     *Triangles.*
@@ -197,13 +249,32 @@
     |> Image
         src=tmp-images/one_two_three.svg
         
-    The third triangle is special: its
-    angles sum to $270^\circ$. (It is the only
-    triangle with this property.)
+    The third triangle is the only (Euclidean)
+    triangle on Earth whose angles do not sum
+    to $180^\circ$.
+    !! It is very special-special
+    !! its angles sum to $270^\circ$!
+    !! The third triangle is special: its
+    !! angles sum to $270^\circ$. (It is the only
+    !! triangle with this property.)
+    !! For our purposes, 
     
-    For our purposes, a right triangle is _generic_
-    if its vertices are distinct, like the triangle
-    on the left.
+    |> Pause
+    _Vocuabulary._ 
+    A right triangle is
+    
+    __non-degenerate__
+    
+    if, like the first triangle on the left, its vertices
+    are distinct, and
+    !! (The other two are
+    
+    __degenerate__
+    
+    if, like the two other triangles, 
+    one or more pairs of its vertices coincide.
+    !! that is not the case.
+    
 
 !! |> Section
 !!     *“Hypotenuse” and “legs”.*
@@ -247,22 +318,55 @@
 
 |> Section
     *“Hypotenuse” and “legs”.*
-    Picking a right angle of a right triangle,
-    the two sides flanking it are _legs_, the side
-    opposite is a _hypotenuse_:
+    The longest side of a right triangle is its
+    _hypotenuse_:
+    !! here in red:
+    !! Picking a right angle of a right triangle,
+    !! the two sides flanking it are _legs_, the side
+    !! opposite is a _hypotenuse_:
 
     |> Image
+        src=tmp-images/pick_an_angle_v7.svg
         !! src=tmp-images/pick_an_angle.svg
-        src=tmp-images/pick_an_angle_v2.svg
+        !! src=tmp-images/pick_an_angle_v3.svg
+        !! src=tmp-images/pick_an_angle_v6.svg
         
-    (Here $a$, $b$, $c$ are lengths standing in for
-    the sides. You have to imagine that the triangles
-    in the middle, right, are obtained by flattening
-    the triangle on the left.)
+    In the degenerate cases there is more
+    than one choice for the hypotenuse. But in
+    all cases the angle opposite the hypotenuse is
+    a right angle.
+    
+    After the hypotenuse is picked (or uniqueley
+    determined), the two other sides are called 
+    _legs_. (In the above, ‘$a$’ and ‘$b$’.)
+        
+    !! For a degenerate right triangle there is
+    !! more than 1 choice for the right angle;
+    !! pick one; the hypotenuse is again the opposite side:
+    
+    !! !! but the hypotenuse ends up being the longest
+    !! !! side, regardless:
+    
+    !! |> Image
+    !!     src=tmp-images/pick_an_angle_v5.svg 
+        
+    !! ...but no matter which right angle you pick,
+    !! the hypotenuse coincides with the “longest”
+    !! (it might be quite short!) side of the triangle!
+        
+    !! !! (Imagine that $C$ is opposite to $c$, as
+    !! !! would be the case if these triangles were
+    !! !! obtained by squishing the non-degenerate
+    !! !! right triangle above.)
+        
+    !! !! (Here $a$, $b$, $c$ are lengths standing in for
+    !! !! the sides. You have to imagine that the triangles
+    !! !! in the middle, right, are obtained by flattening
+    !! !! the triangle on the left.)
 
-    For a generic right triangle there is no choice:
-    the hypotenuse is the longest side, the legs are
-    the two other sides.    
+    !! !! For a generic right triangle there is no choice:
+    !! !! the hypotenuse is the longest side, the legs are
+    !! !! the two other sides.    
 
 !! |> Section
 !!     *“Hypotenuse” and “legs”.*
@@ -288,7 +392,7 @@
     !! Take a generic right triangle.
     !! Let $a$ and $b$ be the lengths
     !! of the legs, $c$ the length of the hypotenuse:
-    Take a generic right triangle with
+    Take a non-degenerate right triangle with
     side lengths $a$, $b$ and $c$,
     $c$ being the hypotenuse:
     
@@ -313,26 +417,32 @@
     |> Image
         src=tmp-images/four_copies_v2.svg
 
-    The reason this diagram is a key insight is
-    that $c^2$, the area of this square...
+    !! The reason this diagram is a key insight is that 
+    Because $c^2$, the area of this square...
 
-    |> Pause
+    |> Image
+        src=tmp-images/four_copies_c_squared.svg
 
-    ...is determined by these two other areas,
-    given here...
-
-    |> Pause
-
-    ...that are “$a$, $b$-stuff”: the area of the  
+    ...can be computed as...
+    
+    |> Image
+        src=tmp-images/four_copies_both_together.svg
+        
+    ...(“area minus area”), where each of 
+    the two areas is
+    determined by just $a$ and $b$;
+    specifically, the area
     full square on the left, call it $\A_1$, is $(a+b)^2$...
 
-    |> Pause
+    |> Image
+        src=tmp-images/four_copies_A1_area.svg
 
-    ...while the area of the four triangles on
-    the right, that we may collectively call $\A_2$,
-    is $4\cdot{1\over 2}ab$...
+    ...while the area of the four triangles on the right,
+    that we may collectively call $\A_2$, is
+    $4\cdot{1\over 2}ab$...
 
-    |> Pause
+    |> Image
+        src=tmp-images/four_copies_A2_area.svg
 
     ...so altogether,
 
@@ -374,9 +484,84 @@
 
     ...after squaring again!!! The latter equation
     is known as the _Pythagorean theorem_.
+    
+    !! The remaining case is that of a degenerate
+    !! right triangle, for which the drawings can be
+    !! mentally checked. Else see Example 2 below.
+    !! See also Example 2 below.
 
-    |> Pause
 
+    !! |> Section
+    !!     *The Pythagorean Theorem.*
+    !!     Given the lengths $a$, $b$ of the legs,
+    !!     what is the length $c$ of the hypotenuse?
+    
+    !!     |> Image
+    !!         src=tmp-images/four_copies_v2.svg
+    
+    !!     (We've drawn the triangle four times, for
+    !!     reasons that will become apparent.)
+    
+    !!     How big is the square in the middle?
+    
+    !!     Well,
+    
+    !!     $$
+    !!     c^2
+    !!     $$
+    
+    !!     big. How big is the square in the middle
+    !!     in terms of $a$ and $b$?
+    
+    !!     |> Image
+    !!         src=tmp-images/whats_left.svg
+    
+    !!     $$
+    !!     (a+b)^2 - 4\cdot {ab\over 2}
+    !!     $$
+    
+    !!     big!! But this is
+    
+    !!     $$
+    !!     a^2 + 2ab + b^2 - 2ab
+    !!     $$
+    
+    !!     or, in other words,
+    
+    !!     |> Boxed
+    !!         $$
+    !!         c^2 = a^2 + b^2.
+    !!         $$
+    
+    !!     (The _Pythagorean Theorem_.)
+    
+    !!     Oh, why is the square in the middle a square?
+    !!     At any one of its corners we've used up the
+    !!     two other angles of our right triangle, out
+    !!     of $180^\circ$. This leaves a right angle.
+
+    |> Example
+
+        For $a=b=1$ we find $c^2=2$, i.e.,
+        $c=\sqrt{2}$. 
+        !! (The hypotenuse is the
+        !! longest side. Or tied for longest, see
+        !! imminently.)
+
+    |> Example
+
+        For $a=0$ the picture with the four
+        triangles is a bit hard to draw. However
+        $c=b$, and
+
+        $$
+        b^2 = 0^2 + b^2
+        $$
+
+        is correct. (Including for $b=0$.) 
+        This also concludes a loose end of the 
+        proof.
+        
     _Note on dimensions._
     Note that in
 
@@ -396,76 +581,6 @@
     (The square root of an apple squared is an apple.)    
 
 |> Section
-    *The Pythagorean Theorem.*
-    Given the lengths $a$, $b$ of the legs,
-    what is the length $c$ of the hypotenuse?
-
-    |> Image
-        src=tmp-images/four_copies_v2.svg
-
-    (We've drawn the triangle four times, for
-    reasons that will become apparent.)
-
-    How big is the square in the middle?
-
-    Well,
-
-    $$
-    c^2
-    $$
-
-    big. How big is the square in the middle
-    in terms of $a$ and $b$?
-
-    |> Image
-        src=tmp-images/whats_left.svg
-
-    $$
-    (a+b)^2 - 4\cdot {ab\over 2}
-    $$
-
-    big!! But this is
-
-    $$
-    a^2 + 2ab + b^2 - 2ab
-    $$
-
-    or, in other words,
-
-    |> Boxed
-        $$
-        c^2 = a^2 + b^2.
-        $$
-
-    (The _Pythagorean Theorem_.)
-
-    Oh, why is the square in the middle a square?
-    At any one of its corners we've used up the
-    two other angles of our right triangle, out
-    of $180^\circ$. This leaves a right angle.
-
-    |> Example
-
-        For $a=b=1$ we find $c^2=2$, i.e.,
-        $c=\sqrt{2}$. (The hypotenuse is the
-        longest side. Or tied for longest, see
-        imminently.)
-
-    |> Example
-
-        For $a=0$ the picture with the four
-        triangles is a bit hard to draw. However
-        $c=b$, and
-
-        $$
-        b^2 = 0^2 + b^2
-        $$
-
-        is correct. (Including for $b=0$.) This
-        also finishes the proof.
-
-|> Section
-
     *The converse.*
     For an arbitrary triangle, call two of the
     sides $a$ and $b$, the angle in between them
@@ -475,37 +590,92 @@
         src=tmp-images/hinge.svg
 
     Keep $a$, $b$ fixed, open up the angle
-    $\theta$. What happens to $c$?
+    $\theta$ 
+    from $0^\circ$ to $180^\circ$. 
+    (Technically: $a \ne 0$, $b \ne 0$, or else
+    $\theta$ is stuck at $90^\circ$.)
+    What happens to $c$?
+    !! Then $c$ grows larger and larger with $\theta$.
 
-    (It gets longer.)
-
+    It grows larger and larger with $\theta$.
+    !! It grows larger.
+    
     In particular, there's only one occasion
     on which $c^2$ can equal $a^2+b^2$, and
-    we know of one such occasion, namely
+    we know one such occasion, namely
     $\theta=90^\circ$. Thus
 
     _|if $c^2=a^2+b^2$ then $\theta=90^\circ$|_
 
     which is the _converse_ of the Pythagorean
-    Theorem. Actually we've just obtained the
-    entire
+    Theorem. (Compare with
+    
+    _|if $\theta=90^\circ$ then $c^2=a^2+b^2$|_
+    
+    that is the _original_ Pythagorean Theorem.)
+    Actually, 
+    !! we can state the
+    we've just obtained the entire
 
     __Tripartite Classification™__
 
     |> Boxed
         $$
         \begin{aligned}
-        c^2 &< a^2+b^2 &&\iff \theta < 90^\circ \\
-        c^2 &= a^2+b^2 &&\iff \theta = 90^\circ \\
-        c^2 &> a^2+b^2 &&\iff \theta > 90^\circ.
+        c^2 &< a^2+b^2 & \iff & \theta < 90^\circ \\
+        c^2 &= a^2+b^2 & \iff & \theta = 90^\circ \\
+        c^2 &> a^2+b^2 & \iff & \theta > 90^\circ.
         \end{aligned}
         $$
 
-    (“$\iff$” means “if and only if”.)
+    (“$\iff$” means “if and only if”), that also
+    holds if $a = 0$ or $b = 0$, in which case
+    you're (we're?) stuck on the second line of the table,
+    on either side of the “$\iff$”.
 
-    If $a$ or $b$ is $0$ you can't open up
-    the angle. In this case you're stuck on
-    line $2$, on both sides of the “$\iff$”.
+    !! If $a$ or $b$ is $0$ you can't open up
+    !! the angle. In this case you're stuck on
+    !! line $2$, on both sides of the “$\iff$”.
+
+    !! For an arbitrary triangle, call two of the
+    !! sides $a$ and $b$, the angle in between them
+    !! $\theta$, and the remaining side $c$.
+
+    !! |> Image
+    !!     src=tmp-images/hinge.svg
+
+    !! Keep $a$, $b$ fixed, open up the angle
+    !! $\theta$. What happens to $c$?
+
+    !! (It gets longer.)
+
+    !! In particular, there's only one occasion
+    !! on which $c^2$ can equal $a^2+b^2$, and
+    !! we know of one such occasion, namely
+    !! $\theta=90^\circ$. Thus
+
+    !! _|if $c^2=a^2+b^2$ then $\theta=90^\circ$|_
+
+    !! which is the _converse_ of the Pythagorean
+    !! Theorem. Actually we've just obtained the
+    !! entire
+
+    !! __Tripartite Classification™__
+
+    !! |> Boxed
+    !!     $$
+    !!     \begin{aligned}
+    !!     c^2 &< a^2+b^2 &&\iff \theta < 90^\circ \\
+    !!     c^2 &= a^2+b^2 &&\iff \theta = 90^\circ \\
+    !!     c^2 &> a^2+b^2 &&\iff \theta > 90^\circ.
+    !!     \end{aligned}
+    !!     $$
+
+    !! (“$\iff$” means “if and only if”.)
+
+    !! If $a$ or $b$ is $0$ you can't open up
+    !! the angle. In this case you're stuck on
+    !! line $2$, on both sides of the “$\iff$”.
 
     |> Example
 
@@ -558,31 +728,73 @@
     x_2-x_1
     $$
 
-    ...oops, in our picture this is negative.
-    Well, the _square_ of its length is
-    $(x_2-x_1)^2$, in anybody's picture.
-    Similarly for the vertical leg. So
+    ...oops. Not. In our picture this is negative!
+    But: the _square_ of its length is
+    $(x_2-x_1)^2$, 
+    in ours or anyone's picture [minus times minus is plus],
+    and that's all we need for the Pythagorean Theorem.
+    So
+    !! Similarly for the vertical leg, so
+    !! in anybody's picture.
+    !! Similarly for the vertical leg. 
+    !! So
 
     |> Boxed
         $$
-        \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.
+        \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}
         $$
 
-    (And if $x_1=x_2$? We've gone to some
-    lengths to make sure we still have a
-    right triangle.)
+    by reasoning similarly for the vertical
+    leg.
+    !! , regardless of the exact values of $x_1$,
+    !! $x_2$, $y_1$, $y_2$.
+    We refer to this as the
+    _formula for Cartesian distance in
+    the plane_ (or is it _distance in the
+    Cartesian plane_??), or
+    __distance formula__
+    for short.
+    !! (And if $x_1=x_2$? We've gone to some
+    !! lengths to make sure we still have a
+    !! right triangle.)
 
 |> Section
 
     *The distance formula in $3$ dimensions.*
     To get from $P=(x_1,y_1,z_1)$ to
     $Q=(x_2,y_2,z_2)$, go first to
-    $R=(x_2,y_2,z_1)$, then take the elevator:
+    $R=(x_2,y_2,z_1)$, then up, or down,
+    depending on if $z_2 > z_1$, or not (but, 
+    in our picture, up):
+    !! take the elevator:
 
     |> Image
-        src=tmp-images/elevator.svg
+        src=tmp-images/elevator_v2.svg
 
-    By Pythagoras,
+    !! By the Pythagorean Theorem,
+
+    !! $$
+    !! \overline{PQ}^2 = \overline{PR}^2+(z_2-z_1)^2
+    !! $$
+    
+    !! but
+
+    !! $$
+    !! \overline{PR}^2 = (x_2-x_1)^2 + (y_2-y_1)^2
+    !! $$
+    
+    !! by the preceding section, so
+    
+    !! |> Boxed
+    !!     $$
+    !!     \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
+    !!     $$
+        
+    !! which is 
+    !! the distance formula for $3$ dimensions.
+    !! !! a $3$-dimensional distance formula.
+
+    By the Pythagorean Theorem,
 
     $$
     \overline{PQ}^2 = \overline{PR}^2+(z_2-z_1)^2.
@@ -594,8 +806,11 @@
 
     |> Boxed
         $$
-        \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}.
+        \overline{PQ}=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
         $$
+
+    which is 
+    the distance formula for $3$ dimensions.
 
 |> Section
 
@@ -607,14 +822,14 @@
     $$
 
     be two points in $\rr^n$ (i.e., two lists of
-    $n$ real numbers apiece). Then
+    $n$ real numbers apiece). Then we define
 
     |> Boxed
         $$
         \overline{PQ}=\sqrt{(x_1-y_1)^2+\ldots+(x_n-y_n)^2}
         $$
 
-    or, in the so-called _sigma notation_,
+    or, in so-called _sigma notation_,
 
     $$
     \overline{PQ}=\sqrt{\sum_{i=1}^n (x_i-y_i)^2}.
@@ -623,21 +838,29 @@
     The big Greek “$\Sigma$” says to add up
     what's to its right, once for $i=1$, once
     for $i=2$, ... up to and including $i=n$.
+    
+    As stated, this is a
+    
+    __definition__
+    
+    for $n \geq 4$: there is no geometry to look
+    at and argue about! (Even however informally, as
+    we have done.)
 
-    For $4$ and higher dimensions we tear up
-    the pictures and rely directly on coordinates.
-    What were previously
+    !! For $4$ and higher dimensions we tear up
+    !! the pictures and rely directly on coordinates.
+    !! What were previously
 
-    __deductions__
+    !! __deductions__
 
-    become
+    !! become
 
-    __definitions__
+    !! __definitions__
 
-    in this new setting. (Anyway our deductions
-    were somewhat squishy. E.g., who said we
-    could pick up a triangle and turn it around
-    without changing any of its lengths?)
+    !! in this new setting. (Anyway our deductions
+    !! were somewhat squishy. E.g., who said we
+    !! could pick up a triangle and turn it around
+    !! without changing any of its lengths?)
 
 |> Section
 
@@ -668,15 +891,30 @@
     from $(16,4)$. I.e., it's the equation of
     a circle of center $(16,4)$ and radius $11$.
 
-    Generally the equation of the circle of
+    More generally, the equation of the circle of
     center $(a,b)$ and radius $r$ is
 
     |> Boxed
         $$
-        (x-a)^2+(y-b)^2=r^2.
+        (x-a)^2+(y-b)^2=r^2
         $$
+        
+    for $r \geq 0$. 
+    
+    !! If, by some chance, $r < 0$,
+    !! you would have to describe the above as “the
+    !! equation of a circle of radius $-r$”. 
+    !! (B/c $-r$ is positive.)
 
-    ($r\geq 0$. Our circles can be quite small.)
+    !! (Because
+    !! in that case, $-r$ would be the nonnegative one.)
+
+    !! ($r\geq 0$. Our circles can be quite small.)
+    
+    !! (Ok, let's try it with $r = -5$: it would be:
+    !! “the equation of a circle of radius $-(-5)$”; i.e.,
+    !! it would be “the equation of a circle of radius $5$”;
+    !! checks out, since $(-5)^2 = 25$!)
 
 |> Section
 
@@ -714,13 +952,33 @@
     |> Image
         src=tmp-images/right_left.svg
 
-    ($-1\leq y\leq 1$.)
+    !! (For $-1\leq y\leq 1$.)
+    
+    !! |> StarDivider
+    
+!! |> Section
+!!     *Vectors.*
+!!     A _vector_ is a point. E.g., the vector
+!!     $(1,3)$ is the point $(1,3)$.
+    
+!!     We like to draw vectors as arrows. 
+!!     Every translate of the arrow
+!!     the same vector:
+    
+!!     |> Image
+!!         src=tmp-images/three_arrows.svg
 
+!!     (All of these are the vector $(1, 3)$.)
+    
+!!     To advertise that a point $x$ is being
+!!     thought of as a vector we sometimes put
+!!     a little arrow on top of it, as in $\pvx$.
+    
 |> Section
-
     *Vectors.*
     A _vector_ is a point. E.g., the vector
     $(1,3)$ is the point $(1,3)$.
+    
 
     However we draw it as follows:
 
@@ -732,17 +990,17 @@
     |> Image
         src=tmp-images/three_arrows.svg
 
-    (All three arrows are the vector $(1,3)$.
+    (All four arrows are the vector $(1,3)$.
     The vector has no opinion of where you
     start. You go $1$ to the right, $3$ up.)
 
     To advertise that a point $x$ is being
     thought of as a vector we sometimes put
-    a little arrow on top of it, as in $\vec{x}$.
+    a little arrow on top of it, as in $\pvx$.
 
 |> Section
 
-    *Length of a vector.*
+    *Length (“norm”) of a vector.*
     The length of $(1,3)$ is
 
     $$
@@ -750,192 +1008,314 @@
     $$
 
     because this is the length of the arrow.
-    (Any one of the three.)
+    (Any one of the four.)
 
-    The length of a vector $\vec{x}$ is also
-    known as its _norm_, written $\Vert\vec{x}\Vert$.
-    Thus for $\vec{x}=(x_1,\ldots,x_n)$,
+    The length of a vector $\pvx$ is written $\Vert\pvx\Vert$.
+    !! is also known as its _norm_, 
+    Thus for $\pvx=(x_1,\ldots,x_n)$,
 
     $$
-    \Vert\vec{x}\Vert=\sqrt{x_1^2+\ldots+x_n^2}
+    \Vert\pvx\Vert=\sqrt{x_1^2+\ldots+x_n^2}
     $$
 
     by the distance formula, the other point
     being $(0,\ldots,0)$.
+    
+    |> Pause
+        
+    _Vocabulary._ The length of a vector is also
+    called its _norm_.
+
+!! |> Section
+!!     *Subtracting vectors.*
+!!     Subtract coordinate by coordinate:
+
+!!     $$
+!!     (1,3)-(4,1)=(-3,2).
+!!     $$
+
+!!     Where is $(-3,2)$ in this picture?
+
+!!     |> Image
+!!         src=tmp-images/where.svg
+
+!!     Here:
+
+!!     |> Image
+!!         src=tmp-images/there.svg
+
+!!     To get from $(4,1)$ to $(1,3)$ you go
+!!     $3$ to the left, $2$ up. Generally,
+
+!!     $$
+!!     \pvx-\vec{y}=(x_1-y_1,\ldots,x_n-y_n)
+!!     $$
+
+!!     is the arrow going from the tip of
+!!     $\vec{y}$ to the tip of $\pvx$.
+!!     (Start the two arrows at the same point.)
+!!     (Also, please note the order, which I
+!!     personally have to check each time.)
+
+!! |> Section
+!!     *The distance formula.*
+!!     The distance from $\pvx$ to $\vec{y}$ is
+
+!!     $$
+!!     \Vert\pvx-\vec{y}\Vert
+!!     $$
+
+!!     i.e., the norm of the difference. This is
+!!     the entire distance formula.
+
+!!     (The distance from $(1,3)$ to $(4,1)$, for
+!!     example, is the norm of $(-3,2)$, i.e.,
+!!     $\sqrt{13}$.)
+
+!! |> Section
+!!     *The Kalicki form.*
+!!     What happens if we square the distance
+!!     formula and multiply everything out?
+
+!!     $$
+!!     \begin{aligned}
+!!     \Vert\pvx-\vec{y}\Vert^2
+!!     &=(x_1-y_1)^2+\ldots+(x_n-y_n)^2\\
+!!     &=x_1^2+\ldots+x_n^2\\
+!!     &\quad +y_1^2+\ldots+y_n^2\\
+!!     &\quad -2(x_1y_1+\ldots+x_ny_n).
+!!     \end{aligned}
+!!     $$
+
+!!     In other words,
+
+!!     |> Boxed
+!!         $$
+!!         \Vert\pvx-\vec{y}\Vert^2
+!!         =\Vert\pvx\Vert^2+\Vert\vec{y}\Vert^2
+!!         -2\sum_{i=1}^n x_i y_i.
+!!         $$
+
+!!     We'll refer to this as the _Kalicki form_
+!!     of the distance squared formula. (The name
+!!     is an invention of ours.)
 
 |> Section
-
-    *Subtracting vectors.*
-    Subtract coordinate by coordinate:
-
-    $$
-    (1,3)-(4,1)=(-3,2).
-    $$
-
-    Where is $(-3,2)$ in this picture?
-
+    *Orthogonality of vectors.*
+    Are the vectors $\pvu = (5,5,4)$
+    and $\pvv = (5,-4,-1)$ below orthogonal?
+    !! Judge visually for yourself, we tell
+    !! you later:
+    
     |> Image
-        src=tmp-images/where.svg
-
-    Here:
-
-    |> Image
-        src=tmp-images/there.svg
-
-    To get from $(4,1)$ to $(1,3)$ you go
-    $3$ to the left, $2$ up. Generally,
-
+        src=tmp-images/hey.svg
+        
+    (Tell you later.)
+    
+    In perfect generality, 
+    we can tell if two $n$-dimensional vectors
+    !! two vectors
+    
     $$
-    \vec{x}-\vec{y}=(x_1-y_1,\ldots,x_n-y_n)
+    \,\pvx=(x_1,\ldots,x_n),
     $$
-
-    is the arrow going from the tip of
-    $\vec{y}$ to the tip of $\vec{x}$.
-    (Start the two arrows at the same point.)
-    (Also, please note the order, which I
-    personally have to check each time.)
-
-|> Section
-
-    *The distance formula.*
-    The distance from $\vec{x}$ to $\vec{y}$ is
-
     $$
-    \Vert\vec{x}-\vec{y}\Vert
+    \vec{y}=(y_1,\ldots,y_n)
     $$
-
-    i.e., the norm of the difference. This is
-    the entire distance formula.
-
-    (The distance from $(1,3)$ to $(4,1)$, for
-    example, is the norm of $(-3,2)$, i.e.,
-    $\sqrt{13}$.)
-
-|> Section
-
-    *The Kalicki form.*
-    What happens if we square the distance
-    formula and multiply everything out?
-
-    $$
-    \begin{aligned}
-    \Vert\vec{x}-\vec{y}\Vert^2
-    &=(x_1-y_1)^2+\ldots+(x_n-y_n)^2\\
-    &=x_1^2+\ldots+x_n^2\\
-    &\quad +y_1^2+\ldots+y_n^2\\
-    &\quad -2(x_1y_1+\ldots+x_ny_n).
-    \end{aligned}
-    $$
-
-    In other words,
-
-    |> Boxed
-        $$
-        \Vert\vec{x}-\vec{y}\Vert^2
-        =\Vert\vec{x}\Vert^2+\Vert\vec{y}\Vert^2
-        -2\sum_{i=1}^n x_i y_i.
-        $$
-
-    We'll refer to this as the _Kalicki form_
-    of the distance squared formula. (The name
-    is an invention of ours.)
-
-|> Section
-
-    *Are these two vectors orthogonal?*
-
-    $$
-    \vec{x}=(5,5,4),\qquad \vec{y}=(5,-4,-1).
-    $$
-
-    Well, there's a triangle here:
-
+    !! be arbitrary vectors in $\rr^n$.
+    !! To tell if vectors $\vx$ and $\vy$ are orthogonal
+    !! we can apply the converse of the Pythagorean
+    !! Theorem to the following triangle $OPQ$:
+    !! We can tell if $\vx$ and $\vy$ 
+    are orthogonal
+    by applying the converse of the Pythagorean
+    Theorem. Use the triangle $OPQ$ with
+    !! $O = (0, \ldots, 0)$,
+    $P = \vx$, $Q = \vy$:
+    
     |> Image
         src=tmp-images/tip_to_tip.svg
-
-    Call the angle between the vectors $\theta$.
-    By the Tripartite Classification™ we need
-    to compare
-
+        
+    By the converse,
+    the triangle has a right angle at $O$ if and only if
+    
     $$
-    \Vert\vec{x}-\vec{y}\Vert^2
+    \overline{PQ}^2 = \overline{OP}^2 + \overline{OQ}^2
+    $$    
+    
+    !! by the converse. As
+    and
+    
     $$
-
-    with
-
+    \overline{OP}^2 = \norm{\pvx}^2 = \sum_{i=1}^n x_i^2
     $$
-    \Vert\vec{x}\Vert^2+\Vert\vec{y}\Vert^2.
     $$
-
-    But the Kalicki form tells us EXACTLY how
-    much the first falls short of the second!!
-
+    \overline{OQ}^2 = \norm{\pvy}^2 = \sum_{i=1}^n y_i^2
     $$
-    2(x_1y_1+\ldots+x_ny_n).
+    
+    and
+    
     $$
-
-    (The amount by which it falls short can
-    be negative.) So we need only inquire as
-    to the sign of
-
+    \overline{PQ}^2 = \sum_{i=1}^n (x_i - y_i)^2
     $$
-    x_1y_1+\ldots+x_ny_n.
+    
+    by the distance formula, 
+    so the triangle has a right angle at $0$ if and only if
+    !! this equation comes out to
+    !! the vectors are orthogonal if and only if
+    
     $$
-
-    If positive, $\theta<90^\circ$. If
-    negative, $\theta>90^\circ$. If zero,
-    $\theta=90^\circ$.
-
-    (In higher dimensions we can lay out the
-    three lengths in the plane and use the
-    angle in that triangle as our definition
-    of $\theta$. That the three lengths always
-    fit together is a fact we're skipping.)
-
-    In our example,
-
+    \sum_{i=1}^n x_i^2 + \sum_{i=1}^n y_i^2 = \sum_{i=1}^n (x_i - y_i)^2
     $$
-    5\cdot 5+5\cdot(-4)+4\cdot(-1)=1.
+    
+    !! which simplifies to 
+    in terms of the coordinates. 
+    But
+    
+    _|THIS SIMPLIFIES TO|_
+    
+    !! or if and only if
+    
     $$
-
-    (No.) (We're on the $<90^\circ$ side,
-    by a hair.)
-
-|> Section
-
-    *The dot product.*
-    The quantity
-
+    0 = -2 \sum_{i=1}^n x_iy_i
+    $$
+    
+    by algebra; or—FINAL FORM—if and only if
+    !! after simplification; or 
+    !! (FINAL FORM) if and only if
+    
     |> Boxed
         $$
-        \vec{x}\cdot\vec{y}=x_1y_1+\ldots+x_ny_n
+        \sum_{i=1}^n x_iy_i = 0
         $$
-
-    is called the _dot product_ of $\vec{x}$
-    and $\vec{y}$. Thus, verbally, the Kalicki
-    form is
-
-    _|
-    norm squared of the first vector
+    
+    by dividing by $-2$. Thus
+    
+    __vectors $\pvx$, $\pvy$ are orthogonal
     |> br
-    plus norm squared of the second vector
-    |> br
-    minus twice the dot product
-    |_
-
-    for the square of the distance between
-    the two vectors.
-
-    Also, the angle between two vectors is
-    less than, equal to, or greater than
-    $90^\circ$ according as their dot product
-    is positive, zero, or negative, respectively.
-
+    if and only if their dot product is 0__
+    
+    because, indeed, $x_1y_1 + \ldots + x_ny_n = \sum_{i=1}^n$
+    is called the
+    
+    __dot product__
+    
+    of $\pvx = (x_1, \ldots, x_n)$ and $\pvy = (y_1, \ldots, y_n)$.
+    (Just a piece of terminology.)
+    
     |> Example
+        The dot product of 
+        !! the vectors 
+        $\pvu = (5,5,4)$, $\pvv = (5,-4,-1)$ 
+        !! mentioned at the top of the section 
+        is
+        
+        $$
+        20 - 16 - 4 = 1 \ne 0
+        $$
+        
+        so these vectors 
+        !! which is nonzero, so $\pvu$, $\pvv$ are
+        !! not orthogonal, i.e., are not at $90\circ$.
+        !! (The actual angle is $\approx 89.912^\circ$.)
 
-        The dot product of the zero vector
-        $(0,\ldots,0)$ with ANY vector is $0$.
-        So the zero vector is orthogonal to
-        every vector. Including itself.
+!! |> Section
 
-        (See first paragraph of bootcamp.)
+!!     *Are these two vectors orthogonal?*
+
+!!     $$
+!!     \vec{x}=(5,5,4),\qquad \vec{y}=(5,-4,-1).
+!!     $$
+
+!!     Well, there's a triangle here:
+
+!!     |> Image
+!!         src=tmp-images/tip_to_tip.svg
+
+!!     Call the angle between the vectors $\theta$.
+!!     By the Tripartite Classification™ we need
+!!     to compare
+
+!!     $$
+!!     \Vert\vec{x}-\vec{y}\Vert^2
+!!     $$
+
+!!     with
+
+!!     $$
+!!     \Vert\vec{x}\Vert^2+\Vert\vec{y}\Vert^2.
+!!     $$
+
+!!     But the Kalicki form tells us EXACTLY how
+!!     much the first falls short of the second!!
+
+!!     $$
+!!     2(x_1y_1+\ldots+x_ny_n).
+!!     $$
+
+!!     (The amount by which it falls short can
+!!     be negative.) So we need only inquire as
+!!     to the sign of
+
+!!     $$
+!!     x_1y_1+\ldots+x_ny_n.
+!!     $$
+
+!!     If positive, $\theta<90^\circ$. If
+!!     negative, $\theta>90^\circ$. If zero,
+!!     $\theta=90^\circ$.
+
+!!     (In higher dimensions we can lay out the
+!!     three lengths in the plane and use the
+!!     angle in that triangle as our definition
+!!     of $\theta$. That the three lengths always
+!!     fit together is a fact we're skipping.)
+
+!!     In our example,
+
+!!     $$
+!!     5\cdot 5+5\cdot(-4)+4\cdot(-1)=1.
+!!     $$
+
+!!     (No.) (We're on the $<90^\circ$ side,
+!!     by a hair.)
+
+!! |> Section
+
+!!     *The dot product.*
+!!     The quantity
+
+!!     |> Boxed
+!!         $$
+!!         \vec{x}\cdot\vec{y}=x_1y_1+\ldots+x_ny_n
+!!         $$
+
+!!     is called the _dot product_ of $\vec{x}$
+!!     and $\vec{y}$. Thus, verbally, the Kalicki
+!!     form is
+
+!!     _|
+!!     norm squared of the first vector
+!!     |> br
+!!     plus norm squared of the second vector
+!!     |> br
+!!     minus twice the dot product
+!!     |_
+
+!!     for the square of the distance between
+!!     the two vectors.
+
+!!     Also, the angle between two vectors is
+!!     less than, equal to, or greater than
+!!     $90^\circ$ according as their dot product
+!!     is positive, zero, or negative, respectively.
+
+!!     |> Example
+
+!!         The dot product of the zero vector
+!!         $(0,\ldots,0)$ with ANY vector is $0$.
+!!         So the zero vector is orthogonal to
+!!         every vector. Including itself.
+
+!!         (See first paragraph of bootcamp.)
+!!         

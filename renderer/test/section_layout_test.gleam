@@ -60,3 +60,61 @@ pub fn section_allows_blocks_and_wrapped_math_test() {
   let assert Ok(#(result, [])) = check(tree)
   assert result == tree
 }
+
+fn strike(tag: String, text: String) {
+  let tree = V(source, tag, [], [T(source, [Line(source, text)])])
+  list.fold(pipeline.strikethrough_pipeline(), tree, fn(node, d) {
+    let assert Ok(#(result, _)) = d.transform(node)
+    result
+  })
+  |> apply_step("unescape_delimiters__outside")
+  |> apply_step("concatenate_text_nodes")
+  |> apply_step("delete_text_nodes_with_singleton_empty_line")
+}
+
+fn apply_step(tree, name) {
+  let transform = step(name)
+  let assert Ok(#(result, _)) = transform(tree)
+  result
+}
+
+pub fn strike_phrases_test() {
+  let assert V(
+    _,
+    "p",
+    _,
+    [
+      V(_, "del", _, [T(_, [Line(_, "point blank")])]),
+      T(_, [Line(_, ", ")]),
+      V(_, "del", _, [T(_, [Line(_, "x")])]),
+      T(_, [Line(_, ".")]),
+    ],
+  ) = strike("p", "~~point blank~~, ~~x~~.")
+  let paragraph = strike("p", "~~point~~")
+  let assert V(_, "Section", _, [V(_, "p", _, [V(_, "del", _, _)])]) =
+    apply_step(
+      V(section, "Section", [], [paragraph]),
+      "unwrap_if_no_child_meets_condition",
+    )
+}
+
+pub fn strike_literal_test() {
+  list.each(
+    [
+      "~~ point blank~~",
+      "~~point blank ~~",
+      "~~ point ~~",
+      "~~unpaired",
+      "~~~~",
+    ],
+    fn(text) {
+      let assert V(_, "p", _, [T(_, [Line(_, actual)])]) = strike("p", text)
+      assert actual == text
+    },
+  )
+  let assert V(_, "p", _, [T(_, [Line(_, "~~literal~~")])]) =
+    strike("p", "\\~~literal\\~~")
+  list.each(["Math", "MathBlock"], fn(tag) {
+    let assert V(_, _, _, [T(_, [Line(_, "~~x~~")])]) = strike(tag, "~~x~~")
+  })
+}

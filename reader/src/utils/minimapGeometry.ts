@@ -7,22 +7,36 @@ export type MinimapGeometry = {
   sliderHeight: number;
 };
 
+export type MinimapPosition = { scrollY: number; offset: number };
+
 export const minimapGeometry = (
   scrollY: number,
   scrollHeight: number,
   innerHeight: number,
   minimapHeight: number,
   sy: number,
+  previous?: MinimapPosition,
 ): MinimapGeometry => {
-  const contentHeight = scrollHeight * sy;
-  const maxScroll = Math.max(1, scrollHeight - innerHeight);
-  const offset =
-    contentHeight <= minimapHeight
-      ? 0
-      : (scrollY / maxScroll) * (contentHeight - minimapHeight);
+  const maxScroll = Math.max(0, scrollHeight - innerHeight);
+  const maxOffset = Math.max(0, scrollHeight * sy - minimapHeight);
+  const y = Math.max(0, Math.min(scrollY, maxScroll));
+  let offset = maxScroll ? (y / maxScroll) * maxOffset : 0;
+
+  if (previous && y > 0 && y < maxScroll && maxOffset > 0) {
+    // Rebase on the last frame so reversals start exactly where we stopped.
+    // Clamp the old position to the new track if the page was resized.
+    const from = Math.max(0, Math.min(previous.scrollY, maxScroll));
+    const travel = minimapHeight - innerHeight * sy;
+    const start = Math.max(
+      0, from * sy - travel, Math.min(previous.offset, maxOffset, from * sy),
+    );
+    if (y === from) offset = start;
+    else if (y < from) offset = start * (y / from);
+    else offset = start + (maxOffset - start) * ((y - from) / (maxScroll - from));
+  }
   return {
     offset,
-    sliderTop: scrollY * sy - offset,
+    sliderTop: y * sy - offset,
     sliderHeight: innerHeight * sy,
   };
 };
@@ -84,3 +98,7 @@ export function demo() {
   }
   console.log("minimapGeometry ok");
 }
+
+// Both edge zones accelerate from 1x at entry to 10x at the window edge.
+export const edgeScrollSpeed = (depth: number, zoneHeight: number) =>
+  120 * (1 + 9 * Math.max(0, Math.min(1, depth / zoneHeight)));

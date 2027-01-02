@@ -9,6 +9,7 @@ import vxml_pipeline/core.{type Pipeline}
 import vxml_pipeline/delimiter_pipelines as syntax
 import vxml_pipeline/desugarers as dl
 import vxml_pipeline/nodemaps_2_transform as n2t
+import vxml_pipeline/split_replacement as sr
 import writerly
 
 const p_cannot_contain = [
@@ -31,6 +32,7 @@ const exercise_graveyard_switcher_type = "list-only"
 
 const span_like_elements = [
   "b",
+  "del",
   "i",
   "a",
   "span",
@@ -79,6 +81,32 @@ fn first_vxml_is(vxmls: List(VXML), expected: String) -> Bool {
 
 fn vxmls_contain(vxmls: List(VXML), expected: String) -> Bool {
   list.any(vxmls, core.is_v_and_tag_equals(_, expected))
+}
+
+// Classify markers touching text on both sides first (e.g. punctuation).
+// Lookarounds leave the adjacent characters available for one-letter spans.
+pub fn strikethrough_pipeline() -> Pipeline {
+  let marker = fn(pattern, tag) {
+    dl.regex_split_and_replace__outside(
+      sr.unescaped_regexp_split_rule(pattern, sr.Tag(tag)),
+      ["Math", "MathBlock"],
+    )
+  }
+  [
+    marker("(?<=\\S)~~(?=\\S)", "StrikeEither"),
+    marker("~~(?=\\S)", "StrikeOpen"),
+    marker("(?<=\\S)~~", "StrikeClose"),
+    dl.pair_list_list(#(
+      ["StrikeOpen", "StrikeEither"],
+      ["StrikeClose", "StrikeEither"],
+      "del",
+    )),
+    dl.fold_into_text__batch([
+      #("StrikeOpen", "~~"),
+      #("StrikeClose", "~~"),
+      #("StrikeEither", "~~"),
+    ]),
+  ]
 }
 
 pub fn our_pipeline(
@@ -379,8 +407,9 @@ pub fn our_pipeline(
         ["MathBlock", "Math"],
       )
     ],
+    strikethrough_pipeline(),
     [
-      dl.unescape_delimiters__outside(["_", "*"], ["MathBlock", "Math"]),
+      dl.unescape_delimiters__outside(["_", "*", "~"], ["MathBlock", "Math"]),
       // dl.insert_word_joiner_into_adjacent_text_nodes(["Math", "i", "b"]),
       dl.wrap_adjacent_non_whitespace_text_with(#(["Math"], "NoBreak")),
       // cleaning 'p' second time around (not sure all the steps are necessary this time):

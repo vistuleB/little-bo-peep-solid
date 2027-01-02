@@ -1,36 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="228" height="201" viewBox="0 0 228 201" role="img" aria-labelledby="title" aria-describedby="description">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="250" height="210" viewBox="0 0 250 210" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg27" sodipodi:docname="point_arrow.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <sodipodi:namedview id="namedview27" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="9.2631579" inkscape:cx="211.10511" inkscape:cy="182.01136" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="geometry" />
     <title id="title">Drawing the point (1,3)</title>
     <desc id="description">An arrow goes from the origin to the point (1,3).</desc>
-    <defs>
-        <path id="TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
-        <path id="TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
-        <path id="TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
-        <path id="TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/>
-        <path id="TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
-        <path id="TEX-N-33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/>
-        <path id="TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+    <defs id="defs1">
+        <path id="TEX-I-1D465" d="m 52,289 q 7,42 54,97 47,55 116,56 35,0 64,-18 29,-18 43,-45 42,63 101,63 37,0 64,-22 27,-22 28,-59 0,-29 -14,-47 -14,-18 -27,-22 -13,-4 -23,-4 -19,0 -31,11 -12,11 -12,29 0,46 50,63 -11,13 -40,13 -13,0 -19,-2 -38,-16 -56,-66 -60,-221 -60,-258 0,-28 16,-40 16,-12 35,-12 37,0 73,33 36,33 49,81 3,10 6,11 3,1 16,2 h 4 q 15,0 15,-8 0,-1 -2,-11 Q 486,77 440,33 394,-11 333,-11 263,-11 227,52 186,-10 133,-10 h -6 q -49,0 -70,26 -21,26 -22,55 0,32 19,52 19,20 45,20 43,0 43,-42 Q 142,81 130,66 118,51 107,46 96,41 94,41 l -3,-1 q 0,-1 6,-4 6,-3 16,-7 10,-4 19,-3 36,0 62,45 9,16 23,68 14,52 28,108 14,56 16,66 5,27 5,39 0,28 -15,40 -15,12 -34,12 -40,0 -75,-32 -35,-32 -49,-82 -2,-9 -5,-10 -3,-1 -16,-2 H 58 q -6,6 -6,11 z" />
+        <path id="TEX-I-1D466" d="m 21,287 q 0,14 15,48 15,34 48,71 33,37 74,36 41,0 66,-23 25,-23 26,-64 -2,-19 -3,-21 0,-3 -16,-46 -16,-43 -33,-97 -17,-54 -16,-86 0,-43 14,-60 14,-17 42,-18 23,0 43,11 20,11 31,23 11,12 27,33 0,1 5,20 5,19 14,59 9,40 19,74 38,150 42,157 13,27 43,27 13,0 21,-7 8,-7 11,-12 3,-5 2,-9 0,-13 -49,-210 -49,-197 -56,-216 -28,-83 -97,-132 -69,-49 -138,-50 -45,0 -79,22 -34,22 -34,66 0,22 7,37 7,15 19,22 12,7 20,10 8,3 17,3 44,0 44,-42 0,-20 -12,-35 -12,-15 -23,-20 -11,-5 -13,-5 l -3,-1 q 2,-5 19,-12 17,-7 34,-7 h 8 q 17,0 26,2 33,9 61,38 28,29 43,62 15,33 23,56 8,23 8,30 l -6,-4 q -6,-4 -19,-11 -13,-7 -26,-12 -20,-5 -39,-5 -46,0 -81,22 -35,22 -46,71 -1,7 -1,31 0,57 35,149 35,92 35,117 0,1 0,2 0,9 0,12 0,3 -4,7 -4,4 -11,4 h -4 Q 131,404 112,385 93,366 82,344 71,322 65,302 59,282 57,280 55,278 41,278 H 27 q -6,6 -6,9 z" />
+        <path id="TEX-N-28" d="m 94,250 q 0,69 10,131 10,62 23,107 13,45 37,88 24,43 38,67 14,24 42,52 28,28 33,34 5,6 25,21 h 13 4 q 14,0 14,-9 0,-3 -17,-21 -17,-18 -41,-53 -24,-35 -49,-86 -25,-51 -42,-138 -17,-87 -17,-193 0,-106 17,-192 17,-86 41,-139 24,-53 49,-86 25,-33 42,-53 17,-20 17,-21 0,-9 -15,-9 h -3 -13 l -28,24 Q 180,-141 137,-14 94,113 94,250 Z" />
+        <path id="TEX-N-31" d="m 213,578 -13,-5 q -14,-5 -40,-10 -26,-5 -58,-7 H 83 v 46 h 19 q 47,2 87,15 40,13 56,24 16,11 28,22 2,3 12,3 9,0 17,-6 V 361 l 1,-300 q 7,-7 12,-9 5,-2 24,-4 19,-2 62,-2 h 26 V 0 H 416 Q 395,3 257,3 121,3 100,0 H 88 v 46 h 26 q 22,0 38,0 16,0 25,1 9,1 16,3 7,2 8,2 1,0 6,5 5,5 6,4 z" />
+        <path id="TEX-N-2C" d="m 78,35 q 0,0 0,25 0,25 16,43 16,18 43,18 28,0 50,-25 22,-25 23,-88 0,-35 -9,-68 -9,-33 -21,-57 -12,-24 -26,-41 -14,-17 -24,-27 -10,-10 -13,-9 -4,0 -13,9 -9,9 -9,13 0,4 11,16 11,12 25,30 14,18 26,50 12,32 16,73 V 9 L 172,8 Q 170,7 167,6 164,5 161,3 158,1 152,1 146,1 140,0 113,0 96,17 Z" />
+        <path id="TEX-N-33" d="m 127,463 q -27,0 -42,17 -15,17 -16,44 0,55 48,98 48,43 116,43 35,0 44,-1 74,-12 113,-53 39,-41 40,-89 0,-52 -34,-101 -34,-49 -94,-71 l -3,-2 q 0,-1 9,-3 9,-2 29,-9 20,-7 38,-21 82,-53 82,-140 0,-79 -62,-138 -62,-59 -157,-59 -80,0 -138,43 -58,43 -58,109 0,28 18,45 18,17 45,18 28,0 46,-18 18,-18 18,-45 0,-11 -3,-20 -3,-9 -7,-16 -4,-7 -11,-12 -7,-5 -12,-8 -5,-3 -10,-4 -5,-1 -8,-3 l -4,-1 q 51,-45 124,-45 55,0 83,53 17,33 17,101 v 20 q 0,95 -64,127 -15,6 -61,7 l -42,1 -3,2 q -2,3 -2,16 0,18 8,18 28,0 58,5 34,5 62,42 28,37 28,112 v 8 q 0,57 -35,79 -22,14 -47,14 -32,0 -59,-11 -27,-11 -38,-23 -11,-12 -11,-12 h 3 q 3,-1 8,-2 5,-1 10,-5 5,-4 12,-7 7,-3 10,-11 3,-8 8,-15 5,-7 3,-20 0,-22 -14,-39 -14,-17 -45,-18 z" />
+        <path id="TEX-N-29" d="m 60,749 4,1 q 5,0 10,0 h 12 l 28,-24 q 94,-85 137,-212 43,-127 43,-264 0,-68 -10,-131 -10,-63 -23,-107 -13,-44 -37,-88 -24,-44 -38,-67 -14,-23 -41,-51 -27,-28 -32,-33 -5,-5 -23,-19 -3,-3 -4,-4 H 74 q -8,0 -11,0 -3,0 -5,3 -2,3 -3,9 1,1 11,13 155,161 155,475 0,314 -155,475 -10,12 -11,13 0,8 5,11 z" />
     </defs>
     <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
-        <path d="M 46 19 L 46 191" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 84 19 L 84 191" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 122 19 L 122 191" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 160 19 L 160 191" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 198 19 L 198 191" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 46 L 208 46" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 84 L 208 84" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 122 L 208 122" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 160 L 208 160" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 10 160 L 199 160" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 193.52 162.45 L 199 160 L 193.52 157.55" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 84 192 L 84 17" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 86.45 22.48 L 84 17 L 81.55 22.48" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 84 160 L 122 46" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 122.88 54.96 L 122 46 L 115.92 52.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-        <circle cx="122" cy="46" r="3" fill="#ef1616"/>
+        <path d="m 46,28.5 v 172" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path1" />
+        <path d="m 84,28.5 v 172" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path2" />
+        <path d="m 122,28.5 v 172" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path3" />
+        <path d="m 160,28.5 v 172" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path4" />
+        <path d="m 198,28.5 v 172" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path5" />
+        <path d="M 10,55.5 H 208" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path6" />
+        <path d="M 10,93.5 H 208" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path7" />
+        <path d="M 10,131.5 H 208" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path8" />
+        <path d="M 10,169.5 H 208" fill="none" stroke="#c7c8ef" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round" id="path9" />
+        <path d="M 10,169.5 H 219.51145" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path10" sodipodi:nodetypes="cc" />
+        <path d="m 214.03145,171.95 5.48,-2.45 -5.48,-2.45" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path11" />
+        <path d="M 84,201.5 V 26.5" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path12" />
+        <path d="M 86.45,31.98 84,26.5 81.55,31.98" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path13" />
+        <path d="m 84,169.5 38,-114" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path14" />
+        <path d="M 122.88,64.46 122,55.5 l -6.08,6.64" fill="none" stroke="#ef1616" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" id="path15" />
+        <circle cx="122" cy="55.5" r="3" fill="#ef1616" id="circle15" />
     </g>
     <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
-        <g inkscape:label="x" fill="#111" stroke="none" transform="translate(209.14 163.66) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D465" xlink:href="#TEX-I-1D465"></use></g></g></g>
-        <g inkscape:label="y" fill="#111" stroke="none" transform="translate(93.83 14.01) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#TEX-I-1D466"></use></g></g></g>
-        <g inkscape:label="(1,3)" fill="#111" stroke="none" transform="translate(135.11 38.25) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mo"><use data-c="28" xlink:href="#TEX-N-28"></use></g><g data-mml-node="mn" transform="translate(389,0)"><use data-c="31" xlink:href="#TEX-N-31"></use></g><g data-mml-node="mo" transform="translate(889,0)"><use data-c="2C" xlink:href="#TEX-N-2C"></use></g><g data-mml-node="mn" transform="translate(1333.7,0)"><use data-c="33" xlink:href="#TEX-N-33"></use></g><g data-mml-node="mo" transform="translate(1833.7,0)"><use data-c="29" xlink:href="#TEX-N-29"></use></g></g></g>
+        <g inkscape:label="x" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,227.49235,173.16)" id="g17">
+            <g data-mml-node="math" id="g16">
+                <g data-mml-node="mi" id="g15">
+                    <use data-c="1D465" xlink:href="#TEX-I-1D465" id="use15" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="y" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,80.011816,14.01)" id="g20">
+            <g data-mml-node="math" id="g19">
+                <g data-mml-node="mi" id="g18">
+                    <use data-c="1D466" xlink:href="#TEX-I-1D466" id="use17" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="(1,3)" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,135.11,47.75)" id="g27">
+            <g data-mml-node="math" id="g26">
+                <g data-mml-node="mo" id="g21">
+                    <use data-c="28" xlink:href="#TEX-N-28" id="use20" />
+                </g>
+                <g data-mml-node="mn" transform="translate(389)" id="g22">
+                    <use data-c="31" xlink:href="#TEX-N-31" id="use21" />
+                </g>
+                <g data-mml-node="mo" transform="translate(889)" id="g23">
+                    <use data-c="2C" xlink:href="#TEX-N-2C" id="use22" />
+                </g>
+                <g data-mml-node="mn" transform="translate(1333.7)" id="g24">
+                    <use data-c="33" xlink:href="#TEX-N-33" id="use23" />
+                </g>
+                <g data-mml-node="mo" transform="translate(1833.7)" id="g25">
+                    <use data-c="29" xlink:href="#TEX-N-29" id="use24" />
+                </g>
+            </g>
+        </g>
     </g>
+    <metadata id="metadata27">
+        <rdf:RDF>
+            <cc:Work rdf:about="">
+                <dc:title>Drawing the point (1,3)</dc:title>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
 </svg>

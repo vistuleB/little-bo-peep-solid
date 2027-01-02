@@ -1,39 +1,144 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="373" height="223" viewBox="0 0 373 223" role="img" aria-labelledby="title" aria-describedby="description">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="373" height="230" viewBox="0 0 373 230" role="img" aria-labelledby="title" aria-describedby="description" version="1.1" id="svg52" sodipodi:docname="two_coordinates.svg" inkscape:version="1.3.2 (091e20e, 2023-11-25)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <sodipodi:namedview id="namedview52" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="0.89478392" inkscape:cx="186.63724" inkscape:cy="111.75883" inkscape:window-width="1728" inkscape:window-height="1055" inkscape:window-x="0" inkscape:window-y="34" inkscape:window-maximized="0" inkscape:current-layer="labels" />
     <title id="title">Going left and up</title>
     <desc id="description">Q lies above and to the left of P. The right angle at (x₁, y₂) makes PQ the hypotenuse.</desc>
-    <defs>
-        <path id="TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
-        <path id="TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
-        <path id="TEX-I-1D444" d="M399 -80Q399 -47 400 -30T402 -11V-7L387 -11Q341 -22 303 -22Q208 -22 138 35T51 201Q50 209 50 244Q50 346 98 438T227 601Q351 704 476 704Q514 704 524 703Q621 689 680 617T740 435Q740 255 592 107Q529 47 461 16L444 8V3Q444 2 449 -24T470 -66T516 -82Q551 -82 583 -60T625 -3Q631 11 638 11Q647 11 649 2Q649 -6 639 -34T611 -100T557 -165T481 -194Q399 -194 399 -87V-80ZM636 468Q636 523 621 564T580 625T530 655T477 665Q429 665 379 640Q277 591 215 464T153 216Q153 110 207 59Q231 38 236 38V46Q236 86 269 120T347 155Q372 155 390 144T417 114T429 82T435 55L448 64Q512 108 557 185T619 334T636 468ZM314 18Q362 18 404 39L403 49Q399 104 366 115Q354 117 347 117Q344 117 341 117T337 118Q317 118 296 98T274 52Q274 18 314 18Z"/>
-        <path id="TEX-I-1D443" d="M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z"/>
-        <path id="TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
-        <path id="TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/>
-        <path id="TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
-        <path id="TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
-        <path id="TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+    <defs id="defs1">
+        <path id="TEX-I-1D465" d="m 52,289 q 7,42 54,97 47,55 116,56 35,0 64,-18 29,-18 43,-45 42,63 101,63 37,0 64,-22 27,-22 28,-59 0,-29 -14,-47 -14,-18 -27,-22 -13,-4 -23,-4 -19,0 -31,11 -12,11 -12,29 0,46 50,63 -11,13 -40,13 -13,0 -19,-2 -38,-16 -56,-66 -60,-221 -60,-258 0,-28 16,-40 16,-12 35,-12 37,0 73,33 36,33 49,81 3,10 6,11 3,1 16,2 h 4 q 15,0 15,-8 0,-1 -2,-11 Q 486,77 440,33 394,-11 333,-11 263,-11 227,52 186,-10 133,-10 h -6 q -49,0 -70,26 -21,26 -22,55 0,32 19,52 19,20 45,20 43,0 43,-42 Q 142,81 130,66 118,51 107,46 96,41 94,41 l -3,-1 q 0,-1 6,-4 6,-3 16,-7 10,-4 19,-3 36,0 62,45 9,16 23,68 14,52 28,108 14,56 16,66 5,27 5,39 0,28 -15,40 -15,12 -34,12 -40,0 -75,-32 -35,-32 -49,-82 -2,-9 -5,-10 -3,-1 -16,-2 H 58 q -6,6 -6,11 z" />
+        <path id="TEX-I-1D466" d="m 21,287 q 0,14 15,48 15,34 48,71 33,37 74,36 41,0 66,-23 25,-23 26,-64 -2,-19 -3,-21 0,-3 -16,-46 -16,-43 -33,-97 -17,-54 -16,-86 0,-43 14,-60 14,-17 42,-18 23,0 43,11 20,11 31,23 11,12 27,33 0,1 5,20 5,19 14,59 9,40 19,74 38,150 42,157 13,27 43,27 13,0 21,-7 8,-7 11,-12 3,-5 2,-9 0,-13 -49,-210 -49,-197 -56,-216 -28,-83 -97,-132 -69,-49 -138,-50 -45,0 -79,22 -34,22 -34,66 0,22 7,37 7,15 19,22 12,7 20,10 8,3 17,3 44,0 44,-42 0,-20 -12,-35 -12,-15 -23,-20 -11,-5 -13,-5 l -3,-1 q 2,-5 19,-12 17,-7 34,-7 h 8 q 17,0 26,2 33,9 61,38 28,29 43,62 15,33 23,56 8,23 8,30 l -6,-4 q -6,-4 -19,-11 -13,-7 -26,-12 -20,-5 -39,-5 -46,0 -81,22 -35,22 -46,71 -1,7 -1,31 0,57 35,149 35,92 35,117 0,1 0,2 0,9 0,12 0,3 -4,7 -4,4 -11,4 h -4 Q 131,404 112,385 93,366 82,344 71,322 65,302 59,282 57,280 55,278 41,278 H 27 q -6,6 -6,9 z" />
+        <path id="TEX-I-1D444" d="m 399,-80 q 0,33 1,50 1,17 2,19 v 4 l -15,-4 q -46,-11 -84,-11 -95,0 -165,57 -70,57 -87,166 -1,8 -1,43 0,102 48,194 48,92 129,163 124,103 249,103 38,0 48,-1 97,-14 156,-86 59,-72 60,-182 Q 740,255 592,107 529,47 461,16 L 444,8 V 3 q 0,-1 5,-27 5,-26 21,-42 16,-16 46,-16 35,0 67,22 32,22 42,57 6,14 13,14 9,0 11,-9 0,-8 -10,-36 -10,-28 -28,-66 -18,-38 -54,-65 -36,-27 -76,-29 -82,0 -82,107 z m 237,548 q 0,55 -15,96 -15,41 -41,61 -26,20 -50,30 -24,10 -53,10 -48,0 -98,-25 Q 277,591 215,464 153,337 153,216 153,110 207,59 231,38 236,38 v 8 q 0,40 33,74 33,34 78,35 25,0 43,-11 18,-11 27,-30 9,-19 12,-32 3,-13 6,-27 l 13,9 q 64,44 109,121 45,77 62,149 17,72 17,134 z M 314,18 q 48,0 90,21 l -1,10 q -4,55 -37,66 -12,2 -19,2 -3,0 -6,0 -3,0 -4,1 -20,0 -41,-20 -21,-20 -22,-46 0,-34 40,-34 z" />
+        <path id="TEX-I-1D443" d="m 287,628 q 0,7 -57,9 -24,0 -31,1 -7,1 -7,10 0,1 2,11 6,20 9,22 3,2 194,2 190,-1 203,-3 64,-11 107,-49 43,-38 44,-101 0,-77 -66,-141 -69,-68 -178,-86 -7,-1 -105,-2 H 307 L 277,182 Q 247,66 247,59 q 0,-4 1,-5 1,-1 7,-4 6,-3 17,-2 11,1 33,-2 h 31 q 6,-9 6,-11 Q 342,19 335,5 330,0 319,0 316,0 282,1 248,2 182,2 120,2 87,2 54,2 51,1 33,1 33,11 q 0,2 3,14 4,16 8,18 4,2 23,3 27,0 60,3 14,3 19,12 3,4 72,278 69,274 69,289 z m 358,-74 q 0,13 -2,21 -2,8 -9,22 -7,14 -25,22 -18,8 -49,16 -7,1 -80,2 -17,0 -35,0 -18,0 -29,-1 -11,-1 -12,0 -13,-1 -18,-9 -2,-6 -19,-77 -17,-71 -35,-138 -18,-67 -18,-68 0,-2 81,-2 h 12 23 q 112,0 160,50 27,27 41,79 14,52 14,83 z" />
+        <path id="TEX-N-28" d="m 94,250 q 0,69 10,131 10,62 23,107 13,45 37,88 24,43 38,67 14,24 42,52 28,28 33,34 5,6 25,21 h 13 4 q 14,0 14,-9 0,-3 -17,-21 -17,-18 -41,-53 -24,-35 -49,-86 -25,-51 -42,-138 -17,-87 -17,-193 0,-106 17,-192 17,-86 41,-139 24,-53 49,-86 25,-33 42,-53 17,-20 17,-21 0,-9 -15,-9 h -3 -13 l -28,24 Q 180,-141 137,-14 94,113 94,250 Z" />
+        <path id="TEX-N-31" d="m 213,578 -13,-5 q -14,-5 -40,-10 -26,-5 -58,-7 H 83 v 46 h 19 q 47,2 87,15 40,13 56,24 16,11 28,22 2,3 12,3 9,0 17,-6 V 361 l 1,-300 q 7,-7 12,-9 5,-2 24,-4 19,-2 62,-2 h 26 V 0 H 416 Q 395,3 257,3 121,3 100,0 H 88 v 46 h 26 q 22,0 38,0 16,0 25,1 9,1 16,3 7,2 8,2 1,0 6,5 5,5 6,4 z" />
+        <path id="TEX-N-2C" d="m 78,35 q 0,0 0,25 0,25 16,43 16,18 43,18 28,0 50,-25 22,-25 23,-88 0,-35 -9,-68 -9,-33 -21,-57 -12,-24 -26,-41 -14,-17 -24,-27 -10,-10 -13,-9 -4,0 -13,9 -9,9 -9,13 0,4 11,16 11,12 25,30 14,18 26,50 12,32 16,73 V 9 L 172,8 Q 170,7 167,6 164,5 161,3 158,1 152,1 146,1 140,0 113,0 96,17 Z" />
+        <path id="TEX-N-32" d="m 109,429 q -27,0 -43,18 -16,18 -16,44 0,71 53,123 53,52 132,52 91,0 152,-56 61,-56 62,-145 0,-43 -20,-82 -20,-39 -48,-68 -28,-29 -80,-74 -36,-31 -100,-92 l -59,-56 76,-1 q 157,0 167,5 7,2 24,89 v 3 h 40 v -3 Q 448,183 436,95 424,7 421,3 V 0 H 50 v 19 12 q 0,7 6,15 6,8 30,35 29,32 50,56 9,10 34,37 25,27 34,37 9,10 29,33 20,23 28,34 8,11 23,30 15,19 21,32 6,13 15,29 9,16 13,32 4,16 7,30 3,14 3,33 0,63 -34,109 -34,46 -97,46 -33,0 -58,-17 -25,-17 -35,-33 -10,-16 -10,-19 0,-1 5,-1 18,0 37,-14 19,-14 19,-46 0,-25 -16,-42 -16,-17 -45,-18 z" />
+        <path id="TEX-N-29" d="m 60,749 4,1 q 5,0 10,0 h 12 l 28,-24 q 94,-85 137,-212 43,-127 43,-264 0,-68 -10,-131 -10,-63 -23,-107 -13,-44 -37,-88 -24,-44 -38,-67 -14,-23 -41,-51 -27,-28 -32,-33 -5,-5 -23,-19 -3,-3 -4,-4 H 74 q -8,0 -11,0 -3,0 -5,3 -2,3 -3,9 1,1 11,13 155,161 155,475 0,314 -155,475 -10,12 -11,13 0,8 5,11 z" />
     </defs>
     <g id="geometry" inkscape:groupmode="layer" inkscape:label="geometry">
-        <path d="M 10 204 L 344 204" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 338.52 206.45 L 344 204 L 338.52 201.55" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 41 214 L 41 17" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 43.45 22.48 L 41 17 L 38.55 22.48" fill="none" stroke="#111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 41 44 L 108 44 L 108 204" fill="none" stroke="#c7c8ef" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
-        <path d="M 281 204 L 281 157 L 41 157" fill="none" stroke="#c7c8ef" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
-        <path d="M 108 44 L 281 44 L 281 157 Z" fill="none" stroke="#111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 270 44 L 270 55 L 281 55" fill="none" stroke="#111" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M 108 44 L 281 157" fill="none" stroke="#ef1616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
-        <circle cx="108" cy="44" r="2.5" fill="#111"/>
-        <circle cx="281" cy="157" r="2.5" fill="#111"/>
+        <path d="M 10,205.11759 H 344" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path1" />
+        <path d="m 338.52,207.56759 5.48,-2.45 -5.48,-2.45" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path2" />
+        <path d="M 41,215.11759 V 18.117588" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path3" />
+        <path d="m 43.45,23.597588 -2.45,-5.48 -2.45,5.48" fill="none" stroke="#111111" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" id="path4" />
+        <path d="m 41,45.117588 h 67 V 205.11759" fill="none" stroke="#c7c8ef" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path5" />
+        <path d="m 281,205.11759 v -47 H 41" fill="none" stroke="#c7c8ef" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4, 4" id="path6" />
+        <path d="M 108,45.117588 H 281 V 158.11759 Z" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" id="path7" />
+        <path d="m 270,45.117588 v 11 h 11" fill="none" stroke="#111111" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" id="path8" />
+        <path d="M 108,45.117588 281,158.11759" fill="none" stroke="#ef1616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" id="path9" />
+        <circle cx="108" cy="45.117588" r="2.5" fill="#111111" id="circle9" />
+        <circle cx="281" cy="158.11758" r="2.5" fill="#111111" id="circle10" />
     </g>
     <g id="labels" inkscape:groupmode="layer" inkscape:label="labels">
-        <g inkscape:label="x" fill="#111" stroke="none" transform="translate(354.14 207.66) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D465" xlink:href="#TEX-I-1D465"></use></g></g></g>
-        <g inkscape:label="y" fill="#111" stroke="none" transform="translate(50.84 14.01) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#TEX-I-1D466"></use></g></g></g>
-        <g inkscape:label="Q" fill="#111" stroke="none" transform="translate(87.49 33.84) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D444" xlink:href="#TEX-I-1D444"></use></g></g></g>
-        <g inkscape:label="P" fill="#111" stroke="none" transform="translate(291.87 148.49) scale(0.019 -0.019)"><g data-mml-node="math"><g data-mml-node="mi"><use data-c="1D443" xlink:href="#TEX-I-1D443"></use></g></g></g>
-        <g inkscape:label="(x_1,y_2)" fill="#111" stroke="none" transform="translate(252.16 29.25) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="mo"><use data-c="28" xlink:href="#TEX-N-28"></use></g><g data-mml-node="msub" transform="translate(389,0)"><g data-mml-node="mi"><use data-c="1D465" xlink:href="#TEX-I-1D465"></use></g><g data-mml-node="mn" transform="translate(605,-150) scale(0.707)"><use data-c="31" xlink:href="#TEX-N-31"></use></g></g><g data-mml-node="mo" transform="translate(1397.6,0)"><use data-c="2C" xlink:href="#TEX-N-2C"></use></g><g data-mml-node="msub" transform="translate(1842.2,0)"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#TEX-I-1D466"></use></g><g data-mml-node="mn" transform="translate(523,-150) scale(0.707)"><use data-c="32" xlink:href="#TEX-N-32"></use></g></g><g data-mml-node="mo" transform="translate(2768.8,0)"><use data-c="29" xlink:href="#TEX-N-29"></use></g></g></g>
-        <g inkscape:label="x_2" fill="#484fc7" stroke="none" transform="translate(99.43 191.48) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><use data-c="1D465" xlink:href="#TEX-I-1D465"></use></g><g data-mml-node="mn" transform="translate(605,-150) scale(0.707)"><use data-c="32" xlink:href="#TEX-N-32"></use></g></g></g></g>
-        <g inkscape:label="x_1" fill="#484fc7" stroke="none" transform="translate(272.43 191.48) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><use data-c="1D465" xlink:href="#TEX-I-1D465"></use></g><g data-mml-node="mn" transform="translate(605,-150) scale(0.707)"><use data-c="31" xlink:href="#TEX-N-31"></use></g></g></g></g>
-        <g inkscape:label="y_2" fill="#484fc7" stroke="none" transform="translate(15.12 46.01) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#TEX-I-1D466"></use></g><g data-mml-node="mn" transform="translate(523,-150) scale(0.707)"><use data-c="32" xlink:href="#TEX-N-32"></use></g></g></g></g>
-        <g inkscape:label="y_1" fill="#484fc7" stroke="none" transform="translate(15.12 159.01) scale(0.017 -0.017)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><use data-c="1D466" xlink:href="#TEX-I-1D466"></use></g><g data-mml-node="mn" transform="translate(523,-150) scale(0.707)"><use data-c="31" xlink:href="#TEX-N-31"></use></g></g></g></g>
+        <g inkscape:label="x" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,354.14,208.77759)" id="g12">
+            <g data-mml-node="math" id="g11">
+                <g data-mml-node="mi" id="g10">
+                    <use data-c="1D465" xlink:href="#TEX-I-1D465" id="use10" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="y" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,50.84,14.01)" id="g15">
+            <g data-mml-node="math" id="g14">
+                <g data-mml-node="mi" id="g13">
+                    <use data-c="1D466" xlink:href="#TEX-I-1D466" id="use12" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="Q" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,87.49,34.957588)" id="g18">
+            <g data-mml-node="math" id="g17">
+                <g data-mml-node="mi" id="g16">
+                    <use data-c="1D444" xlink:href="#TEX-I-1D444" id="use15" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="P" fill="#111111" stroke="none" transform="matrix(0.019,0,0,-0.019,291.87,149.60759)" id="g21">
+            <g data-mml-node="math" id="g20">
+                <g data-mml-node="mi" id="g19">
+                    <use data-c="1D443" xlink:href="#TEX-I-1D443" id="use18" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="(x_1,y_2)" fill="#111111" stroke="none" transform="matrix(0.017,0,0,-0.017,252.16,30.367588)" id="g32">
+            <g data-mml-node="math" id="g31">
+                <g data-mml-node="mo" id="g22">
+                    <use data-c="28" xlink:href="#TEX-N-28" id="use21" />
+                </g>
+                <g data-mml-node="msub" transform="translate(389)" id="g25">
+                    <g data-mml-node="mi" id="g23">
+                        <use data-c="1D465" xlink:href="#TEX-I-1D465" id="use22" />
+                    </g>
+                    <g data-mml-node="mn" transform="matrix(0.707,0,0,0.707,605,-150)" id="g24">
+                        <use data-c="31" xlink:href="#TEX-N-31" id="use23" />
+                    </g>
+                </g>
+                <g data-mml-node="mo" transform="translate(1397.6)" id="g26">
+                    <use data-c="2C" xlink:href="#TEX-N-2C" id="use25" />
+                </g>
+                <g data-mml-node="msub" transform="translate(1842.2)" id="g29">
+                    <g data-mml-node="mi" id="g27">
+                        <use data-c="1D466" xlink:href="#TEX-I-1D466" id="use26" />
+                    </g>
+                    <g data-mml-node="mn" transform="matrix(0.707,0,0,0.707,523,-150)" id="g28">
+                        <use data-c="32" xlink:href="#TEX-N-32" id="use27" />
+                    </g>
+                </g>
+                <g data-mml-node="mo" transform="translate(2768.8)" id="g30">
+                    <use data-c="29" xlink:href="#TEX-N-29" id="use29" />
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="x_2" fill="#484fc7" stroke="none" transform="matrix(0.017,0,0,-0.017,99.43,222.23213)" id="g37">
+            <g data-mml-node="math" id="g36">
+                <g data-mml-node="msub" id="g35">
+                    <g data-mml-node="mi" id="g33">
+                        <use data-c="1D465" xlink:href="#TEX-I-1D465" id="use32" />
+                    </g>
+                    <g data-mml-node="mn" transform="matrix(0.707,0,0,0.707,605,-150)" id="g34">
+                        <use data-c="32" xlink:href="#TEX-N-32" id="use33" />
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="x_1" fill="#484fc7" stroke="none" transform="matrix(0.017,0,0,-0.017,272.43,222.23213)" id="g42">
+            <g data-mml-node="math" id="g41">
+                <g data-mml-node="msub" id="g40">
+                    <g data-mml-node="mi" id="g38">
+                        <use data-c="1D465" xlink:href="#TEX-I-1D465" id="use37" />
+                    </g>
+                    <g data-mml-node="mn" transform="matrix(0.707,0,0,0.707,605,-150)" id="g39">
+                        <use data-c="31" xlink:href="#TEX-N-31" id="use38" />
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="y_2" fill="#484fc7" stroke="none" transform="matrix(0.017,0,0,-0.017,15.12,47.127588)" id="g47">
+            <g data-mml-node="math" id="g46">
+                <g data-mml-node="msub" id="g45">
+                    <g data-mml-node="mi" id="g43">
+                        <use data-c="1D466" xlink:href="#TEX-I-1D466" id="use42" />
+                    </g>
+                    <g data-mml-node="mn" transform="matrix(0.707,0,0,0.707,523,-150)" id="g44">
+                        <use data-c="32" xlink:href="#TEX-N-32" id="use43" />
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g inkscape:label="y_1" fill="#484fc7" stroke="none" transform="matrix(0.017,0,0,-0.017,15.12,160.12759)" id="g52">
+            <g data-mml-node="math" id="g51">
+                <g data-mml-node="msub" id="g50">
+                    <g data-mml-node="mi" id="g48">
+                        <use data-c="1D466" xlink:href="#TEX-I-1D466" id="use47" />
+                    </g>
+                    <g data-mml-node="mn" transform="matrix(0.707,0,0,0.707,523,-150)" id="g49">
+                        <use data-c="31" xlink:href="#TEX-N-31" id="use48" />
+                    </g>
+                </g>
+            </g>
+        </g>
     </g>
+    <metadata id="metadata52">
+        <rdf:RDF>
+            <cc:Work rdf:about="">
+                <dc:title>Going left and up</dc:title>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
 </svg>
