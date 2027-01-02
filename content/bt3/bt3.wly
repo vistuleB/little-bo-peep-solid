@@ -68,7 +68,7 @@
     PQ
     $$
     
-    denote the finite line segment joining $P$ to $Q$, 
+    denotes the finite line segment joining $P$ to $Q$, 
     while
     !! for the finite line segment joining $P$ to $Q$,
     !! and, on the other hand,
@@ -254,7 +254,7 @@
         
     The third triangle is the only (Euclidean)
     triangle on Earth whose angles do not sum
-    to $180^\circ$.
+    to $180^\circ$. Very special!
     !! It is very special-special
     !! its angles sum to $270^\circ$!
     !! The third triangle is special: its
@@ -275,7 +275,7 @@
     __degenerate__
     
     if, like the two other triangles, 
-    one or more pairs of its vertices coincide.
+    two or more of its vertices coincide.
     !! that is not the case.
     
 
@@ -335,12 +335,14 @@
         !! src=tmp-images/pick_an_angle_v6.svg
         
     In the degenerate cases there is more
-    than one choice for the hypotenuse. But in
+    than one choice for the hypotenuse. But _in
     all cases the angle opposite the hypotenuse is
-    a right angle.
+    a right angle_.
     
-    After the hypotenuse is picked (or uniqueley
-    determined), the two other sides are called 
+    After the hypotenuse is picked 
+    !! (or uniqueley determined), 
+    (with or without choice), 
+    the two other sides are called 
     _legs_. (In the above, ‘$a$’ and ‘$b$’.)
         
     !! For a degenerate right triangle there is
@@ -396,8 +398,8 @@
     !! Let $a$ and $b$ be the lengths
     !! of the legs, $c$ the length of the hypotenuse:
     Take a non-degenerate right triangle with
-    side lengths $a$, $b$ and $c$,
-    $c$ being the hypotenuse:
+    legs $a$, $b$ and hypotenuse $c$:
+    !! $c$ being the hypotenuse:
     
     !! Label the two legs of a generic
     !! right triangle as $a$ and $b$, the 
@@ -415,13 +417,15 @@
     But what is the formula? (Or is there any
     “nice” formula at all? Maybe there isn't.)
 
-    The key insight is contained in this diagram:
+    !! The key insight is contained in this diagram:
+    Start with this diagram:
 
     |> Image
         src=tmp-images/four_copies_v2.svg
 
     !! The reason this diagram is a key insight is that 
-    Because $c^2$, the area of this square...
+    !! Because $c^2$, the area of this square...
+    Then $c^2$, the area of this square...
 
     |> Image
         src=tmp-images/four_copies_c_squared.svg
@@ -438,14 +442,14 @@
     full square on the left, call it $\A_1$, is $(a+b)^2$...
 
     |> Image
-        src=tmp-images/four_copies_A1_area.svg
+        src=tmp-images/four_copies_A1_area_v2.svg
 
     ...while the area of the four triangles on the right,
     that we may collectively call $\A_2$, is
     $4\cdot{1\over 2}ab$...
 
     |> Image
-        src=tmp-images/four_copies_A2_area.svg
+        src=tmp-images/four_copies_A2_area_v2.svg
 
     ...so altogether,
 
